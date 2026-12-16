@@ -1,89 +1,332 @@
 <template>
   <style>
-    #root {
-      position: absolute; inset: 0; overflow: hidden;
-      background: #05080A; color: #EDE6D6;
-      font-family: "Be Vietnam Pro", sans-serif;
-    }
-    .ch02-shot { position: absolute; inset: 0; overflow: hidden; z-index: 1; background: #05080A; }
-    .ch02-cam { position: absolute; left: -3%; top: -3%; width: 106%; height: 106%; }
-    .ch02-bg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-    .ch02-fx { position: absolute; inset: 0; pointer-events: none; }
-    .ch02-grain {
-      z-index: 7; opacity: 0.07; mix-blend-mode: overlay; background-size: 360px 360px;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    }
-    .ch02-dip { z-index: 8; background: #05080A; opacity: 0; }
+    #root { position:absolute; inset:0; overflow:hidden; background:#05080A; color:#EDE6D6; font-family:"Be Vietnam Pro",sans-serif; }
+    .ch02-shot { position:absolute; inset:0; overflow:hidden; z-index:1; background:#05080A; }
+    .ch02-cam { position:absolute; left:-3%; top:-3%; width:106%; height:106%; }
+    .ch02-bg { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; display:block; }
+    .ch02-veil { position:absolute; inset:0; pointer-events:none; }
+    .ch02-h { position:absolute; margin:0; font-family:"Anton",sans-serif; font-weight:400; line-height:0.94; letter-spacing:0.012em; color:#EDE6D6; text-shadow:0 6px 30px rgba(0,0,0,0.62); }
+    .ch02-label { position:absolute; margin:0; font-family:"Oswald",sans-serif; font-weight:700; letter-spacing:0.18em; font-size:30px; line-height:1.3; color:#9FB4BA; text-shadow:0 2px 14px rgba(0,0,0,0.85); }
+    .ch02-body { position:absolute; margin:0; font-family:"Be Vietnam Pro",sans-serif; font-weight:600; font-size:38px; line-height:1.34; color:#EDE6D6; text-shadow:0 2px 18px rgba(0,0,0,0.88); }
+    .ch02-amber { color:#FFAE3B; } .ch02-blood { color:#FF4A4F; } .ch02-steel { color:#A9E4E6; }
+    .ch02-rule { position:absolute; height:3px; background:#FFAE3B; }
+    .ch02-lockbox { border:3px solid #A9E4E6; }
+    .ch02-fx { position:absolute; inset:0; pointer-events:none; }
+    .ch02-scrim-top { z-index:5; background:linear-gradient(180deg, rgba(5,8,10,0.72) 0%, rgba(5,8,10,0.20) 14%, rgba(5,8,10,0) 26%); }
+    .ch02-scrim-bottom { z-index:5; background:linear-gradient(180deg, rgba(5,8,10,0) 58%, rgba(5,8,10,0.58) 81%, rgba(5,8,10,0.90) 100%); }
+    .ch02-vignette { z-index:6; background:radial-gradient(ellipse 78% 74% at 50% 46%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.42) 82%, rgba(0,0,0,0.72) 100%); }
+    .ch02-grain { z-index:7; opacity:0.07; mix-blend-mode:overlay; background-size:360px 360px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    .ch02-dip { z-index:8; background:#05080A; opacity:0; }
   </style>
   <div id="root" data-composition-id="ch02" data-width="1920" data-height="1080">
-    <section class="clip ch02-shot" id="ch02-c02_card" data-start="-387.6667" data-duration="4.625" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_card-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_01_beasts_rain.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_card" data-start="0.000" data-duration="4.625" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_card-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_card-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_01_beasts_rain.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_card-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(90deg, rgba(5,8,10,0.88) 0%, rgba(5,8,10,0.55) 45%, rgba(5,8,10,0.25) 100%);"></div>
+      <p class="ch02-label ch02-amber" id="ch02-c02_card-label" style="position:absolute; left:140px; top:150px; width:800px;">CHƯƠNG 02</p>
+      <div class="ch02-rule" id="ch02-c02_card-rule" style="position:absolute; left:140px; top:208px; width:520px;"></div>
+      <h2 class="ch02-h" id="ch02-c02_card-t-a" data-layout-allow-overflow style="position:absolute; left:140px; top:240px; width:1650px;font-size:128px;">THỨ TỰ ƯU TIÊN</h2>
+      <h2 class="ch02-h" id="ch02-c02_card-t-b" data-layout-allow-overflow data-layout-allow-overlap style="position:absolute; left:140px; top:375px; width:1650px;font-size:128px;">VÀ CÁI GIÁ</h2>
+      <h2 class="ch02-h" id="ch02-c02_card-t-c" data-layout-allow-overflow data-layout-allow-overlap style="position:absolute; left:140px; top:510px; width:1650px;font-size:128px;">CỦA SỰ <span class="ch02-amber">SINH TỒN</span></h2>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s01" data-start="-383.0417" data-duration="17.791666666666668" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s01-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_01_beasts_rain.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s01" data-start="4.625" data-duration="17.792" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s01-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s01-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_01_beasts_rain.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s01-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(180deg, rgba(194,30,42,0.10) 0%, rgba(5,8,10,0) 40%), linear-gradient(90deg, rgba(5,8,10,0.75) 0%, rgba(5,8,10,0.2) 55%, rgba(5,8,10,0) 75%);"></div>
+      <h2 class="ch02-h" id="ch02-c02_s01-big" data-layout-allow-overflow style="position:absolute; left:120px; top:120px; width:1650px;font-size:170px;">30 <span class="ch02-amber">GIÂY</span> SAU.</h2>
+      <p class="ch02-label" id="ch02-c02_s01-info" style="position:absolute; left:120px; top:320px; width:1100px;">HUYẾT DỰC THÚ</p>
+      <p class="ch02-body" id="ch02-c02_s01-info2" style="position:absolute; left:120px; top:370px; width:1200px;font-size:34px;">Quái vật Hạ Cấp · Dơi–thằn lằn · Sải cánh 2 m</p>
+      <h2 class="ch02-h ch02-blood" id="ch02-c02_s01-scream" style="position:absolute; left:120px; top:560px; width:1400px;font-size:64px;">TIẾNG HÉT ĐẦU TIÊN.</h2>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s02" data-start="-365.25" data-duration="21.583333333333332" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s02-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_02_courtyard_attack.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s02" data-start="22.417" data-duration="21.583" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s02-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s02-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_02_courtyard_attack.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s02-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(90deg, rgba(5,8,10,0.8) 0%, rgba(5,8,10,0.25) 60%, rgba(5,8,10,0) 80%);"></div>
+      <h2 class="ch02-h" id="ch02-c02_s02-big" data-layout-allow-overflow style="position:absolute; left:120px; top:110px; width:1500px;font-size:130px;">KHU D <span class="ch02-blood">VỠ TRẬN.</span></h2>
+      <p class="ch02-label ch02-steel" id="ch02-c02_s02-lock" style="position:absolute; left:120px; top:280px; width:1400px;">CỬA KHU AN TOÀN TRUNG TÂM — ĐÃ ĐÓNG</p>
+      <div class="ch02-lockbox" id="ch02-c02_s02-box" style="position:absolute; left:120px; top:345px; width:54px; height:38px; border:3px solid #A9E4E6;"></div>
+      <p class="ch02-body ch02-amber" id="ch02-c02_s02-quote" style="position:absolute; left:120px; top:440px; width:1300px;font-size:46px;">“CHẠY! VÀO HẦM TRÚ ẨN!”</p>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s03" data-start="-343.6667" data-duration="15.416666666666666" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s03-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_03_elu_khuA_cage.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s03" data-start="44.000" data-duration="15.417" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s03-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s03-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_03_elu_khuA_cage.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s03-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(180deg, rgba(5,8,10,0.78) 0%, rgba(5,8,10,0.35) 42%, rgba(5,8,10,0) 65%);"></div>
+      <p class="ch02-label ch02-steel" id="ch02-c02_s03-label" style="position:absolute; left:120px; top:90px; width:1200px;">KHU A · LỒNG CHẮN NĂNG LƯỢNG RIÊNG</p>
+      <h2 class="ch02-h" id="ch02-c02_s03-hero-a" data-layout-allow-overflow style="position:absolute; left:120px; top:150px; width:1700px;font-size:185px;">THỨ TỰ <span class="ch02-amber">ƯU TIÊN</span></h2>
+      <p class="ch02-body" id="ch02-c02_s03-body" style="position:absolute; left:120px; top:380px; width:1450px;">Mạng sống cũng được phân lô bán nền.</p>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s04" data-start="-328.25" data-duration="27.625" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s04-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_04_claw_slam.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s04" data-start="59.417" data-duration="27.625" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s04-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s04-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_04_claw_slam.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s04-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(90deg, rgba(5,8,10,0.82) 0%, rgba(5,8,10,0.3) 55%, rgba(5,8,10,0) 80%);"></div>
+      <div class="ch02-veil" id="ch02-c02_s04-flash" style="position:absolute; inset:0; pointer-events:none;background:#EDE6D6; opacity:0;"></div>
+      <h2 class="ch02-h ch02-blood" id="ch02-c02_s04-kett" style="position:absolute; left:120px; top:100px; width:1200px;font-size:150px;">KÉTTT!</h2>
+      <h2 class="ch02-h ch02-amber" id="ch02-c02_s04-cui" data-layout-allow-overflow style="position:absolute; left:120px; top:270px; width:1600px;font-size:150px;">CÚI XUỐNG!</h2>
+      <h2 class="ch02-h" id="ch02-c02_s04-phap" style="position:absolute; left:120px; top:450px; width:900px;font-size:110px;">PHẬP!</h2>
+      <p class="ch02-body" id="ch02-c02_s04-body" style="position:absolute; left:120px; top:610px; width:1350px;">Nước dãi axit tong tỏng ngay cạnh má cậu.</p>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s05" data-start="-300.625" data-duration="20.666666666666668" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s05-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_05_alpha_beast.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s05" data-start="87.042" data-duration="20.667" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s05-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s05-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_05_alpha_beast.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s05-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(90deg, rgba(5,8,10,0.85) 0%, rgba(5,8,10,0.35) 55%, rgba(5,8,10,0) 78%);"></div>
+      <p class="ch02-body" id="ch02-c02_s05-run" style="position:absolute; left:120px; top:120px; width:1300px;font-size:40px;">BỎ CHẠY — SẼ SỐNG.</p>
+      <div class="ch02-rule" id="ch02-c02_s05-rule" style="position:absolute; left:120px; top:190px; width:420px;"></div>
+      <h2 class="ch02-h" id="ch02-c02_s05-rush" data-layout-allow-overflow style="position:absolute; left:120px; top:300px; width:1500px;font-size:145px;">CẬU LAO TỚI.</h2>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s06" data-start="-279.9584" data-duration="23.125" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s06-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_06_arm_broken.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s06" data-start="107.708" data-duration="23.125" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s06-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s06-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_06_arm_broken.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s06-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(90deg, rgba(194,30,42,0.18) 0%, rgba(5,8,10,0.55) 45%, rgba(5,8,10,0) 75%);"></div>
+      <div class="ch02-veil" id="ch02-c02_s06-flash" style="position:absolute; inset:0; pointer-events:none;background:#C21E2A; opacity:0;"></div>
+      <h2 class="ch02-h ch02-blood" id="ch02-c02_s06-rac" data-layout-allow-overflow style="position:absolute; left:120px; top:90px; width:1200px;font-size:200px;">RẮC!</h2>
+      <h2 class="ch02-h" id="ch02-c02_s06-arm" data-layout-allow-overflow style="position:absolute; left:120px; top:310px; width:1500px;font-size:92px;">TAY TRÁI — GÃY GẬP.</h2>
+      <p class="ch02-label ch02-amber" id="ch02-c02_s06-press" style="position:absolute; left:120px; top:440px; width:1200px;">ÁP LỰC: NGÀN CÂN</p>
+      <p class="ch02-label" id="ch02-c02_s06-sys" style="position:absolute; left:120px; top:510px; width:1500px;">TÁC NHÂN: CHẤN THƯƠNG NGHIÊM TRỌNG + ĐE DỌA SINH MẠNG</p>
+      <p class="ch02-label ch02-steel" id="ch02-c02_s06-sys2" style="position:absolute; left:120px; top:560px; width:1200px;">CƠ CHẾ: TỐI ƯU HÓA CỤC BỘ</p>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s07" data-start="-256.8334" data-duration="22.333333333333332" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s07-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_07_bone_evolve.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s07" data-start="130.833" data-duration="22.333" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s07-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s07-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_07_bone_evolve.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s07-veil" style="position:absolute; inset:0; pointer-events:none;background: radial-gradient(ellipse 60% 55% at 35% 45%, rgba(255,122,26,0.22) 0%, rgba(5,8,10,0) 70%), linear-gradient(90deg, rgba(5,8,10,0.8) 0%, rgba(5,8,10,0.2) 60%, rgba(5,8,10,0) 82%);"></div>
+      <p class="ch02-label ch02-amber" id="ch02-c02_s07-r1" style="position:absolute; left:120px; top:120px; width:1300px;">TỦY XƯƠNG — SÔI SỤC</p>
+      <p class="ch02-body" id="ch02-c02_s07-r2" style="position:absolute; left:120px; top:190px; width:1400px;">Tái cấu trúc → xương thú săn mồi</p>
+      <p class="ch02-label ch02-blood" id="ch02-c02_s07-r3" style="position:absolute; left:120px; top:300px; width:1300px;">NĂNG LƯỢNG DỰ TRỮ: CẠN</p>
+      <h2 class="ch02-h ch02-amber" id="ch02-c02_s07-doi" style="position:absolute; left:120px; top:420px; width:1000px;font-size:150px;">ĐÓI.</h2>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s08" data-start="-234.5" data-duration="63.791666666666664" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s08-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_08_rebar_kill.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s08" data-start="153.167" data-duration="63.792" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s08-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s08-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_08_rebar_kill.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s08-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(180deg, rgba(5,8,10,0.82) 0%, rgba(5,8,10,0.45) 38%, rgba(5,8,10,0) 62%);"></div>
+      <div class="ch02-veil" id="ch02-c02_s08-flash" style="position:absolute; inset:0; pointer-events:none;background:#EDE6D6; opacity:0;"></div>
+      <h2 class="ch02-h ch02-amber" id="ch02-c02_s08-ghim" style="position:absolute; left:120px; top:90px; width:1000px;font-size:120px;">GHIM.</h2>
+      <h2 class="ch02-h" id="ch02-c02_s08-dam" style="position:absolute; left:140px; top:230px; width:1000px;font-size:120px;">ĐÂM.</h2>
+      <h2 class="ch02-h ch02-blood" id="ch02-c02_s08-phut" style="position:absolute; left:120px; top:370px; width:1100px;font-size:130px;">PHỤT!</h2>
+      <h2 class="ch02-h" id="ch02-c02_s08-nuoc" data-layout-allow-overflow style="position:absolute; left:120px; top:520px; width:1600px;font-size:76px;">MÁU QUÁI VẬT</h2>
+      <h2 class="ch02-h ch02-amber" id="ch02-c02_s08-nuoc2" data-layout-allow-overflow style="position:absolute; left:120px; top:610px; width:1600px;font-size:64px;">= NƯỚC THÁNH GIỮA SA MẠC.</h2>
+      <p class="ch02-body" id="ch02-c02_s08-body" style="position:absolute; left:120px; top:720px; width:1450px;">Cánh tay trái to hơn, sạm lại, cứng ngắc.</p>
+      <p class="ch02-label ch02-steel" id="ch02-c02_s08-mid1" style="position:absolute; left:120px; top:90px; width:1200px;">NHIÊN LIỆU LÀ CHÍNH CƠ THỂ CẬU</p>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s09" data-start="-170.7084" data-duration="23.625" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s09-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_09_after_kill.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s09" data-start="216.958" data-duration="23.625" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s09-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s09-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_09_after_kill.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s09-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(90deg, rgba(5,8,10,0.85) 0%, rgba(5,8,10,0.35) 55%, rgba(5,8,10,0) 80%);"></div>
+      <p class="ch02-body" id="ch02-c02_s09-quote" style="position:absolute; left:120px; top:120px; width:1450px;font-size:44px;">“MÀY GIẾT NÓ RỒI? VỚI DỊ NĂNG CẤP F?”</p>
+      <h2 class="ch02-h ch02-amber" id="ch02-c02_s09-doi" style="position:absolute; left:120px; top:300px; width:700px;font-size:90px;">ĐÓI.</h2>
+      <p class="ch02-label ch02-steel" id="ch02-c02_s09-gate" style="position:absolute; left:120px; top:440px; width:1300px;">CỔNG C-3 ĐÃ MỞ.</p>
+      <div class="ch02-rule" id="ch02-c02_s09-scan" style="position:absolute; left:120px; top:495px; width:560px; background:#7FD6D9;"></div>
+      <p class="ch02-body" id="ch02-c02_s09-body" style="position:absolute; left:120px; top:560px; width:1400px;">Cánh cửa kim loại từ từ mở ra.</p>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s10" data-start="-147.0834" data-duration="25.416666666666668" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s10-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_10_gate_C3.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s10" data-start="240.583" data-duration="25.417" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s10-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s10-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_10_gate_C3.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s10-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(180deg, rgba(5,8,10,0.85) 0%, rgba(5,8,10,0.4) 42%, rgba(5,8,10,0) 65%);"></div>
+      <div class="ch02-veil" id="ch02-c02_s10-flash" style="position:absolute; inset:0; pointer-events:none;background:#EDE6D6; opacity:0;"></div>
+      <p class="ch02-label ch02-steel" id="ch02-c02_s10-label" style="position:absolute; left:120px; top:90px; width:1300px;">HUY HIỆU: ĐỘI CỜ ĐỎ</p>
+      <p class="ch02-body" id="ch02-c02_s10-q1" style="position:absolute; left:120px; top:150px; width:1400px;">“ĐỦ NGƯỜI RỒI. ĐỢI CHUYẾN SAU.”</p>
+      <p class="ch02-body ch02-amber" id="ch02-c02_s10-q2" style="position:absolute; left:120px; top:240px; width:1300px;">“BÊN TRONG CÒN RỘNG MÀ!”</p>
+      <p class="ch02-label" id="ch02-c02_s10-loc" style="position:absolute; left:120px; top:330px; width:1600px;">HỆ THỐNG LỌC KHÍ CHỈ ĐỦ CHO 50 NGƯỜI.</p>
+      <h2 class="ch02-h ch02-blood" id="ch02-c02_s10-cut" data-layout-allow-overflow style="position:absolute; left:120px; top:400px; width:1400px;font-size:240px;">CÚT!</h2>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s11" data-start="-121.6667" data-duration="22.583333333333332" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s11-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_11_eyes_gate.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s11" data-start="266.000" data-duration="22.583" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s11-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s11-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_11_eyes_gate.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s11-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(90deg, rgba(5,8,10,0.88) 0%, rgba(5,8,10,0.4) 55%, rgba(5,8,10,0) 80%);"></div>
+      <div class="ch02-veil" id="ch02-c02_s11-flash" style="position:absolute; inset:0; pointer-events:none;background:#EDE6D6; opacity:0;"></div>
+      <p class="ch02-body" id="ch02-c02_s11-body" style="position:absolute; left:120px; top:110px; width:1500px;">Một cái nhìn không cảm xúc — đen đặc như vực thẳm.</p>
+      <h2 class="ch02-h" id="ch02-c02_s11-face" data-layout-allow-overflow style="position:absolute; left:120px; top:210px; width:1500px;font-size:92px;">CẬU GHI NHỚ <span class="ch02-amber">KHUÔN MẶT ĐÓ.</span></h2>
+      <h2 class="ch02-h ch02-blood" id="ch02-c02_s11-ram" style="position:absolute; left:120px; top:340px; width:900px;font-size:110px;">RẦM!</h2>
+      <p class="ch02-body" id="ch02-c02_s11-body2" style="position:absolute; left:120px; top:480px; width:1400px;">Tiếng cánh vỗ lại vang lên gần hơn.</p>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s12" data-start="-99.0834" data-duration="18.75" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s12-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_12_turn_back.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s12" data-start="288.583" data-duration="18.750" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s12-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s12-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_12_turn_back.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s12-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(90deg, rgba(5,8,10,0.85) 0%, rgba(5,8,10,0.35) 55%, rgba(5,8,10,0) 80%);"></div>
+      <p class="ch02-body" id="ch02-c02_s12-quote" style="position:absolute; left:120px; top:100px; width:1200px;">“Chúng ta… chết chắc rồi…”</p>
+      <h2 class="ch02-h" id="ch02-c02_s12-hero-a" data-layout-allow-overflow style="position:absolute; left:120px; top:180px; width:1700px;font-size:150px;">KHÔNG CHẾT ĐƯỢC.</h2>
+      <h2 class="ch02-h ch02-amber" id="ch02-c02_s12-hero-b" data-layout-allow-overflow style="position:absolute; left:120px; top:340px; width:1700px;font-size:118px;">ÍT NHẤT LÀ CHƯA PHẢI BÂY GIỜ.</h2>
+      <p class="ch02-body ch02-amber" id="ch02-c02_s12-body" style="position:absolute; left:120px; top:520px; width:1500px;">THỨC ĂN ĐANG BAY TỚI RẤT NHIỀU.</p>
     </section>
-    <section class="clip ch02-shot" id="ch02-c02_s13" data-start="-80.3334" data-duration="13.958333333333334" data-track-index="1">
-      <div class="ch02-cam" id="ch02-c02_s13-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_13_heart.jpg" alt="" /></div>
+    <section class="clip ch02-shot" id="ch02-c02_s13" data-start="307.333" data-duration="13.958" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s13-cam" data-layout-allow-overflow>
+        <div id="ch02-c02_s13-shake" style="position:absolute; inset:0;">
+          <img class="ch02-bg" src="assets/img/ch02_13_heart.jpg" alt="" />
+        </div></div>
+      <div class="ch02-veil" id="ch02-c02_s13-veil" style="position:absolute; inset:0; pointer-events:none;background: linear-gradient(180deg, rgba(5,8,10,0.8) 0%, rgba(5,8,10,0.35) 45%, rgba(5,8,10,0) 68%);"></div>
+      <p class="ch02-label ch02-amber" id="ch02-c02_s13-label" style="position:absolute; left:120px; top:100px; width:1300px;">TRÁI TIM — VẪN CÒN ẤM NÓNG</p>
+      <h2 class="ch02-h" id="ch02-c02_s13-a" data-layout-allow-overflow style="position:absolute; left:120px; top:180px; width:1500px;font-size:120px;">VẬY THÌ...</h2>
+      <h2 class="ch02-h" id="ch02-c02_s13-b" data-layout-allow-overflow style="position:absolute; left:120px; top:320px; width:1700px;font-size:118px;">SỐNG THEO CÁCH CỦA <span class="ch02-amber">LOÀI THÚ.</span></h2>
     </section>
-    <div class="ch02-fx ch02-grain" id="ch02-grain"></div>
-    <div class="ch02-fx ch02-dip" id="ch02-dip"></div>
+    <div class="ch02-fx ch02-scrim-top" id="ch02-scrim-top" data-layout-ignore></div>
+    <div class="ch02-fx ch02-scrim-bottom" id="ch02-scrim-bottom" data-layout-ignore></div>
+    <div class="ch02-fx ch02-vignette" id="ch02-vignette" data-layout-ignore></div>
+    <div class="ch02-fx ch02-grain" id="ch02-grain" data-layout-ignore></div>
+    <div class="ch02-fx ch02-dip" id="ch02-dip" data-layout-ignore></div>
   </div>
   <script>
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      const DUR = 321.2916666666667;
+      const DUR = 321.292;
       const reps = Math.max(1, Math.ceil(DUR / 4));
-      tl.fromTo("#ch02-c02_card-cam", { scale: 1.06 }, { scale: 1.14, duration: 4.625, ease: "none" }, -387.6667);
-      tl.fromTo("#ch02-c02_s01-cam", { scale: 1.06 }, { scale: 1.14, duration: 17.791666666666668, ease: "none" }, -383.0417);
-      tl.fromTo("#ch02-c02_s02-cam", { scale: 1.06 }, { scale: 1.14, duration: 21.583333333333332, ease: "none" }, -365.25);
-      tl.fromTo("#ch02-c02_s03-cam", { scale: 1.06 }, { scale: 1.14, duration: 15.416666666666666, ease: "none" }, -343.6667);
-      tl.fromTo("#ch02-c02_s04-cam", { scale: 1.06 }, { scale: 1.14, duration: 27.625, ease: "none" }, -328.25);
-      tl.fromTo("#ch02-c02_s05-cam", { scale: 1.06 }, { scale: 1.14, duration: 20.666666666666668, ease: "none" }, -300.625);
-      tl.fromTo("#ch02-c02_s06-cam", { scale: 1.06 }, { scale: 1.14, duration: 23.125, ease: "none" }, -279.9584);
-      tl.fromTo("#ch02-c02_s07-cam", { scale: 1.06 }, { scale: 1.14, duration: 22.333333333333332, ease: "none" }, -256.8334);
-      tl.fromTo("#ch02-c02_s08-cam", { scale: 1.06 }, { scale: 1.14, duration: 63.791666666666664, ease: "none" }, -234.5);
-      tl.fromTo("#ch02-c02_s09-cam", { scale: 1.06 }, { scale: 1.14, duration: 23.625, ease: "none" }, -170.7084);
-      tl.fromTo("#ch02-c02_s10-cam", { scale: 1.06 }, { scale: 1.14, duration: 25.416666666666668, ease: "none" }, -147.0834);
-      tl.fromTo("#ch02-c02_s11-cam", { scale: 1.06 }, { scale: 1.14, duration: 22.583333333333332, ease: "none" }, -121.6667);
-      tl.fromTo("#ch02-c02_s12-cam", { scale: 1.06 }, { scale: 1.14, duration: 18.75, ease: "none" }, -99.0834);
-      tl.fromTo("#ch02-c02_s13-cam", { scale: 1.06 }, { scale: 1.14, duration: 13.958333333333334, ease: "none" }, -80.3334);
-      tl.fromTo("#ch02-dip", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0);
       tl.fromTo("#ch02-grain", { backgroundPosition: "0px 0px" }, { backgroundPosition: "180px 120px", duration: 4, ease: "steps(23)", repeat: reps - 1 }, 0);
-      tl.to("#ch02-dip", { opacity: 1, duration: 0.6, ease: "power2.in" }, Math.max(0, DUR - 0.6));
+      tl.fromTo("#ch02-c02_card-cam", { scale: 1.06, xPercent: -0.6, yPercent: 0.4 }, { scale: 1.14, xPercent: 0.6, yPercent: -0.5, duration: 4.625, ease: "none" }, 0.000);
+      tl.fromTo("#ch02-c02_card-label", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.350);
+      tl.fromTo("#ch02-c02_card-rule", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.400);
+      tl.fromTo("#ch02-c02_card-t-a", { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" }, 0.500);
+      tl.fromTo("#ch02-c02_card-t-b", { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" }, 0.700);
+      tl.fromTo("#ch02-c02_card-t-c", { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" }, 0.900);
+      tl.fromTo("#ch02-c02_s01-cam", { scale: 1.06, xPercent: -1, yPercent: 0.4 }, { scale: 1.15, xPercent: 0.8, yPercent: -0.5, duration: 17.792, ease: "none" }, 4.625);
+      tl.fromTo("#ch02-c02_s01-big", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power4.out" }, 5.345);
+      tl.fromTo("#ch02-c02_s01-info", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 7.833);
+      tl.fromTo("#ch02-c02_s01-info2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 8.613);
+      tl.fromTo("#ch02-c02_s01-scream", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power4.out" }, 19.490);
+      tl.fromTo("#ch02-c02_s02-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.4 }, { scale: 1.14, xPercent: 0.9, yPercent: -0.5, duration: 21.583, ease: "none" }, 22.417);
+      tl.fromTo("#ch02-c02_s02-big", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" }, 29.374);
+      tl.fromTo("#ch02-c02_s02-lock", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 32.954);
+      tl.fromTo("#ch02-c02_s02-box", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 33.354);
+      tl.fromTo("#ch02-c02_s02-quote", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power4.out" }, 39.203);
+      tl.fromTo("#ch02-c02_s02-shake", { x: 10, y: 6 }, { x: -7, y: -4, duration: 0.14, ease: "power2.out" }, 39.283);
+      tl.to("#ch02-c02_s02-shake", { x: 0, y: 0, duration: 0.16, ease: "power2.out" }, 39.423);
+      tl.fromTo("#ch02-c02_s03-cam", { scale: 1.06, xPercent: -0.5, yPercent: 0.4 }, { scale: 1.12, xPercent: 0.5, yPercent: -0.5, duration: 15.417, ease: "none" }, 44.000);
+      tl.fromTo("#ch02-c02_s03-label", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 44.620);
+      tl.fromTo("#ch02-c02_s03-hero-a", { opacity: 0, y: 56 }, { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" }, 53.378);
+      tl.to("#ch02-c02_s03-hero-a", { opacity: 0, y: -18, duration: 0.3, ease: "power1.in" }, 54.784);
+      tl.fromTo("#ch02-c02_s03-body", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 55.054);
+      tl.fromTo("#ch02-c02_s04-cam", { scale: 1.06, xPercent: -1, yPercent: 0.4 }, { scale: 1.16, xPercent: 1, yPercent: -0.5, duration: 27.625, ease: "none" }, 59.417);
+      tl.fromTo("#ch02-c02_s04-kett", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.22, ease: "power4.out" }, 59.837);
+      tl.fromTo("#ch02-c02_s04-cui", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.25, ease: "power4.out" }, 63.717);
+      tl.fromTo("#ch02-c02_s04-phap", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.22, ease: "power4.out" }, 70.065);
+      tl.fromTo("#ch02-c02_s04-shake", { x: 10, y: 6 }, { x: -7, y: -4, duration: 0.14, ease: "power2.out" }, 70.065);
+      tl.to("#ch02-c02_s04-shake", { x: 0, y: 0, duration: 0.16, ease: "power2.out" }, 70.205);
+      tl.fromTo("#ch02-c02_s04-flash", { opacity: 0.85 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 70.065);
+      tl.fromTo("#ch02-c02_s04-body", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 77.143);
+      tl.fromTo("#ch02-c02_s05-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.4 }, { scale: 1.1, xPercent: 0.4, yPercent: -0.5, duration: 14.481, ease: "none" }, 87.042);
+      tl.to("#ch02-c02_s05-cam", { scale: 1.16, xPercent: 0.9, yPercent: -0.4, duration: 5, ease: "power2.in" }, 101.523);
+      tl.fromTo("#ch02-c02_s05-run", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 92.142);
+      tl.fromTo("#ch02-c02_s05-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, 92.842);
+      tl.fromTo("#ch02-c02_s05-rush", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, 101.943);
+      tl.fromTo("#ch02-c02_s06-cam", { scale: 1.06, xPercent: -1, yPercent: 0.4 }, { scale: 1.15, xPercent: 0.8, yPercent: -0.5, duration: 23.125, ease: "none" }, 107.708);
+      tl.fromTo("#ch02-c02_s06-rac", { opacity: 0, y: 16, rotation: 6 }, { opacity: 1, y: 0, duration: 0.2, ease: "power4.out", rotation: 6 }, 108.028);
+      tl.fromTo("#ch02-c02_s06-shake", { x: 10, y: 6 }, { x: -7, y: -4, duration: 0.14, ease: "power2.out" }, 108.108);
+      tl.to("#ch02-c02_s06-shake", { x: 0, y: 0, duration: 0.16, ease: "power2.out" }, 108.248);
+      tl.fromTo("#ch02-c02_s06-flash", { opacity: 0.85 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 108.108);
+      tl.fromTo("#ch02-c02_s06-arm", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" }, 109.308);
+      tl.fromTo("#ch02-c02_s06-press", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 110.908);
+      tl.fromTo("#ch02-c02_s06-sys", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 121.050);
+      tl.fromTo("#ch02-c02_s06-sys2", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 124.330);
+      tl.fromTo("#ch02-c02_s07-cam", { scale: 1.06, xPercent: -0.7, yPercent: 0.4 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.5, duration: 22.333, ease: "none" }, 130.833);
+      tl.fromTo("#ch02-c02_s07-r1", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 131.353);
+      tl.fromTo("#ch02-c02_s07-r2", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 137.838);
+      tl.fromTo("#ch02-c02_s07-r3", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 144.140);
+      tl.fromTo("#ch02-c02_s07-doi", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, 148.720);
+      tl.fromTo("#ch02-c02_s07-veil", { opacity: 0.55 }, { opacity: 1, duration: 1.2, ease: "power1.inOut" }, 131.433);
+      tl.to("#ch02-c02_s07-veil", { opacity: 0.65, duration: 1.2, ease: "power1.inOut" }, 132.633);
+      tl.to("#ch02-c02_s07-veil", { opacity: 1, duration: 1.2, ease: "power1.inOut" }, 137.433);
+      tl.to("#ch02-c02_s07-veil", { opacity: 0.65, duration: 1.2, ease: "power1.inOut" }, 138.633);
+      tl.to("#ch02-c02_s07-veil", { opacity: 1, duration: 1.2, ease: "power1.inOut" }, 143.433);
+      tl.to("#ch02-c02_s07-veil", { opacity: 0.65, duration: 1.2, ease: "power1.inOut" }, 144.633);
+      tl.fromTo("#ch02-c02_s08-cam", { scale: 1.06, xPercent: -1, yPercent: 0.4 }, { scale: 1.15, xPercent: 1, yPercent: -0.5, duration: 63.792, ease: "none" }, 153.167);
+      tl.fromTo("#ch02-c02_s08-ghim", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.25, ease: "power4.out" }, 182.942);
+      tl.fromTo("#ch02-c02_s08-dam", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.25, ease: "power4.out" }, 185.642);
+      tl.fromTo("#ch02-c02_s08-phut", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.22, ease: "power4.out" }, 190.420);
+      tl.fromTo("#ch02-c02_s08-shake", { x: 10, y: 6 }, { x: -7, y: -4, duration: 0.14, ease: "power2.out" }, 190.500);
+      tl.to("#ch02-c02_s08-shake", { x: 0, y: 0, duration: 0.16, ease: "power2.out" }, 190.640);
+      tl.fromTo("#ch02-c02_s08-flash", { opacity: 0.85 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 190.500);
+      tl.fromTo("#ch02-c02_s08-nuoc", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 197.062);
+      tl.fromTo("#ch02-c02_s08-nuoc2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 199.342);
+      tl.fromTo("#ch02-c02_s08-body", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 210.004);
+      tl.fromTo("#ch02-c02_s08-mid1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 161.167);
+      tl.to("#ch02-c02_s08-mid1", { opacity: 0, y: -14, duration: 0.3, ease: "power1.in" }, 165.551);
+      tl.fromTo("#ch02-c02_s09-cam", { scale: 1.06, xPercent: -0.6, yPercent: 0.4 }, { scale: 1.12, xPercent: 0.6, yPercent: -0.5, duration: 23.625, ease: "none" }, 216.958);
+      tl.fromTo("#ch02-c02_s09-quote", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 217.578);
+      tl.fromTo("#ch02-c02_s09-doi", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 223.697);
+      tl.to("#ch02-c02_s09-doi", { opacity: 0.35, duration: 0.8, ease: "power1.inOut" }, 226.277);
+      tl.fromTo("#ch02-c02_s09-gate", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 229.529);
+      tl.fromTo("#ch02-c02_s09-scan", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power2.out" }, 229.529);
+      tl.fromTo("#ch02-c02_s09-body", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 233.872);
+      tl.fromTo("#ch02-c02_s10-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.4 }, { scale: 1.14, xPercent: 0.8, yPercent: -0.5, duration: 25.417, ease: "none" }, 240.583);
+      tl.fromTo("#ch02-c02_s10-label", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 248.326);
+      tl.fromTo("#ch02-c02_s10-q1", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 245.420);
+      tl.fromTo("#ch02-c02_s10-q2", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 254.994);
+      tl.fromTo("#ch02-c02_s10-loc", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 258.161);
+      tl.fromTo("#ch02-c02_s10-cut", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.2, ease: "power4.out" }, 262.441);
+      tl.fromTo("#ch02-c02_s10-flash", { opacity: 0.85 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 262.441);
+      tl.fromTo("#ch02-c02_s10-shake", { x: 10, y: 6 }, { x: -7, y: -4, duration: 0.14, ease: "power2.out" }, 262.441);
+      tl.to("#ch02-c02_s10-shake", { x: 0, y: 0, duration: 0.16, ease: "power2.out" }, 262.581);
+      tl.fromTo("#ch02-c02_s11-cam", { scale: 1.06, xPercent: -0.5, yPercent: 0.4 }, { scale: 1.18, xPercent: 0.5, yPercent: -0.5, duration: 22.583, ease: "none" }, 266.000);
+      tl.fromTo("#ch02-c02_s11-body", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 273.100);
+      tl.fromTo("#ch02-c02_s11-face", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, 277.890);
+      tl.fromTo("#ch02-c02_s11-ram", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.22, ease: "power4.out" }, 280.105);
+      tl.fromTo("#ch02-c02_s11-shake", { x: 10, y: 6 }, { x: -7, y: -4, duration: 0.14, ease: "power2.out" }, 280.185);
+      tl.to("#ch02-c02_s11-shake", { x: 0, y: 0, duration: 0.16, ease: "power2.out" }, 280.325);
+      tl.fromTo("#ch02-c02_s11-flash", { opacity: 0.85 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 280.185);
+      tl.fromTo("#ch02-c02_s11-body2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 283.685);
+      tl.fromTo("#ch02-c02_s12-cam", { scale: 1.06, xPercent: 0.6, yPercent: 0.4 }, { scale: 1.08, xPercent: -0.6, yPercent: -0.5, duration: 6.670, ease: "none" }, 288.583);
+      tl.to("#ch02-c02_s12-cam", { scale: 1.14, xPercent: -0.2, yPercent: -0.3, duration: 8, ease: "power1.inOut" }, 295.253);
+      tl.fromTo("#ch02-c02_s12-quote", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 289.103);
+      tl.fromTo("#ch02-c02_s12-hero-a", { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, 295.673);
+      tl.fromTo("#ch02-c02_s12-hero-b", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, 297.173);
+      tl.to("#ch02-c02_s12-hero-a", { opacity: 0, y: -16, duration: 0.3, ease: "power1.in" }, 299.712);
+      tl.to("#ch02-c02_s12-hero-b", { opacity: 0, y: -16, duration: 0.3, ease: "power1.in" }, 299.812);
+      tl.fromTo("#ch02-c02_s12-body", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 303.962);
+      tl.fromTo("#ch02-c02_s13-cam", { scale: 1.06, xPercent: -0.6, yPercent: 0.4 }, { scale: 1.15, xPercent: 0.6, yPercent: -0.5, duration: 13.958, ease: "none" }, 307.333);
+      tl.fromTo("#ch02-c02_s13-label", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 311.533);
+      tl.fromTo("#ch02-c02_s13-a", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 316.214);
+      tl.fromTo("#ch02-c02_s13-b", { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" }, 317.414);
+      tl.fromTo("#ch02-dip", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 4.125);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 4.675);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 21.917);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 22.467);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 43.500);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 44.050);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 58.917);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 59.467);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 86.542);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 87.092);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 107.208);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 107.758);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 130.333);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 130.883);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 152.667);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 153.217);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 216.458);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 217.008);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 240.083);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 240.633);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 265.500);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 266.050);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 288.083);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 288.633);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 306.833);
+      tl.to("#ch02-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 307.383);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.6, ease: "power2.in" }, 320.692);
       window.__timelines["ch02"] = tl;
     })();
   </script>

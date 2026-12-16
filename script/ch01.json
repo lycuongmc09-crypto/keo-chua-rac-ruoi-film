@@ -12,7 +12,7 @@
    "slug": "Khu Vành Đai — đêm. Bốn đứa trẻ núp dưới tòa nhà hoang, sát Bức Tường Ngăn Cách.",
    "start": 0.0,
    "duration": 35.708333333333336,
-   "end": 35.7083,
+   "end": 35.708333333333336,
    "lines": [
     {
      "id": "c01_s01_l01",
@@ -85,9 +85,9 @@
    "id": "c01_s02",
    "image": "ch01_02_candy",
    "slug": "Trong hốc tối ẩm ướt: viên kẹo hổ phách sáng bập bùng như nhịp tim, sạch sẽ đến vô lý.",
-   "start": 35.7083,
+   "start": 35.708333333333336,
    "duration": 26.833333333333332,
-   "end": 62.5417,
+   "end": 62.541666666666664,
    "lines": [
     {
      "id": "c01_s02_l01",
@@ -147,7 +147,7 @@
    "id": "c01_s03",
    "image": "ch01_03_boy_burning",
    "slug": "Nuốt kẹo: không ngọt, chỉ nóng. Dung nham xé thực quản, ngã vật xuống, xương cốt gãy rồi liền lại.",
-   "start": 62.5417,
+   "start": 62.541666666666664,
    "duration": 20.208333333333332,
    "end": 82.75,
    "lines": [
@@ -208,7 +208,7 @@
    "slug": "Hiện tại 2307. Phòng trọ khu D. Chuông báo thức, tỉnh giấc, mồ hôi ướt đẫm.",
    "start": 89.75,
    "duration": 22.583333333333332,
-   "end": 112.3333,
+   "end": 112.33333333333333,
    "lines": [
     {
      "id": "c01_s04_l01",
@@ -255,9 +255,9 @@
    "id": "c01_s05",
    "image": "ch01_05_mirror",
    "slug": "Gương: chàng trai 18 tuổi góc cạnh, khắc khổ. Hôm nay là ngày Phân Định.",
-   "start": 112.3333,
+   "start": 112.33333333333333,
    "duration": 15.708333333333334,
-   "end": 128.0417,
+   "end": 128.04166666666666,
    "lines": [
     {
      "id": "c01_s05_l01",
@@ -304,9 +304,9 @@
    "id": "c01_s06",
    "image": "ch01_06_tube_calendar",
    "slug": "Tuýp Dinh Dưỡng Tổng Hợp vị táo nhân tạo. Đồng phục xám tro Bắc Đại. Lịch điện tử 15/9/2307: An toàn.",
-   "start": 128.0417,
+   "start": 128.04166666666666,
    "duration": 32.666666666666664,
-   "end": 160.7083,
+   "end": 160.70833333333334,
    "lines": [
     {
      "id": "c01_s06_l01",
@@ -379,9 +379,9 @@
    "id": "c01_s07",
    "image": "ch01_07_megacity",
    "slug": "Siêu Thành Hoa Hạ số 4 dưới Vòm Lá Chắn. Trường Bắc Đại nằm giữa Khu B và Khu A.",
-   "start": 160.7083,
+   "start": 160.70833333333334,
    "duration": 13.75,
-   "end": 174.4583,
+   "end": 174.45833333333334,
    "lines": [
     {
      "id": "c01_s07_l01",
@@ -415,9 +415,9 @@
    "id": "c01_s08",
    "image": "ch01_08_school_crowd",
    "slug": "Sân trường Bắc Đại đông nghẹt, hàng ngàn học viên xếp hàng trước Sảnh Thức Tỉnh.",
-   "start": 174.4583,
+   "start": 174.45833333333334,
    "duration": 16.583333333333332,
-   "end": 191.0417,
+   "end": 191.04166666666666,
    "lines": [
     {
      "id": "c01_s08_l01",
@@ -451,9 +451,9 @@
    "id": "c01_s09",
    "image": "ch01_09_class_divide",
    "slug": "Khoảng cách giàu nghèo. Lão Hắc ước có dị năng hệ Sản Xuất. Thanh Tra Giám Sát mặc quân phục đen trên bục cao.",
-   "start": 191.0417,
+   "start": 191.04166666666666,
    "duration": 28.375,
-   "end": 219.4167,
+   "end": 219.41666666666666,
    "lines": [
     {
      "id": "c01_s09_l01",
@@ -513,9 +513,9 @@
    "id": "c01_s10",
    "image": "ch01_10_glass_chamber",
    "slug": "Cỗ máy hình lồng kính. Giám khảo mắt máy: 'Bước vào. Thả lỏng. Không kháng cự.' Khí gas và áp lực từ trường.",
-   "start": 219.4167,
+   "start": 219.41666666666666,
    "duration": 28.625,
-   "end": 248.0417,
+   "end": 248.04166666666666,
    "lines": [
     {
      "id": "c01_s10_l01",
@@ -588,9 +588,9 @@
    "id": "c01_s11",
    "image": "ch01_11_inside_chamber",
    "slug": "Tần Vũ đứng im trong lồng kính. Tế bào ăn lấy áp lực, cơ thể tiến hóa. Nuốt ngược máu.",
-   "start": 248.0417,
+   "start": 248.04166666666666,
    "duration": 31.416666666666668,
-   "end": 279.4583,
+   "end": 279.4583333333333,
    "lines": [
     {
      "id": "c01_s11_l01",
@@ -650,7 +650,7 @@
    "id": "c01_s12",
    "image": "ch01_12_examiner",
    "slug": "Bảng chỉ số: 0 / Không / Bình thường. Hồ sơ: Cường hóa cơ bắp sơ cấp (Biến dị ẩn) — Cấp F. 'Kế tiếp!'",
-   "start": 279.4583,
+   "start": 279.4583333333333,
    "duration": 26.291666666666668,
    "end": 305.75,
    "lines": [
@@ -714,7 +714,7 @@
    "slug": "Tiếng cười nhạo. Cậu đói. Xương sườn cứng gấp đôi. Nhìn thế giới khác đi. 'Chúng ta là gia súc.'",
    "start": 305.75,
    "duration": 56.458333333333336,
-   "end": 362.2083,
+   "end": 362.2083333333333,
    "lines": [
     {
      "id": "c01_s13_l01",
@@ -813,9 +813,9 @@
    "id": "c01_s14",
    "image": "ch01_14_dome_crack",
    "slug": "Còi báo động. Vòm Lá Chắn nứt. Vết nứt tím như mắt quỷ. Viên kẹo muốn cậu ăn thịt.",
-   "start": 362.2083,
+   "start": 362.2083333333333,
    "duration": 25.458333333333332,
-   "end": 387.6667,
+   "end": 387.6666666666667,
    "lines": [
     {
      "id": "c01_s14_l01",

@@ -16,11 +16,11 @@ from datetime import datetime
 from PIL import Image, ImageEnhance, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MANIFEST = os.path.join(ROOT, "script", "image_manifest_v2.json")
-RAW = os.path.join(ROOT, ".tmp", "raw2")
+MANIFEST = os.environ.get("IMG_MANIFEST") or os.path.join(ROOT, "script", "image_manifest_v2.json")
+RAW = os.environ.get("IMG_RAW") or os.path.join(ROOT, ".tmp", "raw2")
 OUT = os.path.join(ROOT, "assets", "img")
-LOG = os.path.join(ROOT, ".tmp", "gen_images2.log")
-STATUS = os.path.join(ROOT, ".tmp", "gen_status2.json")
+LOG = os.environ.get("IMG_LOG") or os.path.join(ROOT, ".tmp", "gen_images2.log")
+STATUS = os.environ.get("IMG_STATUS") or os.path.join(ROOT, ".tmp", "gen_status2.json")
 MIN_INTERVAL = 46.0
 W, H = 1280, 720
 

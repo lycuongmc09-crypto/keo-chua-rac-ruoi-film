@@ -1,0 +1,21 @@
+{
+  "style_prefix": "Cinematic film still, dark realistic 2.5D, 35mm anamorphic, fine film grain, high detail, no text, no letters, no logo. ",
+  "style_suffix": "",
+  "images": [
+    {
+      "id": "ch01_09_class_divide",
+      "seed": 9909,
+      "prompt": "Wide architectural shot: a tall steel mesh fence divides a foggy school plaza, on the left a clean bright plaza with a sleek glass tower and a silver luxury air-car, on the right a dark muddy yard crowded with poor students in worn ash-grey uniforms, cold blue-grey light, strong social contrast, cinematic, no visible faces."
+    },
+    {
+      "id": "ch01_10_glass_chamber",
+      "seed": 9910,
+      "prompt": "A huge vertical glass cylinder filled with swirling glowing cyan-green smoke stands at the center of a dark industrial examination hall, thick steel rings and tangled cables around it, wet reflective floor, rows of dark consoles in shadow, no people, cold sci-fi lighting, cinematic."
+    },
+    {
+      "id": "ch01_13_crowd_mock",
+      "seed": 9913,
+      "prompt": "Over the shoulder of a lone teenage boy in a worn ash-grey school uniform with a dark backpack, facing a blurred crowd of mocking students in grey uniforms in a huge dim examination hall, cold teal-grey light, shallow depth of field, no visible face, cinematic and oppressive."
+    }
+  ]
+}

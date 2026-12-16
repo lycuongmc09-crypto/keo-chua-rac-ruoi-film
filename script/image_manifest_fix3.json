@@ -1,0 +1,21 @@
+{
+  "style_prefix": "Cinematic film still, dark realistic 2.5D, 35mm anamorphic, fine film grain, high detail, no text, no letters, no logo. ",
+  "style_suffix": "",
+  "images": [
+    {
+      "id": "ch03_07_kneel",
+      "seed": 9307,
+      "prompt": "Low angle in a ruined bloodstained courtyard at night: a blood-soaked teenage boy in a torn ash-grey uniform is forced down on one knee, head raised defiant, while an elderly man in a spotless flowing white robe stands before him seen from behind in the foreground, white cloth shoes on wet stone, cold blue-grey fog, cinematic standoff."
+    },
+    {
+      "id": "ch03_09_back_walk",
+      "seed": 9309,
+      "prompt": "Back view of a serene elderly man in a long spotless white robe walking away through drifting smoke and light blood-rain across a ruined courtyard, white cloth shoes, five teachers following in the distance, cold blue-grey fog, cinematic."
+    },
+    {
+      "id": "ch03_11_amber_eyes",
+      "seed": 9311,
+      "prompt": "Extreme close-up in near darkness: the blood-smeared face of a gaunt 18-year-old Vietnamese youth lying back, eyes WIDE OPEN staring at the camera with bright amber-gold predator glow in the irises, pupils narrowed to slits, golden light reflecting on wet blood, cold black-blue shadows, terrifying and beautiful, 85mm."
+    }
+  ]
+}

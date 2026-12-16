@@ -1,94 +1,354 @@
 <template>
-  <style>
-    #root {
-      position: absolute; inset: 0; overflow: hidden;
-      background: #05080A; color: #EDE6D6;
-      font-family: "Be Vietnam Pro", sans-serif;
-    }
-    .ch01-shot { position: absolute; inset: 0; overflow: hidden; z-index: 1; background: #05080A; }
-    .ch01-cam { position: absolute; left: -3%; top: -3%; width: 106%; height: 106%; }
-    .ch01-bg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-    .ch01-fx { position: absolute; inset: 0; pointer-events: none; }
-    .ch01-grain {
-      z-index: 7; opacity: 0.07; mix-blend-mode: overlay; background-size: 360px 360px;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    }
-    .ch01-dip { z-index: 8; background: #05080A; opacity: 0; }
-  </style>
-  <div id="root" data-composition-id="ch01" data-width="1920" data-height="1080">
-    <section class="clip ch01-shot" id="ch01-c01_s01" data-start="0.0" data-duration="35.708333333333336" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s01-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_01_wall_kids.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s02" data-start="35.7083" data-duration="26.833333333333332" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s02-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_02_candy.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s03" data-start="62.5417" data-duration="20.208333333333332" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s03-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_03_boy_burning.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_title" data-start="82.75" data-duration="7.0" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_title-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_07_megacity.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s04" data-start="89.75" data-duration="22.583333333333332" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s04-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_04_wakeup.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s05" data-start="112.3333" data-duration="15.708333333333334" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s05-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_05_mirror.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s06" data-start="128.0417" data-duration="32.666666666666664" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s06-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_06_tube_calendar.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s07" data-start="160.7083" data-duration="13.75" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s07-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_07_megacity.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s08" data-start="174.4583" data-duration="16.583333333333332" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s08-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_08_school_crowd.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s09" data-start="191.0417" data-duration="28.375" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s09-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_09_class_divide.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s10" data-start="219.4167" data-duration="28.625" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s10-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_10_glass_chamber.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s11" data-start="248.0417" data-duration="31.416666666666668" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s11-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_11_inside_chamber.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s12" data-start="279.4583" data-duration="26.291666666666668" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s12-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_12_examiner.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s13" data-start="305.75" data-duration="56.458333333333336" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s13-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_13_crowd_mock.jpg" alt="" /></div>
-    </section>
-    <section class="clip ch01-shot" id="ch01-c01_s14" data-start="362.2083" data-duration="25.458333333333332" data-track-index="1">
-      <div class="ch01-cam" id="ch01-c01_s14-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_14_dome_crack.jpg" alt="" /></div>
-    </section>
-    <div class="ch01-fx ch01-grain" id="ch01-grain"></div>
-    <div class="ch01-fx ch01-dip" id="ch01-dip"></div>
-  </div>
-  <script>
-    (function () {
-      window.__timelines = window.__timelines || {};
-      const tl = gsap.timeline({ paused: true });
-      const DUR = 387.6666666666667;
-      const reps = Math.max(1, Math.ceil(DUR / 4));
-      tl.fromTo("#ch01-c01_s01-cam", { scale: 1.06 }, { scale: 1.14, duration: 35.708333333333336, ease: "none" }, 0.0);
-      tl.fromTo("#ch01-c01_s02-cam", { scale: 1.06 }, { scale: 1.14, duration: 26.833333333333332, ease: "none" }, 35.7083);
-      tl.fromTo("#ch01-c01_s03-cam", { scale: 1.06 }, { scale: 1.14, duration: 20.208333333333332, ease: "none" }, 62.5417);
-      tl.fromTo("#ch01-c01_title-cam", { scale: 1.06 }, { scale: 1.14, duration: 7.0, ease: "none" }, 82.75);
-      tl.fromTo("#ch01-c01_s04-cam", { scale: 1.06 }, { scale: 1.14, duration: 22.583333333333332, ease: "none" }, 89.75);
-      tl.fromTo("#ch01-c01_s05-cam", { scale: 1.06 }, { scale: 1.14, duration: 15.708333333333334, ease: "none" }, 112.3333);
-      tl.fromTo("#ch01-c01_s06-cam", { scale: 1.06 }, { scale: 1.14, duration: 32.666666666666664, ease: "none" }, 128.0417);
-      tl.fromTo("#ch01-c01_s07-cam", { scale: 1.06 }, { scale: 1.14, duration: 13.75, ease: "none" }, 160.7083);
-      tl.fromTo("#ch01-c01_s08-cam", { scale: 1.06 }, { scale: 1.14, duration: 16.583333333333332, ease: "none" }, 174.4583);
-      tl.fromTo("#ch01-c01_s09-cam", { scale: 1.06 }, { scale: 1.14, duration: 28.375, ease: "none" }, 191.0417);
-      tl.fromTo("#ch01-c01_s10-cam", { scale: 1.06 }, { scale: 1.14, duration: 28.625, ease: "none" }, 219.4167);
-      tl.fromTo("#ch01-c01_s11-cam", { scale: 1.06 }, { scale: 1.14, duration: 31.416666666666668, ease: "none" }, 248.0417);
-      tl.fromTo("#ch01-c01_s12-cam", { scale: 1.06 }, { scale: 1.14, duration: 26.291666666666668, ease: "none" }, 279.4583);
-      tl.fromTo("#ch01-c01_s13-cam", { scale: 1.06 }, { scale: 1.14, duration: 56.458333333333336, ease: "none" }, 305.75);
-      tl.fromTo("#ch01-c01_s14-cam", { scale: 1.06 }, { scale: 1.14, duration: 25.458333333333332, ease: "none" }, 362.2083);
-      tl.fromTo("#ch01-dip", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0);
-      tl.fromTo("#ch01-grain", { backgroundPosition: "0px 0px" }, { backgroundPosition: "180px 120px", duration: 4, ease: "steps(23)", repeat: reps - 1 }, 0);
-      tl.to("#ch01-dip", { opacity: 1, duration: 0.6, ease: "power2.in" }, Math.max(0, DUR - 0.6));
-      window.__timelines["ch01"] = tl;
-    })();
-  </script>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#05080A;color:#EDE6D6;font-family:"Be Vietnam Pro",sans-serif}
+.ch01-shot{position:absolute;inset:0;overflow:hidden;z-index:1;background:#05080A}
+.ch01-cam{position:absolute;left:-3%;top:-3%;width:106%;height:106%}
+.ch01-bg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
+.ch01-veil{position:absolute;inset:0;pointer-events:none}
+.ch01-h{position:absolute;margin:0;font-family:"Anton",sans-serif;font-weight:400;line-height:.94;letter-spacing:.012em;color:#EDE6D6;text-shadow:0 6px 30px rgba(0,0,0,.62)}
+.ch01-label{position:absolute;margin:0;font-family:"Oswald",sans-serif;font-weight:700;letter-spacing:.18em;font-size:30px;line-height:1.3;color:#9FB4BA;text-shadow:0 2px 14px rgba(0,0,0,.85)}
+.ch01-body{position:absolute;margin:0;font-family:"Be Vietnam Pro",sans-serif;font-weight:600;font-size:38px;line-height:1.34;color:#EDE6D6;text-shadow:0 2px 18px rgba(0,0,0,.88)}
+.ch01-amber{color:#FFAE3B}.ch01-blood{color:#FF4A4F}.ch01-steel{color:#A9E4E6}.ch01-green{color:#5FE08A}
+.ch01-rule{position:absolute;height:3px;background:#FFAE3B;transform-origin:left center}
+.ch01-fx{position:absolute;inset:0;pointer-events:none}
+.ch01-scrim-top{z-index:5;background:linear-gradient(180deg,rgba(5,8,10,.72) 0%,rgba(5,8,10,.20) 14%,rgba(5,8,10,0) 26%)}
+.ch01-scrim-bottom{z-index:5;background:linear-gradient(180deg,rgba(5,8,10,0) 58%,rgba(5,8,10,.58) 81%,rgba(5,8,10,.90) 100%)}
+.ch01-vignette{z-index:6;background:radial-gradient(ellipse 78% 74% at 50% 46%,rgba(0,0,0,0) 52%,rgba(0,0,0,.42) 82%,rgba(0,0,0,.72) 100%)}
+.ch01-grain{z-index:7;opacity:.07;mix-blend-mode:overlay;background-size:360px 360px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ch01-dip{z-index:8;background:#05080A;opacity:0}
+.ch01-panel{position:absolute;background:linear-gradient(90deg,rgba(4,7,9,.96) 0%,rgba(4,7,9,.90) 62%,rgba(4,7,9,.55) 84%,rgba(4,7,9,0) 100%)}
+.ch01-stamp{border:6px solid #C21E2A;color:#FF4A4F;padding:10px 22px;display:inline-block}
+</style>
+<div id="root" data-composition-id="ch01" data-width="1920" data-height="1080">
+<!-- s01 -->
+<section class="clip ch01-shot" id="ch01-c01_s01" data-start="0.0" data-duration="35.708333333333336" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s01-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_01_wall_kids.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:radial-gradient(ellipse at 30% 40%,rgba(58,107,114,.22),rgba(5,8,10,.55) 75%)"></div>
+<div id="ch01-c01_s01-loc" style="position:absolute;left:120px;top:90px;width:900px" data-layout-allow-overflow>
+<p class="ch01-label ch01-amber" style="position:static">KHU VÀNH ĐAI · SIÊU THÀNH HOA HẠ SỐ 4</p>
+<div class="ch01-rule" id="ch01-c01_s01-rule" style="position:relative;width:260px;margin:14px 0"></div>
+<p class="ch01-label" style="position:static">2296 — MƯỜI MỘT NĂM TRƯỚC</p></div>
+<p class="ch01-h" id="ch01-c01_s01-dare" style="left:120px;top:560px;font-size:72px">“VỀ BÚ MẸ ĐI!”</p>
+<p class="ch01-body" id="ch01-c01_s01-crawl" style="left:120px;top:680px;width:780px;font-size:34px">Bò qua sắt gỉ — về phía chân tường.</p>
+</section>
+<!-- s02 -->
+<section class="clip ch01-shot" id="ch01-c01_s02" data-start="35.708333333333336" data-duration="26.833333333333332" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s02-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_02_candy.jpg" alt=""/></div>
+<div class="ch01-veil" id="ch01-c01_s02-glow" data-layout-ignore style="background:radial-gradient(circle at 46% 62%,rgba(255,174,59,.55),rgba(255,122,26,.22) 28%,transparent 62%);opacity:.45"></div>
+<div class="ch01-veil" id="ch01-c01_s02-ring1" style="background:radial-gradient(circle at 46% 62%,transparent 18%,rgba(255,174,59,.28) 19%,transparent 21%);opacity:0"></div>
+<div class="ch01-veil" id="ch01-c01_s02-ring2" style="background:radial-gradient(circle at 46% 62%,transparent 30%,rgba(255,174,59,.20) 31%,transparent 33%);opacity:0"></div>
+<p class="ch01-label ch01-amber" id="ch01-c01_s02-label" style="left:120px;top:92px">VẬT THỂ KHÔNG XÁC ĐỊNH</p>
+<h2 class="ch01-h" id="ch01-c01_s02-stmt" style="left:120px;top:176px;font-size:104px">LÀ MỘT VIÊN KẸO.</h2>
+<div class="ch01-veil" id="ch01-c01_s02-wash" style="background:radial-gradient(circle at 46% 60%,rgba(255,174,59,.75),rgba(255,122,26,.28) 55%,transparent 80%);opacity:0"></div>
+</section>
+<!-- s03 -->
+<section class="clip ch01-shot" id="ch01-c01_s03" data-start="62.541666666666664" data-duration="20.208333333333332" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s03-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_03_boy_burning.jpg" alt=""/></div>
+<div class="ch01-veil" id="ch01-c01_s03-veins" style="background:radial-gradient(circle at 50% 45%,rgba(255,122,26,.34),transparent 58%);opacity:.35;mix-blend-mode:screen"></div>
+<h2 class="ch01-h ch01-amber" id="ch01-c01_s03-uc" style="left:120px;top:230px;font-size:220px">ỰC.</h2>
+<div id="ch01-c01_s03-stack" style="position:absolute;left:120px;top:500px;width:1100px" data-layout-allow-overflow>
+<h2 class="ch01-h" id="ch01-c01_s03-a" style="position:relative;font-size:96px">KHÔNG NGỌT.</h2>
+<h2 class="ch01-h ch01-amber" id="ch01-c01_s03-b" data-layout-allow-overlap style="position:relative;font-size:96px">CHỈ THẤY NÓNG.</h2></div>
+<p class="ch01-body" id="ch01-c01_s03-fall" style="left:120px;top:720px;font-size:34px">Ngã vật xuống. Xương cốt gãy — rồi liền lại.</p>
+</section>
+<!-- title -->
+<section class="clip ch01-shot" id="ch01-c01_title" data-start="82.75" data-duration="7.0" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_title-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_07_megacity.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:linear-gradient(180deg,rgba(5,8,10,.62),rgba(5,8,10,.45) 55%,rgba(5,8,10,.78))"></div>
+<div class="ch01-veil" id="ch01-c01_title-ember" style="background:radial-gradient(circle at 72% 22%,rgba(255,174,59,.28),transparent 42%);opacity:0"></div>
+<div class="ch01-rule" id="ch01-c01_title-rule" style="left:140px;top:170px;width:520px"></div>
+<div id="ch01-c01_title-main" style="position:absolute;left:140px;top:200px;width:1600px" data-layout-allow-overlap>
+<h2 class="ch01-h" id="ch01-c01_title-a" style="position:relative;font-size:230px"><span class="ch01-amber">KẸO</span> CHÚA</h2>
+<h2 class="ch01-h" id="ch01-c01_title-b" style="position:relative;font-size:230px">RÁC RƯỞI</h2></div>
+<p class="ch01-label ch01-amber" id="ch01-c01_title-ep" style="left:140px;top:700px;font-size:40px">TẬP 1</p>
+<p class="ch01-body" id="ch01-c01_title-sub" style="left:320px;top:692px;font-size:44px">VIÊN KẸO CỦA CHÚA VÀ CHIẾC LỒNG KÍNH</p>
+</section>
+<!-- s04 -->
+<section class="clip ch01-shot" id="ch01-c01_s04" data-start="89.75" data-duration="22.583333333333332" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s04-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_04_wakeup.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:linear-gradient(90deg,rgba(5,8,10,.78),transparent 62%)"></div>
+<div id="ch01-c01_s04-loc" style="position:absolute;left:120px;top:90px;width:950px" data-layout-allow-overflow>
+<p class="ch01-label ch01-amber" style="position:static">15 · 09 · 2307</p>
+<div class="ch01-rule" id="ch01-c01_s04-rule" style="position:relative;width:220px;margin:14px 0"></div>
+<p class="ch01-label" style="position:static;color:#EDE6D6">KHU D (HẠ LƯU) · SIÊU THÀNH HOA HẠ SỐ 4</p></div>
+<h2 class="ch01-h" id="ch01-c01_s04-dream" style="left:120px;top:580px;font-size:88px">LẠI LÀ GIẤC MƠ ĐÓ.</h2>
+</section>
+<!-- s05 -->
+<section class="clip ch01-shot" id="ch01-c01_s05" data-start="112.33333333333333" data-duration="15.708333333333334" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s05-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_05_mirror.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:linear-gradient(270deg,rgba(5,8,10,.85),transparent 58%)"></div>
+<div id="ch01-c01_s05-type" style="position:absolute;right:110px;top:140px;width:760px;text-align:right" data-layout-allow-overflow>
+<p class="ch01-label ch01-amber" id="ch01-c01_s05-age" style="position:static">MƯỜI TÁM TUỔI</p>
+<h2 class="ch01-h" id="ch01-c01_s05-big" data-layout-allow-overlap style="position:relative;font-size:150px;margin-top:58px">PHÂN ĐỊNH</h2>
+<p class="ch01-body" id="ch01-c01_s05-quote" style="position:static;font-size:36px;margin-top:22px">“Hôm nay là ngày Phân Định.”</p></div>
+<p class="ch01-body" id="ch01-c01_s05-last" style="right:110px;top:650px;width:700px;text-align:right;font-size:34px">Ngày định đoạt số phận của mọi thanh niên tròn mười tám tuổi.</p>
+</section>
+<!-- s06 -->
+<section class="clip ch01-shot" id="ch01-c01_s06" data-start="128.04166666666666" data-duration="32.666666666666664" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s06-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_06_tube_calendar.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:linear-gradient(90deg,rgba(5,8,10,.82),transparent 64%)"></div>
+<div id="ch01-c01_s06-tube" style="position:absolute;left:120px;top:90px;width:820px" data-layout-allow-overflow>
+<p class="ch01-label ch01-amber" style="position:static">DINH DƯỠNG TỔNG HỢP</p>
+<p class="ch01-label" style="position:static;margin-top:12px">VỊ TÁO NHÂN TẠO — CẤP CHO CƯ DÂN KHU D</p></div>
+<p class="ch01-h" id="ch01-c01_s06-call" style="left:120px;top:330px;font-size:64px;width:1000px">“TẦN VŨ! MÀY ĐI CHƯA? TRỄ RỒI!”</p>
+<div id="ch01-c01_s06-cal" style="position:absolute;left:120px;top:540px;width:900px" data-layout-allow-overflow>
+<p class="ch01-label ch01-steel" style="position:static">VÒM NĂNG LƯỢNG: ỔN ĐỊNH</p>
+<h2 class="ch01-h ch01-green" id="ch01-c01_s06-safe" data-layout-allow-overlap style="position:relative;font-size:120px;">AN TOÀN</h2></div>
+<p class="ch01-body" id="ch01-c01_s06-last" style="left:120px;top:730px;font-size:36px">...như một lời mỉa mai.</p>
+</section>
+<!-- s07 -->
+<section class="clip ch01-shot" id="ch01-c01_s07" data-start="160.70833333333334" data-duration="13.75" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s07-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_07_megacity.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:linear-gradient(180deg,rgba(5,8,10,.45),transparent 45%,rgba(5,8,10,.55))"></div>
+<div id="ch01-c01_s07-dome" style="position:absolute;left:130px;top:90px;width:700px">
+<p class="ch01-label ch01-steel" style="position:static">VÒM LÁ CHẮN</p>
+<div class="ch01-rule" id="ch01-c01_s07-r1" style="position:relative;width:240px;margin-top:12px;background:#7FD6D9"></div></div>
+<div id="ch01-c01_s07-acad" style="position:absolute;right:120px;top:660px;width:700px;text-align:right">
+<p class="ch01-label" id="ch01-c01_s07-acad-label" style="position:static">HỌC VIỆN BẮC ĐẠI</p>
+<div class="ch01-rule" id="ch01-c01_s07-r2" style="position:relative;width:240px;margin:12px 0 0 auto;background:#EDE6D6"></div></div>
+<p class="ch01-label ch01-amber" id="ch01-c01_s07-mid" style="left:120px;top:560px">GIỮA KHU B VÀ KHU A</p>
+</section>
+<!-- s08 -->
+<section class="clip ch01-shot" id="ch01-c01_s08" data-start="174.45833333333334" data-duration="16.583333333333332" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s08-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_08_school_crowd.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:linear-gradient(180deg,rgba(5,8,10,.68),rgba(5,8,10,.25) 45%,rgba(5,8,10,.72))"></div>
+<div id="ch01-c01_s08-a" style="position:absolute;left:120px;top:120px;width:760px">
+<h2 class="ch01-h ch01-steel" id="ch01-c01_s08-ah" style="position:relative;font-size:110px">KHU A</h2>
+<div class="ch01-rule" id="ch01-c01_s08-ra" style="position:relative;width:420px;margin:16px 0;background:#7FD6D9"></div>
+<p class="ch01-body" id="ch01-c01_s08-ab" style="position:static;font-size:36px">XE BAY RIÊNG · GIÁP NANO<br/>ÁNH MẮT NGẠO NGHỄ</p></div>
+<div id="ch01-c01_s08-d" style="position:absolute;right:120px;top:120px;width:760px;text-align:right">
+<h2 class="ch01-h ch01-amber" id="ch01-c01_s08-dh" style="position:relative;font-size:110px">KHU D</h2>
+<div class="ch01-rule" id="ch01-c01_s08-rd" style="position:relative;width:420px;margin:16px 0 16px auto"></div>
+<p class="ch01-body" id="ch01-c01_s08-db" style="position:static;font-size:36px">ĐI BỘ · ĐỒNG PHỤC SỜN CŨ<br/>CO CỤM</p></div>
+</section>
+<!-- s09 -->
+<section class="clip ch01-shot" id="ch01-c01_s09" data-start="191.04166666666666" data-duration="28.375" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s09-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_09_class_divide.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:linear-gradient(90deg,rgba(5,8,10,.80),transparent 62%)"></div>
+<p class="ch01-label" id="ch01-c01_s09-sup" style="left:120px;top:100px">THANH TRA GIÁM SÁT</p>
+<div id="ch01-c01_s09-plate" style="position:absolute;left:120px;top:380px;width:800px" data-layout-allow-overflow>
+<p class="ch01-label ch01-steel" id="ch01-c01_s09-sbd" style="position:static">SBD</p>
+<h2 class="ch01-h" id="ch01-c01_s09-num" style="position:relative;font-size:170px">4099</h2>
+<p class="ch01-body" id="ch01-c01_s09-name" style="position:static;font-size:44px;margin-top:10px">TẦN VŨ</p></div>
+<p class="ch01-body" id="ch01-c01_s09-wish" style="left:120px;top:700px;font-size:36px">“Chúc may mắn, người anh em.”</p>
+</section>
+<!-- s10 -->
+<section class="clip ch01-shot" id="ch01-c01_s10" data-start="219.41666666666666" data-duration="28.625" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s10-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_10_glass_chamber.jpg" alt=""/></div>
+<div class="ch01-veil" style="background:linear-gradient(90deg,rgba(5,8,10,.82),transparent 60%)"></div>
+<div id="ch01-c01_s10-quote" style="position:absolute;left:120px;top:110px;width:900px" data-layout-allow-overflow>
+<h2 class="ch01-h" id="ch01-c01_s10-q1" style="position:relative;font-size:88px">BƯỚC VÀO.</h2>
+<h2 class="ch01-h" id="ch01-c01_s10-q2" style="position:relative;font-size:88px">THẢ LỎNG.</h2>
+<h2 class="ch01-h ch01-blood" id="ch01-c01_s10-q3" style="position:relative;font-size:88px">KHÔNG KHÁNG CỰ.</h2></div>
+<div id="ch01-c01_s10-gas" style="position:absolute;left:120px;top:480px;width:800px">
+<p class="ch01-label ch01-steel" id="ch01-c01_s10-g1" style="position:static">KÍCH THÍCH TỐ</p>
+<p class="ch01-label" id="ch01-c01_s10-g2" style="position:static;margin-top:10px">ÁP LỰC TỪ TRƯỜNG ↑</p></div>
+<h2 class="ch01-h ch01-amber" id="ch01-c01_s10-pain" style="left:120px;top:620px;font-size:150px">ĐAU.</h2>
+</section>
+<!-- s11 -->
+<section class="clip ch01-shot" id="ch01-c01_s11" data-start="248.04166666666666" data-duration="31.416666666666668" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s11-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_11_inside_chamber.jpg" alt=""/></div>
+<div class="ch01-veil" id="ch01-c01_s11-pulse" style="background:radial-gradient(circle at 50% 78%,rgba(255,174,59,.38),transparent 55%);opacity:.25"></div>
+<div class="ch01-veil" style="background:linear-gradient(180deg,rgba(5,8,10,.72),transparent 42%,rgba(5,8,10,.55))"></div>
+<h2 class="ch01-h" id="ch01-c01_s11-a" style="left:120px;top:100px;font-size:84px;width:1500px">TẾ BÀO KHÔNG PHÓNG NĂNG LƯỢNG.</h2>
+<h2 class="ch01-h ch01-amber" id="ch01-c01_s11-b" style="left:120px;top:210px;font-size:84px">CHÚNG ĂN LẤY ÁP LỰC.</h2>
+<div style="position:absolute;right:120px;top:360px;width:700px;text-align:right">
+<p class="ch01-label" id="ch01-c01_s11-r1" style="position:static">NĂNG LƯỢNG PHÁT RA — 0</p>
+<p class="ch01-label" id="ch01-c01_s11-r2" style="position:static;margin-top:14px">MẬT ĐỘ XƯƠNG SƯỜN ×2</p>
+<p class="ch01-label" id="ch01-c01_s11-r3" style="position:static;margin-top:14px">OXY HÓA — TỐI ĐA</p></div>
+<p class="ch01-body" id="ch01-c01_s11-last" style="left:120px;top:690px;font-size:38px">NUỐT NGƯỢC MÁU.</p>
+</section>
+<!-- s12 -->
+<section class="clip ch01-shot" id="ch01-c01_s12" data-start="279.4583333333333" data-duration="26.291666666666668" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s12-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_12_examiner.jpg" alt=""/></div>
+<div class="ch01-panel" id="ch01-c01_s12-panel" style="left:0;top:0;width:1150px;height:100%"></div>
+<div style="position:absolute;left:120px;top:90px;width:960px" data-layout-allow-overflow>
+<p class="ch01-label" id="ch01-c01_s12-r1" style="position:static">NĂNG LƯỢNG GIẢI PHÓNG — <span class="ch01-steel">0</span></p>
+<p class="ch01-label" id="ch01-c01_s12-r2" style="position:static;margin-top:16px">NGUYÊN TỐ TƯƠNG THÍCH — <span class="ch01-steel">KHÔNG</span></p>
+<p class="ch01-label" id="ch01-c01_s12-r3" style="position:static;margin-top:16px">CHỈ SỐ TINH THẦN — <span class="ch01-steel">BÌNH THƯỜNG</span></p>
+<p class="ch01-body" id="ch01-c01_s12-dn" style="position:static;font-size:36px;margin-top:28px">DỊ NĂNG: CƯỜNG HÓA CƠ BẮP SƠ CẤP (BIẾN DỊ ẨN)</p></div>
+<div id="ch01-c01_s12-stampwrap" style="position:absolute;right:180px;top:220px" data-layout-allow-overlap>
+<span class="ch01-h ch01-stamp" id="ch01-c01_s12-stamp" style="position:relative;font-size:180px">CẤP F</span></div>
+<p class="ch01-label ch01-blood" id="ch01-c01_s12-pot" style="left:120px;top:560px;font-size:44px">TIỀM NĂNG: 0</p>
+<h2 class="ch01-h" id="ch01-c01_s12-next" style="left:120px;top:640px;font-size:96px">KẾ TIẾP!</h2>
+<div class="ch01-veil" id="ch01-c01_s12-flash" data-layout-allow-occlusion style="background:#EDE6D6;opacity:0"></div>
+</section>
+<!-- s13 -->
+<section class="clip ch01-shot" id="ch01-c01_s13" data-start="305.75" data-duration="56.458333333333336" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s13-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_13_crowd_mock.jpg" alt=""/></div>
+<div class="ch01-veil" id="ch01-c01_s13-veil" style="background:linear-gradient(180deg,rgba(58,107,114,.18),rgba(5,8,10,.55));opacity:.15"></div>
+<div class="ch01-veil" style="background:linear-gradient(90deg,rgba(5,8,10,.80),transparent 60%)"></div>
+<h2 class="ch01-h" id="ch01-c01_s13-mock1" style="left:120px;top:100px;font-size:96px">CẤP F?</h2>
+<h2 class="ch01-h ch01-blood" id="ch01-c01_s13-mock2" style="left:120px;top:220px;font-size:120px">PHẾ VẬT.</h2>
+<div class="ch01-panel" id="ch01-c01_s13-plate" style="left:120px;top:430px;width:760px;height:110px;opacity:0"></div>
+<p class="ch01-label ch01-amber" id="ch01-c01_s13-bone" style="left:140px;top:470px;font-size:36px">XƯƠNG SƯỜN — CỨNG GẤP ĐÔI</p>
+<div id="ch01-c01_s13-hero" style="position:absolute;left:110px;top:250px;width:1700px" data-layout-allow-overlap>
+<h2 class="ch01-h" id="ch01-c01_s13-hero-a" style="position:relative;font-size:200px">CHÚNG TA</h2>
+<h2 class="ch01-h" id="ch01-c01_s13-hero-b" style="position:relative;font-size:210px">LÀ <span class="ch01-amber">GIA SÚC</span>.</h2></div>
+<div class="ch01-rule" id="ch01-c01_s13-herorule" style="left:120px;top:690px;width:900px;height:5px"></div>
+</section>
+<!-- s14 -->
+<section class="clip ch01-shot" id="ch01-c01_s14" data-start="362.2083333333333" data-duration="25.458333333333332" data-track-index="1">
+<div class="ch01-cam" id="ch01-c01_s14-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_14_dome_crack.jpg" alt=""/></div>
+<div class="ch01-veil" id="ch01-c01_s14-purple" style="background:radial-gradient(circle at 50% 8%,rgba(139,77,255,.42),transparent 55%);opacity:0"></div>
+<div class="ch01-veil" style="background:linear-gradient(180deg,rgba(5,8,10,.35),rgba(5,8,10,.78))"></div>
+<h2 class="ch01-h ch01-blood" id="ch01-c01_s14-warn" style="left:120px;top:100px;font-size:130px">CẢNH BÁO</h2>
+<div id="ch01-c01_s14-sys" style="position:absolute;left:120px;top:280px;width:1300px;background:rgba(5,8,10,.82);padding:22px 26px" data-layout-allow-overflow>
+<p class="ch01-label ch01-blood" style="position:static;font-size:32px">VÒM LÁ CHẮN KHU SỐ BỐN — RẠN NỨT CỤC BỘ</p>
+<p class="ch01-label ch01-steel" style="position:static;font-size:32px;margin-top:10px">XÂM NHẬP DẠNG BAY ĐÃ ĐƯỢC XÁC NHẬN</p></div>
+<div id="ch01-c01_s14-final" style="position:absolute;left:120px;top:560px;width:1600px" data-layout-allow-overflow>
+<h2 class="ch01-h" id="ch01-c01_s14-f1" style="position:relative;font-size:96px">LẦN NÀY...</h2>
+<h2 class="ch01-h ch01-amber" id="ch01-c01_s14-f2" style="position:relative;font-size:110px">NÓ MUỐN CẬU ĂN THỊT.</h2></div>
+</section>
+<div class="ch01-fx ch01-scrim-top" id="ch01-scrim-top" data-layout-ignore></div>
+<div class="ch01-fx ch01-scrim-bottom" id="ch01-scrim-bottom" data-layout-ignore></div>
+<div class="ch01-fx ch01-vignette" id="ch01-vignette" data-layout-ignore></div>
+<div class="ch01-fx ch01-grain" id="ch01-grain" data-layout-ignore></div>
+<div class="ch01-fx ch01-dip" id="ch01-dip" data-layout-ignore></div>
+</div>
+<script>
+(function(){
+window.__timelines = window.__timelines || {};
+const tl=gsap.timeline({paused:true});
+const DUR=387.6666666666667;
+/* cameras */
+tl.fromTo("#ch01-c01_s01-cam",{scale:1.06,xPercent:-0.8,yPercent:0.4},{scale:1.14,xPercent:0.7,yPercent:-0.5,duration:35.708,ease:"none"},0);
+tl.fromTo("#ch01-c01_s02-cam",{scale:1.06,xPercent:0,yPercent:0.3},{scale:1.14,xPercent:0.3,yPercent:-0.4,duration:26.833,ease:"none"},35.708);
+tl.fromTo("#ch01-c01_s03-cam",{scale:1.06,xPercent:0,yPercent:0},{scale:1.14,xPercent:0.4,yPercent:-0.6,duration:20.208,ease:"none"},62.542);
+tl.fromTo("#ch01-c01_title-cam",{scale:1.06,xPercent:0,yPercent:0},{scale:1.14,xPercent:0,yPercent:-0.5,duration:7,ease:"none"},82.75);
+tl.fromTo("#ch01-c01_s04-cam",{scale:1.06,xPercent:-0.7,yPercent:0.3},{scale:1.14,xPercent:0.6,yPercent:-0.4,duration:22.583,ease:"none"},89.75);
+tl.fromTo("#ch01-c01_s05-cam",{scale:1.06,xPercent:0,yPercent:0.2},{scale:1.14,xPercent:0.5,yPercent:-0.5,duration:15.708,ease:"none"},112.333);
+tl.fromTo("#ch01-c01_s06-cam",{scale:1.06,xPercent:-0.5,yPercent:0},{scale:1.13,xPercent:0.5,yPercent:-0.3,duration:32.667,ease:"none"},128.042);
+tl.fromTo("#ch01-c01_s07-cam",{scale:1.10,xPercent:1.4,yPercent:0},{scale:1.06,xPercent:-1.4,yPercent:0.2,duration:13.75,ease:"none"},160.708);
+tl.fromTo("#ch01-c01_s08-cam",{scale:1.06,xPercent:-0.6,yPercent:0.3},{scale:1.14,xPercent:0.6,yPercent:-0.4,duration:16.583,ease:"none"},174.458);
+tl.fromTo("#ch01-c01_s09-cam",{scale:1.06,xPercent:0,yPercent:0},{scale:1.14,xPercent:0.4,yPercent:-0.5,duration:28.375,ease:"none"},191.042);
+tl.fromTo("#ch01-c01_s10-cam",{scale:1.06,xPercent:-0.6,yPercent:0.2},{scale:1.14,xPercent:0.5,yPercent:-0.4,duration:28.625,ease:"none"},219.417);
+tl.fromTo("#ch01-c01_s11-cam",{scale:1.06,xPercent:0,yPercent:0.3},{scale:1.14,xPercent:0.3,yPercent:-0.5,duration:31.417,ease:"none"},248.042);
+tl.fromTo("#ch01-c01_s12-cam",{scale:1.06,xPercent:0,yPercent:0},{scale:1.13,xPercent:0.4,yPercent:-0.3,duration:26.292,ease:"none"},279.458);
+tl.fromTo("#ch01-c01_s13-cam",{scale:1.06,xPercent:-0.5,yPercent:0.3},{scale:1.14,xPercent:0.5,yPercent:-0.4,duration:56.458,ease:"none"},305.75);
+tl.fromTo("#ch01-c01_s14-cam",{scale:1.06,xPercent:0,yPercent:-0.3},{scale:1.14,xPercent:0.3,yPercent:0.4,duration:25.458,ease:"none"},362.208);
+/* dip + grain */
+tl.fromTo("#ch01-dip",{opacity:1},{opacity:0,duration:0.7,ease:"power2.out"},0);
+const reps=Math.max(1,Math.ceil(DUR/4));
+tl.fromTo("#ch01-grain",{backgroundPosition:"0px 0px"},{backgroundPosition:"180px 120px",duration:4,ease:"steps(23)",repeat:reps-1},0);
+/* cross cuts dips at major boundaries */
+[35.708,62.542,89.75,112.333,174.458,219.417,248.042,305.75,362.208].forEach(function(c){tl.to("#ch01-dip",{opacity:1,duration:0.45,ease:"power2.in"},c-0.5);tl.to("#ch01-dip",{opacity:0,duration:0.55,ease:"power2.out"},c+0.05);});
+/* s01 */
+tl.fromTo("#ch01-c01_s01-loc",{opacity:0,y:28},{opacity:1,y:0,duration:0.5,ease:"power3.out"},1.1);
+tl.fromTo("#ch01-c01_s01-rule",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.3);
+tl.fromTo("#ch01-c01_s01-dare",{opacity:0,y:36,scale:1.15},{opacity:1,y:0,scale:1,duration:0.35,ease:"power4.out"},21.18);
+tl.fromTo("#ch01-c01_s01-crawl",{opacity:0,x:-36},{opacity:1,x:0,duration:0.55,ease:"power3.out"},25.21);
+/* s02 breathing glow */
+tl.fromTo("#ch01-c01_s02-glow",{opacity:0.25,scale:1},{opacity:0.65,scale:1.25,duration:1.6,ease:"sine.inOut",yoyo:true,repeat:15},35.708);
+tl.fromTo("#ch01-c01_s02-ring1",{opacity:0,scale:0.9},{opacity:1,scale:1.15,duration:1.8,ease:"power2.out"},37);
+tl.to("#ch01-c01_s02-ring1",{opacity:0,duration:0.8},38.8);
+tl.fromTo("#ch01-c01_s02-ring2",{opacity:0,scale:0.9},{opacity:1,scale:1.12,duration:1.8,ease:"power2.out"},41);
+tl.to("#ch01-c01_s02-ring2",{opacity:0,duration:0.8},42.8);
+tl.fromTo("#ch01-c01_s02-label",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},40.95);
+tl.fromTo("#ch01-c01_s02-stmt",{opacity:0,y:44},{opacity:1,y:0,duration:0.5,ease:"power3.out"},44.5);
+tl.fromTo("#ch01-c01_s02-wash",{opacity:0},{opacity:0.85,duration:1.2,ease:"power2.out"},58);
+/* s03 */
+tl.fromTo("#ch01-c01_s03-uc",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:0.25,ease:"power4.out"},63.16);
+tl.to("#ch01-c01_s03-uc",{opacity:0,y:-20,duration:0.3,ease:"power1.in"},64.1);
+tl.fromTo("#ch01-c01_s03-a",{opacity:0,y:40},{opacity:1,y:0,duration:0.42,ease:"power3.out"},64.13);
+tl.fromTo("#ch01-c01_s03-b",{opacity:0,y:40},{opacity:1,y:0,duration:0.42,ease:"power3.out"},64.8);
+tl.fromTo("#ch01-c01_s03-fall",{opacity:0,y:30},{opacity:1,y:0,duration:0.5,ease:"power3.out"},71.27);
+tl.fromTo("#ch01-c01_s03-veins",{opacity:0.15},{opacity:0.55,duration:1.4,ease:"sine.inOut",yoyo:true,repeat:5},64.2);
+/* title */
+tl.fromTo("#ch01-c01_title-rule",{scaleX:0},{scaleX:1,duration:0.5,ease:"power3.out"},82.75);
+tl.fromTo("#ch01-c01_title-a",{opacity:0,y:60},{opacity:1,y:0,duration:0.5,ease:"power4.out"},83.25);
+tl.fromTo("#ch01-c01_title-b",{opacity:0,y:60},{opacity:1,y:0,duration:0.5,ease:"power4.out"},83.7);
+tl.fromTo("#ch01-c01_title-ep",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},84.35);
+tl.fromTo("#ch01-c01_title-sub",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},84.5);
+tl.fromTo("#ch01-c01_title-ember",{opacity:0},{opacity:0.7,duration:2,ease:"sine.inOut",yoyo:true,repeat:1},84.6);
+/* s04 */
+tl.fromTo("#ch01-c01_s04-loc",{opacity:0,y:28},{opacity:1,y:0,duration:0.5,ease:"power3.out"},90.55);
+tl.fromTo("#ch01-c01_s04-rule",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},90.8);
+tl.fromTo("#ch01-c01_s04-dream",{opacity:0,y:40},{opacity:1,y:0,duration:0.5,ease:"power3.out"},103.55);
+/* s05 */
+tl.fromTo("#ch01-c01_s05-age",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},112.94);
+tl.fromTo("#ch01-c01_s05-big",{opacity:0,y:50},{opacity:1,y:0,duration:0.5,ease:"power4.out"},113.1);
+tl.fromTo("#ch01-c01_s05-quote",{opacity:0,y:28},{opacity:1,y:0,duration:0.45,ease:"power3.out"},118.69);
+tl.fromTo("#ch01-c01_s05-last",{opacity:0,y:28},{opacity:1,y:0,duration:0.5,ease:"power3.out"},120.73);
+/* s06 */
+tl.fromTo("#ch01-c01_s06-tube",{opacity:0,y:28},{opacity:1,y:0,duration:0.5,ease:"power3.out"},128.64);
+tl.fromTo("#ch01-c01_s06-call",{opacity:0,y:36,scale:1.08},{opacity:1,y:0,scale:1,duration:0.32,ease:"power4.out"},143.41);
+tl.fromTo("#ch01-c01_s06-cal",{opacity:0,y:28},{opacity:1,y:0,duration:0.45,ease:"power3.out"},147.45);
+tl.fromTo("#ch01-c01_s06-safe",{opacity:0},{opacity:1,duration:0.25,ease:"power2.out"},151);
+tl.to("#ch01-c01_s06-safe",{opacity:0.35,duration:0.18},152.2);
+tl.to("#ch01-c01_s06-safe",{opacity:1,duration:0.18},152.5);
+tl.to("#ch01-c01_s06-safe",{opacity:0.35,duration:0.18},154);
+tl.to("#ch01-c01_s06-safe",{opacity:1,duration:0.18},154.3);
+tl.fromTo("#ch01-c01_s06-last",{opacity:0,y:28},{opacity:1,y:0,duration:0.5,ease:"power3.out"},155.73);
+/* s07 */
+tl.fromTo("#ch01-c01_s07-dome",{opacity:0,y:26},{opacity:1,y:0,duration:0.5,ease:"power3.out"},161.51);
+tl.fromTo("#ch01-c01_s07-r1",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},161.8);
+tl.fromTo("#ch01-c01_s07-acad",{opacity:0,y:26},{opacity:1,y:0,duration:0.5,ease:"power3.out"},161.7);
+tl.fromTo("#ch01-c01_s07-r2",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},162);
+tl.fromTo("#ch01-c01_s07-mid",{opacity:0,x:-30},{opacity:1,x:0,duration:0.5,ease:"power3.out"},168.46);
+/* s08 */
+tl.fromTo("#ch01-c01_s08-ah",{opacity:0,y:36},{opacity:1,y:0,duration:0.45,ease:"power3.out"},179.56);
+tl.fromTo("#ch01-c01_s08-ra",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},179.8);
+tl.fromTo("#ch01-c01_s08-ab",{opacity:0,y:26},{opacity:1,y:0,duration:0.45,ease:"power3.out"},180.1);
+tl.fromTo("#ch01-c01_s08-dh",{opacity:0,y:36},{opacity:1,y:0,duration:0.45,ease:"power3.out"},184);
+tl.fromTo("#ch01-c01_s08-rd",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},184.3);
+tl.fromTo("#ch01-c01_s08-db",{opacity:0,y:26},{opacity:1,y:0,duration:0.45,ease:"power3.out"},184.6);
+/* s09 */
+tl.fromTo("#ch01-c01_s09-sup",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},201.19);
+tl.fromTo("#ch01-c01_s09-sbd",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:"power3.out"},211.78);
+tl.fromTo("#ch01-c01_s09-num",{opacity:0,y:50,scale:1.12},{opacity:1,y:0,scale:1,duration:0.45,ease:"power4.out"},211.95);
+tl.fromTo("#ch01-c01_s09-name",{opacity:0,y:28},{opacity:1,y:0,duration:0.45,ease:"power3.out"},212.6);
+tl.fromTo("#ch01-c01_s09-wish",{opacity:0,y:28},{opacity:1,y:0,duration:0.45,ease:"power3.out"},216.56);
+/* s10 */
+tl.fromTo("#ch01-c01_s10-q1",{opacity:0,y:40},{opacity:1,y:0,duration:0.42,ease:"power3.out"},226.37);
+tl.fromTo("#ch01-c01_s10-q2",{opacity:0,y:40},{opacity:1,y:0,duration:0.42,ease:"power3.out"},227.2);
+tl.fromTo("#ch01-c01_s10-q3",{opacity:0,y:40},{opacity:1,y:0,duration:0.42,ease:"power3.out"},228.1);
+tl.fromTo("#ch01-c01_s10-g1",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},234.56);
+tl.fromTo("#ch01-c01_s10-g2",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},236);
+tl.fromTo("#ch01-c01_s10-pain",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:0.3,ease:"power4.out"},244.05);
+/* s11 */
+tl.fromTo("#ch01-c01_s11-a",{opacity:0,y:40},{opacity:1,y:0,duration:0.5,ease:"power3.out"},255.45);
+tl.fromTo("#ch01-c01_s11-b",{opacity:0,y:40},{opacity:1,y:0,duration:0.5,ease:"power3.out"},258.2);
+tl.fromTo("#ch01-c01_s11-r1",{opacity:0,x:30},{opacity:1,x:0,duration:0.45,ease:"power3.out"},263.21);
+tl.fromTo("#ch01-c01_s11-r2",{opacity:0,x:30},{opacity:1,x:0,duration:0.45,ease:"power3.out"},265.5);
+tl.fromTo("#ch01-c01_s11-r3",{opacity:0,x:30},{opacity:1,x:0,duration:0.45,ease:"power3.out"},267.8);
+tl.fromTo("#ch01-c01_s11-pulse",{opacity:0.1},{opacity:0.5,duration:1.6,ease:"sine.inOut",yoyo:true,repeat:5},255.5);
+tl.fromTo("#ch01-c01_s11-last",{opacity:0,y:28},{opacity:1,y:0,duration:0.5,ease:"power3.out"},272.05);
+/* s12 */
+tl.fromTo("#ch01-c01_s12-panel",{opacity:0},{opacity:1,duration:0.6,ease:"power2.out"},279.98);
+tl.fromTo("#ch01-c01_s12-r1",{opacity:0,x:-30},{opacity:1,x:0,duration:0.45,ease:"power3.out"},281.09);
+tl.fromTo("#ch01-c01_s12-r2",{opacity:0,x:-30},{opacity:1,x:0,duration:0.45,ease:"power3.out"},283.2);
+tl.fromTo("#ch01-c01_s12-r3",{opacity:0,x:-30},{opacity:1,x:0,duration:0.45,ease:"power3.out"},285.4);
+tl.fromTo("#ch01-c01_s12-dn",{opacity:0,y:28},{opacity:1,y:0,duration:0.5,ease:"power3.out"},289.5);
+tl.fromTo("#ch01-c01_s12-stamp",{opacity:0,scale:2.2,rotation:-6},{opacity:1,scale:1,rotation:-6,duration:0.22,ease:"power4.out"},294);
+tl.fromTo("#ch01-c01_s12-flash",{opacity:0.85},{opacity:0,duration:0.3,ease:"power2.out",immediateRender:false},294);
+tl.fromTo("#ch01-c01_s12-pot",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},296.5);
+tl.fromTo("#ch01-c01_s12-next",{opacity:0,scale:1.2},{opacity:1,scale:1,duration:0.3,ease:"power4.out"},304.04);
+/* s13 */
+tl.fromTo("#ch01-c01_s13-mock1",{opacity:0,y:36},{opacity:1,y:0,duration:0.4,ease:"power3.out"},312.55);
+tl.fromTo("#ch01-c01_s13-mock2",{opacity:0,scale:1.35},{opacity:1,scale:1,duration:0.28,ease:"power4.out"},317.05);
+tl.fromTo("#ch01-c01_s13-plate",{opacity:0},{opacity:1,duration:0.4,ease:"power2.out"},334.85);
+tl.fromTo("#ch01-c01_s13-bone",{opacity:0,y:24},{opacity:1,y:0,duration:0.45,ease:"power3.out"},335);
+tl.fromTo("#ch01-c01_s13-veil",{opacity:0.15},{opacity:0.75,duration:3,ease:"power2.out"},339.25);
+tl.to("#ch01-c01_s13-mock1",{opacity:0,y:-18,duration:0.4,ease:"power1.in"},349.5);
+tl.to("#ch01-c01_s13-mock2",{opacity:0,y:-18,duration:0.4,ease:"power1.in"},349.5);
+tl.to("#ch01-c01_s13-bone",{opacity:0,duration:0.4,ease:"power1.in"},349.5);
+tl.to("#ch01-c01_s13-plate",{opacity:0,duration:0.4,ease:"power1.in"},349.5);
+tl.fromTo("#ch01-c01_s13-hero-a",{opacity:0,y:60},{opacity:1,y:0,duration:0.45,ease:"power4.out"},354);
+tl.fromTo("#ch01-c01_s13-hero-b",{opacity:0,y:60,scale:1.06},{opacity:1,y:0,scale:1,duration:0.5,ease:"power4.out"},357.5);
+tl.fromTo("#ch01-c01_s13-herorule",{scaleX:0},{scaleX:1,duration:0.7,ease:"power3.out"},358.2);
+/* s14 */
+tl.fromTo("#ch01-c01_s14-purple",{opacity:0},{opacity:0.75,duration:4,ease:"power2.out"},373);
+tl.fromTo("#ch01-c01_s14-warn",{opacity:0,scale:1.3},{opacity:1,scale:1,duration:0.3,ease:"power4.out"},363.01);
+tl.to("#ch01-c01_s14-warn",{opacity:0.3,duration:0.16},365);
+tl.to("#ch01-c01_s14-warn",{opacity:1,duration:0.16},365.3);
+tl.to("#ch01-c01_s14-warn",{opacity:0.3,duration:0.16},367);
+tl.to("#ch01-c01_s14-warn",{opacity:1,duration:0.16},367.3);
+tl.fromTo("#ch01-c01_s14-sys",{opacity:0,y:30},{opacity:1,y:0,duration:0.45,ease:"power3.out"},363.5);
+tl.fromTo("#ch01-c01_s14-f1",{opacity:0,y:40},{opacity:1,y:0,duration:0.45,ease:"power3.out"},382.5);
+tl.fromTo("#ch01-c01_s14-f2",{opacity:0,y:50},{opacity:1,y:0,duration:0.5,ease:"power4.out"},384.2);
+tl.to("#ch01-dip",{opacity:1,duration:0.6,ease:"power2.in"},387.067);
+window.__timelines["ch01"] = tl;
+})();
+</script>
 </template>

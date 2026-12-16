@@ -1,7 +1,9 @@
 {
-  "name": "scaffold",
+  "name": "keo-chua-rac-ruoi-film",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
+  "description": "Keo Chua Rac Ruoi — Tap 1: a 17-minute cinematic 2.5D film built with HyperFrames",
   "scripts": {
     "dev": "npx --yes hyperframes@0.10.46 preview",
     "check": "npx --yes hyperframes@0.10.46 check",

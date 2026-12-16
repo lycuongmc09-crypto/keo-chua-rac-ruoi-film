@@ -1,0 +1,26 @@
+{
+  "style_prefix": "Cinematic film still, dark realistic 2.5D, 35mm anamorphic, fine film grain, high detail, no text, no letters, no logo. ",
+  "style_suffix": "",
+  "images": [
+    {
+      "id": "ch01_09_class_divide",
+      "seed": 9109,
+      "prompt": "Wide architectural shot of a brutalist academy plaza split by a tall steel-mesh fence at cold dawn: on the left a sleek black air-car parked on clean white paving beside a glass tower, a few students in dark armored uniforms walking away; on the right teenagers in worn grey uniforms crowd in mud and fog under a concrete overpass, small and distant. Cold blue-grey light, social divide, no close faces."
+    },
+    {
+      "id": "ch01_10_glass_chamber",
+      "seed": 9110,
+      "prompt": "A huge cylindrical glass test chamber dominates a dark industrial examination hall: thick steel rings around the glass, heavy cables snaking across wet concrete, swirling pale cyan-green gas inside, banks of monitors and an empty examiner console beside it, cold shafts of light from above, wide shot, no people."
+    },
+    {
+      "id": "ch01_11_inside_chamber",
+      "seed": 9111,
+      "prompt": "Teenage boy seen from behind inside a glass test chamber filled with swirling cyan-green gas: lean shoulders, fists clenched at his sides, torn grey school shirt, faint ember-orange glow in the veins of his neck and forearms, condensation and cold reflections on the curved glass, low angle, no face visible."
+    },
+    {
+      "id": "ch01_13_crowd_mock",
+      "seed": 9113,
+      "prompt": "Over-the-shoulder shot from behind a lone teenage boy in a worn grey school uniform holding a thin white paper sheet, shoulders tense, facing a blurred crowd of laughing students in grey uniforms who point at him inside a cold brutalist hall, harsh overhead light, shallow depth of field, no clear faces."
+    }
+  ]
+}

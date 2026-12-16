@@ -10,9 +10,9 @@
    "id": "c02_card",
    "image": "ch02_01_beasts_rain",
    "slug": "CHAPTER CARD: CHƯƠNG 2 — THỨ TỰ ƯU TIÊN VÀ CÁI GIÁ CỦA SỰ SINH TỒN",
-   "start": -387.6667,
+   "start": 0.0,
    "duration": 4.625,
-   "end": -383.0417,
+   "end": 4.625,
    "lines": [],
    "card": "chapter"
   },
@@ -20,9 +20,9 @@
    "id": "c02_s01",
    "image": "ch02_01_beasts_rain",
    "slug": "30 giây sau. Huyết Dực Thú lao xuống từ vết nứt như mưa tên. Tiếng hét đầu tiên.",
-   "start": -383.0417,
+   "start": 4.625,
    "duration": 17.791666666666668,
-   "end": -365.25,
+   "end": 22.416666666666668,
    "lines": [
     {
      "id": "c02_s01_l01",
@@ -69,9 +69,9 @@
    "id": "c02_s02",
    "image": "ch02_02_courtyard_attack",
    "slug": "Một nam sinh bị xé làm đôi. Khu D vỡ trận, giẫm đạp. Cửa Khu An Toàn Trung Tâm đã đóng.",
-   "start": -365.25,
+   "start": 22.416666666666668,
    "duration": 21.583333333333332,
-   "end": -343.6667,
+   "end": 44.0,
    "lines": [
     {
      "id": "c02_s02_l01",
@@ -118,9 +118,9 @@
    "id": "c02_s03",
    "image": "ch02_03_elu_khuA_cage",
    "slug": "Khu A: lồng chắn năng lượng riêng, an toàn, chờ thang máy VIP. 'Thứ tự ưu tiên.'",
-   "start": -343.6667,
+   "start": 44.0,
    "duration": 15.416666666666666,
-   "end": -328.25,
+   "end": 59.416666666666664,
    "lines": [
     {
      "id": "c02_s03_l01",
@@ -167,9 +167,9 @@
    "id": "c02_s04",
    "image": "ch02_04_claw_slam",
    "slug": "Tiếng rít sau lưng. Phản xạ sinh tồn: CÚI XUỐNG. Móng vuốt cắm phập chỗ đầu Lão Hắc. Nước dãi axit cạnh má.",
-   "start": -328.25,
+   "start": 59.416666666666664,
    "duration": 27.625,
-   "end": -300.625,
+   "end": 87.04166666666667,
    "lines": [
     {
      "id": "c02_s04_l01",
@@ -216,9 +216,9 @@
    "id": "c02_s05",
    "image": "ch02_05_alpha_beast",
    "slug": "Con quái vung cánh tát. Bỏ chạy thì sống. Nhưng Tần Vũ lao tới, húc vào mạn sườn, giơ tay trái đỡ đòn.",
-   "start": -300.625,
+   "start": 87.04166666666667,
    "duration": 20.666666666666668,
-   "end": -279.9584,
+   "end": 107.70833333333333,
    "lines": [
     {
      "id": "c02_s05_l01",
@@ -265,9 +265,9 @@
    "id": "c02_s06",
    "image": "ch02_06_arm_broken",
    "slug": "Rắc! Tay trái gãy gập. Văng vào tường, hộc máu. Đau... rồi cơn đói. Dị năng kích hoạt: tối ưu hóa cục bộ.",
-   "start": -279.9584,
+   "start": 107.70833333333333,
    "duration": 23.125,
-   "end": -256.8334,
+   "end": 130.83333333333334,
    "lines": [
     {
      "id": "c02_s06_l01",
@@ -314,9 +314,9 @@
    "id": "c02_s07",
    "image": "ch02_07_bone_evolve",
    "slug": "Tủy xương sôi sục. Xương vỡ hòa tan, tái cấu trúc thành xương đặc của thú săn mồi. Đói đến mòn dạ dày.",
-   "start": -256.8334,
+   "start": 130.83333333333334,
    "duration": 22.333333333333332,
-   "end": -234.5,
+   "end": 153.16666666666666,
    "lines": [
     {
      "id": "c02_s07_l01",
@@ -363,9 +363,9 @@
    "id": "c02_s08",
    "image": "ch02_08_rebar_kill",
    "slug": "Quái lao tới. Thanh sắt gỉ. Tay trái ghim cổ họng, tay phải đâm mắt. Máu bắn vào miệng — như nước thánh giữa sa mạc. Dị năng hấp thụ, sửa chữa.",
-   "start": -234.5,
+   "start": 153.16666666666666,
    "duration": 63.791666666666664,
-   "end": -170.7084,
+   "end": 216.95833333333334,
    "lines": [
     {
      "id": "c02_s08_l01",
@@ -464,9 +464,9 @@
    "id": "c02_s09",
    "image": "ch02_09_after_kill",
    "slug": "Lão Hắc kinh hãi. Tần Vũ kiềm chế cơn thèm cắn xé. Loa: 'Cổng C-3 đã mở.'",
-   "start": -170.7084,
+   "start": 216.95833333333334,
    "duration": 23.625,
-   "end": -147.0834,
+   "end": 240.58333333333334,
    "lines": [
     {
      "id": "c02_s09_l01",
@@ -526,9 +526,9 @@
    "id": "c02_s10",
    "image": "ch02_10_gate_C3",
    "slug": "Học viên lớp A, huy hiệu Đội Cờ Đỏ, đẩy Lão Hắc ngã: 'Đủ người rồi... Hệ thống lọc khí chỉ đủ cho 50 người... Cút!'",
-   "start": -147.0834,
+   "start": 240.58333333333334,
    "duration": 25.416666666666668,
-   "end": -121.6667,
+   "end": 266.0,
    "lines": [
     {
      "id": "c02_s10_l01",
@@ -601,9 +601,9 @@
    "id": "c02_s11",
    "image": "ch02_11_eyes_gate",
    "slug": "Cửa khép. Ánh mắt không cảm xúc, đen đặc như vực thẳm. Ghi nhớ khuôn mặt. Rầm! Bầy quái lại gần hơn.",
-   "start": -121.6667,
+   "start": 266.0,
    "duration": 22.583333333333332,
-   "end": -99.0834,
+   "end": 288.5833333333333,
    "lines": [
     {
      "id": "c02_s11_l01",
@@ -650,9 +650,9 @@
    "id": "c02_s12",
    "image": "ch02_12_turn_back",
    "slug": "Quấn vết thương. 'Không chết được. Ít nhất là chưa phải bây giờ.' Tiến hóa cần năng lượng. Thức ăn đang bay tới.",
-   "start": -99.0834,
+   "start": 288.5833333333333,
    "duration": 18.75,
-   "end": -80.3334,
+   "end": 307.3333333333333,
    "lines": [
     {
      "id": "c02_s12_l01",
@@ -712,9 +712,9 @@
    "id": "c02_s13",
    "image": "ch02_13_heart",
    "slug": "Cạy toang lồng ngực xác quái, móc trái tim còn ấm nóng. 'Thế giới bỏ rơi họ. Vậy thì, sống theo cách của loài thú.'",
-   "start": -80.3334,
+   "start": 307.3333333333333,
    "duration": 13.958333333333334,
-   "end": -66.375,
+   "end": 321.2916666666667,
    "lines": [
     {
      "id": "c02_s13_l01",

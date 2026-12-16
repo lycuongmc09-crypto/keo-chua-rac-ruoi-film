@@ -1,81 +1,200 @@
 <template>
   <style>
-    #root {
-      position: absolute; inset: 0; overflow: hidden;
-      background: #05080A; color: #EDE6D6;
-      font-family: "Be Vietnam Pro", sans-serif;
-    }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #05080A; color: #EDE6D6; font-family: "Be Vietnam Pro", sans-serif; }
     .ch03-shot { position: absolute; inset: 0; overflow: hidden; z-index: 1; background: #05080A; }
     .ch03-cam { position: absolute; left: -3%; top: -3%; width: 106%; height: 106%; }
     .ch03-bg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ch03-veil { position: absolute; inset: 0; pointer-events: none; }
+    .ch03-h { position: absolute; margin: 0; font-family: "Anton", sans-serif; font-weight: 400; line-height: 0.94; letter-spacing: 0.012em; color: #EDE6D6; text-shadow: 0 6px 30px rgba(0,0,0,0.62); }
+    .ch03-label { position: absolute; margin: 0; font-family: "Oswald", sans-serif; font-weight: 700; letter-spacing: 0.18em; font-size: 30px; line-height: 1.3; color: #9FB4BA; text-shadow: 0 2px 14px rgba(0,0,0,0.85); }
+    .ch03-body { position: absolute; margin: 0; font-family: "Be Vietnam Pro", sans-serif; font-weight: 600; font-size: 38px; line-height: 1.34; color: #EDE6D6; text-shadow: 0 2px 18px rgba(0,0,0,0.88); }
+    .ch03-hero2 { margin: 0 0 14px; font-family: "Oswald", sans-serif; font-weight: 500; letter-spacing: 0.22em; font-size: 56px; line-height: 1.2; color: #EDE6D6; text-shadow: 0 2px 18px rgba(0,0,0,0.9); }
+    .ch03-amber { color: #FFAE3B; }
+    .ch03-blood { color: #FF4A4F; }
+    .ch03-steel { color: #A9E4E6; }
+    .ch03-rule { position: absolute; height: 3px; background: #FFAE3B; }
     .ch03-fx { position: absolute; inset: 0; pointer-events: none; }
-    .ch03-grain {
-      z-index: 7; opacity: 0.07; mix-blend-mode: overlay; background-size: 360px 360px;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    }
+    .ch03-scrim-top { z-index: 5; background: linear-gradient(180deg, rgba(5,8,10,0.72) 0%, rgba(5,8,10,0.20) 14%, rgba(5,8,10,0) 26%); }
+    .ch03-scrim-bottom { z-index: 5; background: linear-gradient(180deg, rgba(5,8,10,0) 58%, rgba(5,8,10,0.58) 81%, rgba(5,8,10,0.90) 100%); }
+    .ch03-vignette { z-index: 6; background: radial-gradient(ellipse 78% 74% at 50% 46%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.42) 82%, rgba(0,0,0,0.72) 100%); }
+    .ch03-grain { z-index: 7; opacity: 0.07; mix-blend-mode: overlay; background-size: 360px 360px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
     .ch03-dip { z-index: 8; background: #05080A; opacity: 0; }
   </style>
   <div id="root" data-composition-id="ch03" data-width="1920" data-height="1080">
-    <section class="clip ch03-shot" id="ch03-c03_card" data-start="-708.9583" data-duration="4.625" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_card" data-start="0.000" data-duration="4.625" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_card-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_01_face_down.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_card-veil" style="background: linear-gradient(90deg, rgba(5,8,10,.85), rgba(5,8,10,.35) 55%, rgba(5,8,10,.15));"></div>
+      <div id="ch03-c03_card-txt" style="position:absolute;left:140px;top:230px;width:1500px;" data-layout-allow-overflow><p class="ch03-label ch03-amber" id="ch03-c03_card-lab" style="position:static;">CHƯƠNG 03</p><div class="ch03-rule" id="ch03-c03_card-rule" style="position:relative;width:220px;margin:18px 0 22px;"></div><h2 class="ch03-h" id="ch03-c03_card-t1" style="position:relative;font-size:138px;">SỰ KHÁC BIỆT</h2><h2 class="ch03-h" id="ch03-c03_card-t2" data-layout-allow-overlap style="position:relative;font-size:138px;margin-top:14px;">GIỮA CON NGƯỜI</h2><h2 class="ch03-h" id="ch03-c03_card-t3" data-layout-allow-overlap style="position:relative;font-size:138px;margin-top:14px;">VÀ <span class="ch03-blood">QUÁI VẬT</span></h2></div>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s01" data-start="-704.3333" data-duration="32.791666666666664" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s01" data-start="4.625" data-duration="32.792" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s01-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_01_face_down.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s01-veil" style="background: linear-gradient(180deg, rgba(5,8,10,.55), rgba(5,8,10,0) 40%, rgba(5,8,10,.45) 75%);"></div>
+      <p class="ch03-h" id="ch03-c03_s01-ts" style="left:120px;top:110px;font-size:92px;">5 PHÚT <span class="ch03-amber">SAU.</span></p><p class="ch03-h ch03-blood" id="ch03-c03_s01-xoet" style="left:120px;top:250px;font-size:110px;">XOẸT!</p><div id="ch03-c03_s01-tally" style="position:absolute;left:120px;top:400px;width:900px;"><h2 class="ch03-h" id="ch03-c03_s01-ba" style="position:relative;font-size:150px;">BA CON.</h2><p class="ch03-label" id="ch03-c03_s01-sub" style="position:relative;margin-top:18px;">2 TỪ TRÁI TIM · 1 TỪ SỨC NGƯỜI</p></div><p class="ch03-body" id="ch03-c03_s01-body" style="left:120px;top:600px;width:1100px;">HÀNG CHỤC BÓNG ĐEN BAO VÂY. LÃO HẮC NGẤT Ở GÓC TƯỜNG.</p>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s02" data-start="-671.5416" data-duration="33.791666666666664" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s02" data-start="37.417" data-duration="33.792" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s02-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_02_five_beasts.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s02-veil" style="background: linear-gradient(90deg, rgba(5,8,10,.8), rgba(5,8,10,.2) 60%, rgba(5,8,10,0));"></div>
+      <p class="ch03-label" id="ch03-c03_s02-l1" style="left:120px;top:100px;width:1200px;">XƯƠNG TAY TRÁI NỨT · CƠ BẮP CO RÚT · ĐÓI = A-XÍT TỰ TIÊU HÓA</p><p class="ch03-body" id="ch03-c03_s02-l2" style="left:120px;top:180px;width:1100px;">Năm con Huyết Dực Thú chậm rãi tiến lại.</p><h2 class="ch03-h" id="ch03-c03_s02-hero" style="left:120px;top:300px;font-size:210px;" data-layout-allow-overflow>ĐẾN ĐÂY...</h2><p class="ch03-body ch03-blood" id="ch03-c03_s02-l4" style="left:120px;top:560px;width:1200px;">CHƯA KỊP ĐẬP NÁT NÓ.</p>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s03" data-start="-637.75" data-duration="22.041666666666668" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s03" data-start="71.208" data-duration="22.042" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s03-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_03_final_jaws.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s03-veil" style="background: linear-gradient(180deg, rgba(5,8,10,.5), rgba(5,8,10,0) 45%);"></div>
+      <p class="ch03-body" id="ch03-c03_s03-l1" style="left:120px;top:100px;width:1200px;">Con quái lớn nhất há miệng lao tới cổ cậu.</p><p class="ch03-label ch03-amber" id="ch03-c03_s03-l2" style="left:120px;top:210px;width:1300px;">HÀM RĂNG DỪNG LẠI — CÁCH CỔ HỌNG MỘT ĐỐT TAY.</p><div id="ch03-c03_s03-big" style="position:absolute;left:120px;top:300px;width:1550px;"><h2 class="ch03-h" id="ch03-c03_s03-t1" style="position:relative;font-size:96px;">KHÔNG GIAN NẶNG GẤP TRĂM LẦN.</h2><h2 class="ch03-h ch03-steel" id="ch03-c03_s03-x100" style="position:relative;font-size:230px;">× 100</h2></div>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s04" data-start="-615.7083" data-duration="34.833333333333336" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s04" data-start="93.250" data-duration="34.833" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s04-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_04_swarm_crush.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s04-veil" style="background: linear-gradient(180deg, rgba(5,8,10,.45), rgba(120,10,20,.12) 60%, rgba(5,8,10,.4));"></div>
+      <div id="ch03-c03_s04-words" style="position:absolute;left:120px;top:120px;width:1500px;"><h2 class="ch03-h ch03-blood" id="ch03-c03_s04-w1" style="position:relative;font-size:130px;">RẮC...</h2><h2 class="ch03-h" id="ch03-c03_s04-w2" data-layout-allow-overlap style="position:relative;font-size:130px;">RẮC...</h2><h2 class="ch03-h ch03-amber" id="ch03-c03_s04-w3" data-layout-allow-overlap style="position:relative;font-size:150px;">BỤP!</h2></div><p class="ch03-h" id="ch03-c03_s04-stmt" style="left:120px;top:520px;font-size:88px;">KHÔNG AI CHẠM VÀO NÓ.</p><p class="ch03-label ch03-steel" id="ch03-c03_s04-gate" style="left:120px;top:640px;">CỔNG DỊCH CHUYỂN</p>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s05" data-start="-580.875" data-duration="26.5" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s05" data-start="128.083" data-duration="26.500" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s05-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_05_modung.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s05-veil" style="background: linear-gradient(90deg, rgba(5,8,10,.82), rgba(5,8,10,.25) 60%, rgba(5,8,10,0));"></div>
+      <h2 class="ch03-h" id="ch03-c03_s05-name" style="left:120px;top:150px;font-size:180px;letter-spacing:0.04em;" data-layout-allow-overflow>MỘ DUNG THIÊN</h2><p class="ch03-label ch03-amber" id="ch03-c03_s05-role1" style="left:120px;top:360px;">HIỆU TRƯỞNG BẮC ĐẠI</p><p class="ch03-label" id="ch03-c03_s05-role2" style="left:120px;top:410px;">DỊ NĂNG SƯ — CẤP ĐẠI TƯỚNG</p><p class="ch03-body" id="ch03-c03_s05-quote" style="left:120px;top:500px;width:1200px;">“QUÉT DỌN SẠCH SẼ. KIỂM TRA KHE NỨT TRÊN VÒM.”</p><p class="ch03-h ch03-steel" id="ch03-c03_s05-close" style="left:120px;top:640px;font-size:84px;">CHỈ CẦN HIỆN DIỆN.</p>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s06" data-start="-554.375" data-duration="51.833333333333336" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s06" data-start="154.583" data-duration="51.833" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s06-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_08_teachers.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s06-veil" style="background: linear-gradient(90deg, rgba(5,8,10,.55), rgba(5,8,10,0) 55%);"></div>
+      <div id="ch03-c03_s06-plate" style="position:absolute;left:0;top:0;width:760px;height:840px;background:linear-gradient(90deg, rgba(5,8,10,0.88), rgba(5,8,10,0.35) 80%, rgba(5,8,10,0));"></div><div id="ch03-c03_s06-txt" style="position:absolute;left:120px;top:140px;width:900px;"><p class="ch03-label" id="ch03-c03_s06-sbd" style="position:relative;">SBD 4099 · TẦN VŨ</p><p class="ch03-body" id="ch03-c03_s06-ab" style="position:relative;margin-top:16px;">DỊ NĂNG: CƯỜNG HÓA CƠ BẮP</p><h2 class="ch03-h ch03-blood" id="ch03-c03_s06-grade" style="position:relative;font-size:150px;margin-top:10px;">CẤP F</h2><p class="ch03-body" id="ch03-c03_s06-quote" style="position:relative;margin-top:16px;">“TRỜI Ạ... NÓ ĐÃ LÀM GÌ VẬY?”</p></div><p class="ch03-h ch03-amber" id="ch03-c03_s06-ba" style="left:120px;top:560px;font-size:80px;">BA CON QUÁI VẬT</p><p class="ch03-h" id="ch03-c03_s06-vatly" style="left:120px;top:660px;font-size:64px;">TÁC ĐỘNG VẬT LÝ THUẦN TÚY</p>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s07" data-start="-502.5416" data-duration="33.833333333333336" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s07" data-start="206.417" data-duration="33.833" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s07-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_07_kneel.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s07-veil" style="background: linear-gradient(180deg, rgba(58,107,114,.22), rgba(5,8,10,.35) 70%);"></div>
+      <p class="ch03-h ch03-amber" id="ch03-c03_s07-l1" style="left:120px;top:100px;font-size:76px;width:1500px;">TUYỆT ĐỐI KHÔNG KHIÊU KHÍCH.</p><p class="ch03-label" id="ch03-c03_s07-l2" style="left:120px;top:220px;">GIÀY TRẮNG DẪM VŨNG MÁU — VẪN SẠCH BONG</p><h2 class="ch03-h" id="ch03-c03_s07-quy" style="left:120px;top:310px;font-size:140px;">QUỲ MỘT GỐI.</h2><h2 class="ch03-h" id="ch03-c03_s07-ask" style="left:120px;top:500px;font-size:110px;">NGƯƠI ĐÃ ĂN NÓ?</h2>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s08" data-start="-468.7083" data-duration="29.541666666666668" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s08" data-start="240.250" data-duration="29.542" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s08-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_06_modung_face.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s08-veil" style="background: linear-gradient(180deg, rgba(5,8,10,.35), rgba(5,8,10,.55) 85%);"></div>
+      <h2 class="ch03-h ch03-amber" id="ch03-c03_s08-hero" style="left:110px;top:170px;font-size:230px;" data-layout-allow-overflow>ĐỂ SỐNG.</h2><div id="ch03-c03_s08-labels" style="position:absolute;left:120px;top:460px;width:1300px;"><p class="ch03-label ch03-blood" id="ch03-c03_s08-camky" style="position:relative;">CẤM KỴ: ĂN THỊT QUÁI VẬT</p><p class="ch03-label" id="ch03-c03_s08-hauqua" style="position:relative;margin-top:14px;">HẬU QUẢ: PHÁT ĐIÊN — HOẶC ĐỘT TỬ.</p></div><p class="ch03-body" id="ch03-c03_s08-eye" style="left:120px;top:580px;width:1200px;">Ánh mắt ông xuyên qua xương tủy.</p><h2 class="ch03-h" id="ch03-c03_s08-hum" style="left:110px;top:650px;font-size:130px;">HỪM. THÚ VỊ.</h2>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s09" data-start="-439.1666" data-duration="27.875" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s09" data-start="269.792" data-duration="27.875" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s09-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_09_back_walk.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s09-veil" style="background: linear-gradient(90deg, rgba(5,8,10,.78), rgba(5,8,10,.2) 65%, rgba(5,8,10,0));"></div>
+      <p class="ch03-body" id="ch03-c03_s09-l1" style="left:120px;top:100px;width:1200px;">Ông phất tay. Áp lực biến mất.</p><p class="ch03-body" id="ch03-c03_s09-order" style="left:120px;top:170px;width:1400px;">“THU DỌN ĐI. ĐƯA THẰNG NHÓC NÀY VÀ BẠN NÓ VÀO TRẠM Y TẾ ĐẶC BIỆT.”</p><div id="ch03-c03_s09-hero" style="position:absolute;left:120px;top:320px;width:1600px;" data-layout-allow-overflow><h2 class="ch03-h" id="ch03-c03_s09-h1" style="position:relative;font-size:118px;">CẤP F SAO?</h2><h2 class="ch03-h" id="ch03-c03_s09-h2" data-layout-allow-overlap style="position:relative;font-size:88px;">LÃO LÝ, CÁI MÁY CỦA ÔNG NÊN VỨT ĐI ĐƯỢC RỒI.</h2><h2 class="ch03-h" id="ch03-c03_s09-h3" data-layout-allow-overlap style="position:relative;font-size:92px;">HOẶC LÀ... THẰNG NHÓC NÀY <span class="ch03-amber">KHÔNG CÒN LÀ “NGƯỜI”</span></h2><h2 class="ch03-h" id="ch03-c03_s09-h4" data-layout-allow-overlap style="position:relative;font-size:92px;">THEO ĐỊNH NGHĨA CỦA CÁI MÁY ĐÓ NỮA.</h2></div>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_s10" data-start="-411.2916" data-duration="33.958333333333336" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_s10" data-start="297.667" data-duration="33.958" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_s10-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_10_stretcher.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_s10-veil" style="background: linear-gradient(180deg, rgba(5,8,10,.65), rgba(5,8,10,.45) 70%);"></div>
+      <p class="ch03-label ch03-steel" id="ch03-c03_s10-tram" style="left:120px;top:100px;">TRẠM Y TẾ ĐẶC BIỆT</p><p class="ch03-body" id="ch03-c03_s10-l1" style="left:120px;top:160px;width:1300px;">Nhân viên y tế lao tới, khiêng cậu lên cáng.</p><div id="ch03-c03_s10-whisper" style="position:absolute;left:120px;top:300px;width:1600px;"><p class="ch03-hero2 ch03-amber" id="ch03-c03_s10-w1" style="position:relative;">NGUY HIỂM...</p><p class="ch03-hero2" id="ch03-c03_s10-w2" style="position:relative;">CẦN MẠNH HƠN...</p><p class="ch03-hero2 ch03-blood" id="ch03-c03_s10-w3" style="position:relative;">CẦN ĂN NHIỀU HƠN...</p></div><div id="ch03-c03_s10-final" style="position:absolute;left:120px;top:560px;width:1550px;"><h2 class="ch03-h" id="ch03-c03_s10-f1" style="position:relative;font-size:96px;">CÁI GIÁ CỦA TIẾN HÓA</h2><h2 class="ch03-h" id="ch03-c03_s10-f2" style="position:relative;font-size:84px;">KHÔNG CHỈ LÀ ĐAU ĐỚN... <span class="ch03-amber">NHÂN TÍNH</span></h2></div>
     </section>
-    <section class="clip ch03-shot" id="ch03-c03_end" data-start="-377.3333" data-duration="10.0" data-track-index="1">
+    <section class="clip ch03-shot" id="ch03-c03_end" data-start="331.625" data-duration="10.000" data-track-index="1">
       <div class="ch03-cam" id="ch03-c03_end-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_11_amber_eyes.jpg" alt="" /></div>
+      <div class="ch03-veil" id="ch03-c03_end-veil" style="background: radial-gradient(ellipse at 50% 45%, rgba(5,8,10,.25), rgba(5,8,10,.72) 80%);"></div>
+      <div id="ch03-c03_end-txt" style="position:absolute;left:0;top:190px;width:1920px;text-align:center;"><p class="ch03-label ch03-amber" id="ch03-c03_end-het" style="position:relative;">HẾT TẬP 1</p><h2 class="ch03-h" id="ch03-c03_end-t1" style="position:relative;font-size:150px;margin-top:20px;">KẸO CHÚA</h2><h2 class="ch03-h" id="ch03-c03_end-t2" style="position:relative;font-size:150px;">RÁC RƯỞI</h2><div class="ch03-rule" id="ch03-c03_end-rule" style="position:relative;width:420px;margin:26px auto;height:3px;"></div><p class="ch03-label ch03-amber" id="ch03-c03_end-tap2" style="position:relative;font-size:44px;">TẬP 2</p><p class="ch03-body" id="ch03-c03_end-next" style="position:relative;margin-top:12px;">QUY LUẬT CỦA CON ĐỒI VÀ KẺ GỬI</p><p class="ch03-body ch03-amber" id="ch03-c03_end-last" style="position:relative;margin-top:22px;font-size:38px;">VIÊN KẸO VẪN ĐANG ĐÓI.</p></div>
     </section>
-    <div class="ch03-fx ch03-grain" id="ch03-grain"></div>
-    <div class="ch03-fx ch03-dip" id="ch03-dip"></div>
+    <div class="ch03-fx ch03-scrim-top" id="ch03-scrim-top" data-layout-ignore></div>
+    <div class="ch03-fx ch03-scrim-bottom" id="ch03-scrim-bottom" data-layout-ignore></div>
+    <div class="ch03-fx ch03-vignette" id="ch03-vignette" data-layout-ignore></div>
+    <div class="ch03-fx ch03-grain" id="ch03-grain" data-layout-ignore></div>
+    <div class="ch03-fx ch03-dip" id="ch03-dip" data-layout-ignore></div>
   </div>
   <script>
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
       const DUR = 341.625;
-      const reps = Math.max(1, Math.ceil(DUR / 4));
-      tl.fromTo("#ch03-c03_card-cam", { scale: 1.06 }, { scale: 1.14, duration: 4.625, ease: "none" }, -708.9583);
-      tl.fromTo("#ch03-c03_s01-cam", { scale: 1.06 }, { scale: 1.14, duration: 32.791666666666664, ease: "none" }, -704.3333);
-      tl.fromTo("#ch03-c03_s02-cam", { scale: 1.06 }, { scale: 1.14, duration: 33.791666666666664, ease: "none" }, -671.5416);
-      tl.fromTo("#ch03-c03_s03-cam", { scale: 1.06 }, { scale: 1.14, duration: 22.041666666666668, ease: "none" }, -637.75);
-      tl.fromTo("#ch03-c03_s04-cam", { scale: 1.06 }, { scale: 1.14, duration: 34.833333333333336, ease: "none" }, -615.7083);
-      tl.fromTo("#ch03-c03_s05-cam", { scale: 1.06 }, { scale: 1.14, duration: 26.5, ease: "none" }, -580.875);
-      tl.fromTo("#ch03-c03_s06-cam", { scale: 1.06 }, { scale: 1.14, duration: 51.833333333333336, ease: "none" }, -554.375);
-      tl.fromTo("#ch03-c03_s07-cam", { scale: 1.06 }, { scale: 1.14, duration: 33.833333333333336, ease: "none" }, -502.5416);
-      tl.fromTo("#ch03-c03_s08-cam", { scale: 1.06 }, { scale: 1.14, duration: 29.541666666666668, ease: "none" }, -468.7083);
-      tl.fromTo("#ch03-c03_s09-cam", { scale: 1.06 }, { scale: 1.14, duration: 27.875, ease: "none" }, -439.1666);
-      tl.fromTo("#ch03-c03_s10-cam", { scale: 1.06 }, { scale: 1.14, duration: 33.958333333333336, ease: "none" }, -411.2916);
-      tl.fromTo("#ch03-c03_end-cam", { scale: 1.06 }, { scale: 1.14, duration: 10.0, ease: "none" }, -377.3333);
+      tl.fromTo("#ch03-c03_card-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 4.625, ease: "none" }, 0.000);
+      tl.fromTo("#ch03-c03_s01-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 32.792, ease: "none" }, 4.625);
+      tl.fromTo("#ch03-c03_s02-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 33.792, ease: "none" }, 37.417);
+      tl.fromTo("#ch03-c03_s03-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.09, xPercent: 0.7, yPercent: -0.4, duration: 22.042, ease: "none" }, 71.208);
+      tl.fromTo("#ch03-c03_s04-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 34.833, ease: "none" }, 93.250);
+      tl.fromTo("#ch03-c03_s05-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 26.500, ease: "none" }, 128.083);
+      tl.fromTo("#ch03-c03_s06-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 51.833, ease: "none" }, 154.583);
+      tl.fromTo("#ch03-c03_s07-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 33.833, ease: "none" }, 206.417);
+      tl.fromTo("#ch03-c03_s08-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 29.542, ease: "none" }, 240.250);
+      tl.fromTo("#ch03-c03_s09-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 27.875, ease: "none" }, 269.792);
+      tl.fromTo("#ch03-c03_s10-cam", { scale: 1.06, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.14, xPercent: 0.7, yPercent: -0.4, duration: 33.958, ease: "none" }, 297.667);
+      tl.fromTo("#ch03-c03_end-cam", { scale: 1.04, xPercent: -0.8, yPercent: 0.3 }, { scale: 1.12, xPercent: 0.7, yPercent: -0.4, duration: 10.000, ease: "none" }, 331.625);
+      tl.fromTo("#ch03-c03_card-lab", {opacity:0,y:24}, {opacity:1,y:0,duration:0.4,ease:'power3.out'}, 0.050);
+      tl.fromTo("#ch03-c03_card-rule", {scaleX:0}, {scaleX:1,duration:0.5,ease:'power3.out'}, 0.300);
+      tl.fromTo("#ch03-c03_card-t1", {opacity:0,y:44}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 0.400);
+      tl.fromTo("#ch03-c03_card-t2", {opacity:0,y:44}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 0.650);
+      tl.fromTo("#ch03-c03_card-t3", {opacity:0,y:44}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 0.900);
+      tl.to("#ch03-c03_card-txt", {opacity:0,y:-18,duration:0.4,ease:'power1.in'}, 4.150);
+      tl.fromTo("#ch03-c03_s01-ts", {opacity:0,y:30}, {opacity:1,y:0,duration:0.4,ease:'power3.out'}, 5.225);
+      tl.fromTo("#ch03-c03_s01-xoet", {opacity:0,scale:1.6}, {opacity:1,scale:1,duration:0.25,ease:'power4.out'}, 7.584);
+      tl.fromTo("#ch03-c03_s01-ba", {opacity:0,y:36}, {opacity:1,y:0,duration:0.4,ease:'power3.out'}, 22.366);
+      tl.fromTo("#ch03-c03_s01-sub", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 22.666);
+      tl.fromTo("#ch03-c03_s01-body", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 29.512);
+      tl.fromTo("#ch03-c03_s02-l1", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 37.917);
+      tl.fromTo("#ch03-c03_s02-l2", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 48.712);
+      tl.fromTo("#ch03-c03_s02-hero", {opacity:0,y:30,scale:1.05}, {opacity:1,y:0,scale:1,duration:0.9,ease:'power2.out'}, 56.340);
+      tl.fromTo("#ch03-c03_s02-l4", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 61.599);
+      tl.fromTo("#ch03-c03_s03-l1", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 71.708);
+      tl.fromTo("#ch03-c03_s03-l2", {opacity:0,y:24}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 81.615);
+      tl.fromTo("#ch03-c03_s03-t1", {opacity:0,y:36}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 87.547);
+      tl.fromTo("#ch03-c03_s03-x100", {opacity:0,scale:0.85}, {opacity:1,scale:1,duration:0.55,ease:'power4.out'}, 89.047);
+      tl.fromTo("#ch03-c03_s04-w1", {opacity:0,scale:1.5}, {opacity:1,scale:1,duration:0.22,ease:'power4.out'}, 93.650);
+      tl.fromTo("#ch03-c03_s04-w2", {opacity:0,scale:1.5}, {opacity:1,scale:1,duration:0.22,ease:'power4.out'}, 93.950);
+      tl.fromTo("#ch03-c03_s04-w3", {opacity:0,scale:1.5}, {opacity:1,scale:1,duration:0.22,ease:'power4.out'}, 94.250);
+      tl.fromTo("#ch03-c03_s04-stmt", {opacity:0,y:30}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 97.963);
+      tl.fromTo("#ch03-c03_s04-gate", {opacity:0}, {opacity:1,duration:0.6,ease:'power2.out'}, 115.758);
+      tl.fromTo("#ch03-c03_s05-name", {opacity:0,y:48,scale:1.04}, {opacity:1,y:0,scale:1,duration:0.8,ease:'power3.out'}, 128.683);
+      tl.fromTo("#ch03-c03_s05-role1", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 130.183);
+      tl.fromTo("#ch03-c03_s05-role2", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 130.883);
+      tl.fromTo("#ch03-c03_s05-quote", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 136.474);
+      tl.fromTo("#ch03-c03_s05-close", {opacity:0,y:28}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 142.235);
+      tl.fromTo("#ch03-c03_s06-plate", {opacity:0}, {opacity:1,duration:0.5,ease:'power2.out'}, 163.083);
+      tl.fromTo("#ch03-c03_s06-txt", {opacity:0,x:-30}, {opacity:1,x:0,duration:0.5,ease:'power3.out'}, 163.283);
+      tl.fromTo("#ch03-c03_s06-quote", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 174.995);
+      tl.fromTo("#ch03-c03_s06-sbd", {opacity:0}, {opacity:1,duration:0.3}, 182.714);
+      tl.fromTo("#ch03-c03_s06-grade", {scale:1.8,opacity:0,rotation:-4}, {scale:1,opacity:1,rotation:-4,duration:0.25,ease:'power4.out'}, 187.714);
+      tl.fromTo("#ch03-c03_s06-ab", {opacity:0}, {opacity:1,duration:0.4}, 185.714);
+      tl.fromTo("#ch03-c03_s06-ba", {opacity:0,y:26}, {opacity:1,y:0,duration:0.4,ease:'power3.out'}, 193.994);
+      tl.fromTo("#ch03-c03_s06-vatly", {opacity:0,y:26}, {opacity:1,y:0,duration:0.4,ease:'power3.out'}, 196.994);
+      tl.fromTo("#ch03-c03_s07-l1", {opacity:0,y:30}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 209.017);
+      tl.fromTo("#ch03-c03_s07-l2", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 218.898);
+      tl.fromTo("#ch03-c03_s07-quy", {opacity:0,y:-40}, {opacity:1,y:0,duration:0.35,ease:'power4.out'}, 226.831);
+      tl.fromTo("#ch03-c03_s07-ask", {opacity:0,y:36}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 233.005);
+      tl.fromTo("#ch03-c03_s08-hero", {opacity:0,y:44}, {opacity:1,y:0,duration:0.45,ease:'power4.out'}, 245.661);
+      tl.fromTo("#ch03-c03_s08-camky", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 248.251);
+      tl.fromTo("#ch03-c03_s08-hauqua", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 253.251);
+      tl.fromTo("#ch03-c03_s08-eye", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45,ease:'power2.out'}, 259.386);
+      tl.fromTo("#ch03-c03_s08-hum", {opacity:0,scale:1.35}, {opacity:1,scale:1,duration:0.3,ease:'power4.out'}, 266.018);
+      tl.fromTo("#ch03-c03_s09-l1", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 270.292);
+      tl.fromTo("#ch03-c03_s09-order", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 273.172);
+      tl.fromTo("#ch03-c03_s09-h1", {opacity:0,y:40}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 285.201);
+      tl.fromTo("#ch03-c03_s09-h2", {opacity:0,y:40}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 287.601);
+      tl.fromTo("#ch03-c03_s09-h3", {opacity:0,y:40}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 290.401);
+      tl.fromTo("#ch03-c03_s09-h4", {opacity:0,y:40}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 293.001);
+      tl.fromTo("#ch03-c03_s10-tram", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 303.167);
+      tl.fromTo("#ch03-c03_s10-l1", {opacity:0,y:24}, {opacity:1,y:0,duration:0.45,ease:'power3.out'}, 298.167);
+      tl.fromTo("#ch03-c03_s10-w1", {opacity:0,y:20,scale:1.06}, {opacity:0.92,y:0,scale:1,duration:1.2,ease:'power2.out'}, 313.253);
+      tl.fromTo("#ch03-c03_s10-w2", {opacity:0,y:20,scale:1.06}, {opacity:0.92,y:0,scale:1,duration:1.2,ease:'power2.out'}, 315.053);
+      tl.fromTo("#ch03-c03_s10-w3", {opacity:0,y:20,scale:1.06}, {opacity:0.92,y:0,scale:1,duration:1.2,ease:'power2.out'}, 317.053);
+      tl.fromTo("#ch03-c03_s10-f1", {opacity:0,y:30}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 321.940);
+      tl.fromTo("#ch03-c03_s10-f2", {opacity:0,y:30}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 325.940);
+      tl.to("#ch03-c03_s10-whisper", {opacity:0.35,duration:1.5}, 320.940);
+      tl.fromTo("#ch03-c03_end-het", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 331.800);
+      tl.fromTo("#ch03-c03_end-t1", {opacity:0,y:40}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 332.200);
+      tl.fromTo("#ch03-c03_end-t2", {opacity:0,y:40}, {opacity:1,y:0,duration:0.5,ease:'power3.out'}, 332.600);
+      tl.fromTo("#ch03-c03_end-rule", {scaleX:0}, {scaleX:1,duration:0.6,ease:'power3.out'}, 333.200);
+      tl.fromTo("#ch03-c03_end-tap2", {opacity:0,y:20}, {opacity:1,y:0,duration:0.4,ease:'power2.out'}, 333.800);
+      tl.fromTo("#ch03-c03_end-next", {opacity:0,y:20}, {opacity:1,y:0,duration:0.45,ease:'power2.out'}, 334.300);
+      tl.fromTo("#ch03-c03_end-last", {opacity:0,y:18}, {opacity:1,y:0,duration:0.5,ease:'power2.out'}, 337.600);
       tl.fromTo("#ch03-dip", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 36.917);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 37.467);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 70.708);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 71.258);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 92.750);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 93.300);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 127.583);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 128.133);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 154.083);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 154.633);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 205.917);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 206.467);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 239.750);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 240.300);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 269.292);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 269.842);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 297.167);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 297.717);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.45, ease: "power2.in" }, 331.125);
+      tl.to("#ch03-dip", { opacity: 0, duration: 0.55, ease: "power2.out" }, 331.675);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.7, ease: "power2.in" }, 340.925);
+      const reps = Math.max(1, Math.ceil(DUR / 4));
       tl.fromTo("#ch03-grain", { backgroundPosition: "0px 0px" }, { backgroundPosition: "180px 120px", duration: 4, ease: "steps(23)", repeat: reps - 1 }, 0);
-      tl.to("#ch03-dip", { opacity: 1, duration: 0.6, ease: "power2.in" }, Math.max(0, DUR - 0.6));
       window.__timelines["ch03"] = tl;
     })();
   </script>

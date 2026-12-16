@@ -1,0 +1,61 @@
+{
+  "style_prefix": "Cinematic film still, dark realistic 2.5D, 35mm anamorphic, fine film grain, high detail, no text, no letters, no logo. ",
+  "style_suffix": "",
+  "images": [
+    {
+      "id": "ch01_09_class_divide",
+      "seed": 9109,
+      "prompt": "Wide architectural shot of a brutalist academy plaza split by a tall steel-mesh fence at cold dawn: on the left a sleek black air-car parked on clean white paving beside a glass tower, a few students in dark armored uniforms walking away; on the right teenagers in worn grey uniforms crowd in mud and fog under a concrete overpass, small and distant. Cold blue-grey light, social divide, no close faces."
+    },
+    {
+      "id": "ch01_10_glass_chamber",
+      "seed": 9110,
+      "prompt": "A huge cylindrical glass test chamber dominates a dark industrial examination hall: thick steel rings around the glass, heavy cables snaking across wet concrete, swirling pale cyan-green gas inside, banks of monitors and an empty examiner console beside it, cold shafts of light from above, wide shot, no people."
+    },
+    {
+      "id": "ch01_11_inside_chamber",
+      "seed": 9111,
+      "prompt": "Teenage boy seen from behind inside a glass test chamber filled with swirling cyan-green gas: lean shoulders, fists clenched at his sides, torn grey school shirt, faint ember-orange glow in the veins of his neck and forearms, condensation and cold reflections on the curved glass, low angle, no face visible."
+    },
+    {
+      "id": "ch01_13_crowd_mock",
+      "seed": 9113,
+      "prompt": "Over-the-shoulder shot from behind a lone teenage boy in a worn grey school uniform holding a thin white paper sheet, shoulders tense, facing a blurred crowd of laughing students in grey uniforms who point at him inside a cold brutalist hall, harsh overhead light, shallow depth of field, no clear faces."
+    },
+    {
+      "id": "ch02_01_beasts_rain",
+      "seed": 9201,
+      "prompt": "Apocalyptic ultra-wide night shot: hundreds of dark winged bat-lizard monsters pour out of a huge jagged glowing purple crack that splits a cyan energy dome in the storm sky above a brutalist megacity, diving down like a rain of black arrows, red embers and cyan fog, tiny city lights far below, cinematic dread."
+    },
+    {
+      "id": "ch02_03_elu_khuA_cage",
+      "seed": 9203,
+      "prompt": "Night in a ruined school courtyard: on the left a translucent hexagonal golden energy barrier shelters clean well-dressed students beside a private elevator, on the right a crowd of poor students in worn ash-grey uniforms flees through smoke and cold blue fog, winged silhouettes above. Strong contrast of warm gold and cold blue, wide architectural shot, no close faces."
+    },
+    {
+      "id": "ch02_04_claw_slam",
+      "seed": 9204,
+      "prompt": "Low-angle action shot in a smoky school courtyard at night: a huge black clawed monster limb smashes into cracked concrete, concrete shards and dust exploding, a teenage boy in a torn ash-grey uniform drags a stocky friend out of the way, faces turned away and hidden by motion blur and dust, red emergency light, cyan fog, brutal impact."
+    },
+    {
+      "id": "ch02_06_arm_broken",
+      "seed": 9206,
+      "prompt": "A teenage boy in a torn ash-grey uniform is thrown backward through the air by the impact of a huge winged monster, his left arm bent at a wrong angle, blood spray in the air, a cracked concrete wall behind, red and cyan light, heavy motion blur, face turned away, dark cinematic action."
+    },
+    {
+      "id": "ch02_09_after_kill",
+      "seed": 9209,
+      "prompt": "A blood-soaked teenage boy in a torn ash-grey uniform sits slumped on broken concrete beside the corpse of a giant winged monster, seen from behind and the side, head down, breathing hard, left arm swollen and dark, blood dripping, smoke and cold blue light, bleak and quiet."
+    },
+    {
+      "id": "ch03_02_five_beasts",
+      "seed": 9302,
+      "prompt": "Low-angle night shot from behind a kneeling blood-covered teenage boy with a bent steel rebar in his fist: five huge bat-lizard monsters with crimson leathery wings and glowing red eyes advance slowly across a foggy blood-spattered courtyard, the biggest in front with acid drool dripping and sizzling, cold cyan haze and red glow, horror standoff."
+    },
+    {
+      "id": "ch03_04_swarm_crush",
+      "seed": 9304,
+      "prompt": "Epic wide night shot: dozens of winged bat-lizard monsters are crushed and imploded in mid-air by an invisible force, bodies twisted and mangled like squeezed rags, a mist of dark blood falling over a smoky ruined courtyard; far in the background a small group of figures steps out of a tall oval portal of grey-white light, the leader in a flowing white robe. Cold blue with deep red accents."
+    }
+  ]
+}

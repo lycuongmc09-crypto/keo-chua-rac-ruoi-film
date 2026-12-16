@@ -104,7 +104,7 @@ def main():
         for s in c["shots"]:
             so = {
                 "id": s["id"], "image": s.get("image"), "slug": s.get("slug", ""),
-                "start": round(s["start"] - cs, 4), "duration": s["duration"], "end": round(s["end"] - cs, 4),
+                "start": s["start"], "duration": s["duration"], "end": s["end"],
                 "lines": [],
             }
             if s.get("card"):
