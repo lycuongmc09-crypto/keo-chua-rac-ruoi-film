@@ -38,6 +38,12 @@ jobs:
             ~/.npm
             ~/.cache/hyperframes
           key: hf-0.10.46-${{ runner.os }}
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          which ffmpeg ffprobe
+          ffprobe -version | head -1
       - name: Toolchain
         run: |
           ffmpeg -version | head -1
