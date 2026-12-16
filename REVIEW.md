@@ -78,3 +78,9 @@ Trên GitHub: Actions → **render** → Run workflow (quality `delivery`, crf `
 - Check local sau cung: ok = true; layout 0 finding; chi con warning vo hai: 3 file lon, 4 track day, 3 anh dung chung card/shot dau, 11 `clip_media_fit`.
 - Snapshot 11 moc cuoi (205, 232, 320, 342, 462, 815, 845, 925, 990, 1030, 1050.333 s): chu deu doc duoc, khong de len nhau; canh 1030s la meme (tran thuong) khi mo mat, end card 1050.333s tren khuon mat nam nhan vat.
 - Gioi han con lai: anh AI khong literal 100% theo prompt (vi du canh "xac quai vat" thanh bong quai vat doi canh; "anh mat ho phach" thanh mat nam nhan vat nhin thang, chua co anh sang ho phach - co the bu bang overlay). Nhan vat chinh khong dong nhat khuon mat giua cac canh.
+
+## 7. Polish sau ban render dau (CI run 49769873300)
+
+- Ban render `delivery` dau tien thanh cong (run 49769873300, ~26 phut): 1920x1080, 24 fps, 25.214 frames, 1050.58 s, H.264 + AAC 48 kHz stereo, 173.5 MB; da kiem tra frame truc tiep tu MP4 (12s, 60s, 150s, 360s, 520s, 760s, 845s, 925s, 1000s, 1045s).
+- Sua nhip chu train thoai "CẤP F SAO? ..." (ch03, c03_s09): giam co chu 100/78/80/80 px, them khoang cach 28 px giua cac dong, ngat dong chu dong truoc "KHONG CON LA 'NGUOI'"; giu duoi 840 px, khong cham dai phu de.
+- `hyperframes check` sau sua: ok=true, 0 loi (lint 10 canh bao, runtime 11 canh bao nhu tren). Re-render ban cuoi qua workflow render.
