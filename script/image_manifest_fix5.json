@@ -1,0 +1,46 @@
+{
+  "style_prefix": "Cinematic film still, dark realistic 2.5D, 35mm anamorphic, fine film grain, high detail, no text, no letters, no logo. ",
+  "style_suffix": "",
+  "images": [
+    {
+      "id": "ch03_11_amber_eyes",
+      "seed": 9311,
+      "prompt": "Extreme close-up in near darkness: the blood-smeared face of a gaunt 18-year-old Vietnamese youth lying back, eyes WIDE OPEN staring at the camera with bright amber-gold predator glow in the irises, pupils narrowed to slits, golden light reflecting on wet blood, cold black-blue shadows, terrifying and beautiful, 85mm."
+    },
+    {
+      "id": "ch02_04_claw_slam",
+      "seed": 9404,
+      "prompt": "Brutal low-angle action in a foggy ruined courtyard at night: a gigantic black clawed monster limb smashes down onto cracked concrete, exploding shards and dust, in the foreground two teenage boys in torn ash-grey uniforms dive sideways out of the way, faces hidden, red emergency light, cyan fog, extreme motion blur."
+    },
+    {
+      "id": "ch03_04_swarm_crush",
+      "seed": 9405,
+      "prompt": "Epic wide shot in a blood-spattered foggy courtyard at night: dozens of mangled winged bat-lizard monsters are crushed and clumped mid-air, dark blood raining, and on the right a tall oval portal of grey-white light glows as a small group of figures in spotless white robes steps out, the leader calm and white-haired. Cold blue-grey, red accents."
+    },
+    {
+      "id": "ch03_07_kneel",
+      "seed": 9307,
+      "prompt": "Low angle in a ruined bloodstained courtyard at night: a blood-soaked teenage boy in a torn ash-grey uniform is forced down on one knee, head raised defiant, while an elderly man in a spotless flowing white robe stands before him seen from behind in the foreground, white cloth shoes on wet stone, cold blue-grey fog, cinematic standoff."
+    },
+    {
+      "id": "ch03_09_back_walk",
+      "seed": 9309,
+      "prompt": "Back view of a serene elderly man in a long spotless white robe walking away through drifting smoke and light blood-rain across a ruined courtyard, white cloth shoes, five teachers following in the distance, cold blue-grey fog, cinematic."
+    },
+    {
+      "id": "ch01_09_class_divide",
+      "seed": 9909,
+      "prompt": "Wide architectural shot: a tall steel mesh fence divides a foggy school plaza, on the left a clean bright plaza with a sleek glass tower and a silver luxury air-car, on the right a dark muddy yard crowded with poor students in worn ash-grey uniforms, cold blue-grey light, strong social contrast, cinematic, no visible faces."
+    },
+    {
+      "id": "ch01_10_glass_chamber",
+      "seed": 9910,
+      "prompt": "A huge vertical glass cylinder filled with swirling glowing cyan-green smoke stands at the center of a dark industrial examination hall, thick steel rings and tangled cables around it, wet reflective floor, rows of dark consoles in shadow, no people, cold sci-fi lighting, cinematic."
+    },
+    {
+      "id": "ch01_13_crowd_mock",
+      "seed": 9913,
+      "prompt": "Over the shoulder of a lone teenage boy in a worn ash-grey school uniform with a dark backpack, facing a blurred crowd of mocking students in grey uniforms in a huge dim examination hall, cold teal-grey light, shallow depth of field, no visible face, cinematic and oppressive."
+    }
+  ]
+}
