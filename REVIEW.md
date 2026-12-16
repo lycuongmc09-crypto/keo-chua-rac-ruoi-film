@@ -70,3 +70,11 @@ Trên GitHub: Actions → **render** → Run workflow (quality `delivery`, crf `
 - Giọng đọc: edge-tts (Microsoft Neural, vi-VN).
 - Nhạc/SFX: tổng hợp procedural bằng Python + ffmpeg.
 - Ảnh: Pollinations.ai (FLUX), free tier.
+
+## 6. Cap nhat cuoi (flux regen + CI Linux)
+
+- Toan bo 38 anh da duoc sinh lai bang **FLUX** (Pollinations) qua 6 dot, gom ca cac canh kho: vien keo ho phach, be trai bi dot, phong ngu luc rang dong, guong, tuan tra vien, phong thi (cot sang xanh), tranh luan danh (bac si khoa hoc), vuot tren duong may, bong quai vat khong lot, Mom Dung Thien, di xa trong suong, tran xac.
+- Sua layout bi phat hien tren CI Linux (font metric khac Windows): `ch01-c01_s10-q1..q3` va `ch03-c03_end-t1..t3` duoc danh dau `data-layout-allow-overlap` + them khoang dong; `hyperframes check` tren Ubuntu runner: **ok = true, 0 error** (verify run 49766175207).
+- Check local sau cung: ok = true; layout 0 finding; chi con warning vo hai: 3 file lon, 4 track day, 3 anh dung chung card/shot dau, 11 `clip_media_fit`.
+- Snapshot 11 moc cuoi (205, 232, 320, 342, 462, 815, 845, 925, 990, 1030, 1050.333 s): chu deu doc duoc, khong de len nhau; canh 1030s la meme (tran thuong) khi mo mat, end card 1050.333s tren khuon mat nam nhan vat.
+- Gioi han con lai: anh AI khong literal 100% theo prompt (vi du canh "xac quai vat" thanh bong quai vat doi canh; "anh mat ho phach" thanh mat nam nhan vat nhin thang, chua co anh sang ho phach - co the bu bang overlay). Nhan vat chinh khong dong nhat khuon mat giua cac canh.
