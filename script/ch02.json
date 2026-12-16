@@ -1,0 +1,748 @@
+{
+ "id": "ch02",
+ "number": 2,
+ "title": "THỨ TỰ ƯU TIÊN VÀ CÁI GIÁ CỦA SỰ SINH TỒN",
+ "duration": 321.2916666666667,
+ "series_title": "KẸO CHÚA RÁC RƯỞI",
+ "episode_title": "TẬP 1 — VIÊN KẸO CỦA CHÚA",
+ "shots": [
+  {
+   "id": "c02_card",
+   "image": "ch02_01_beasts_rain",
+   "slug": "CHAPTER CARD: CHƯƠNG 2 — THỨ TỰ ƯU TIÊN VÀ CÁI GIÁ CỦA SỰ SINH TỒN",
+   "start": -387.6667,
+   "duration": 4.625,
+   "end": -383.0417,
+   "lines": [],
+   "card": "chapter"
+  },
+  {
+   "id": "c02_s01",
+   "image": "ch02_01_beasts_rain",
+   "slug": "30 giây sau. Huyết Dực Thú lao xuống từ vết nứt như mưa tên. Tiếng hét đầu tiên.",
+   "start": -383.0417,
+   "duration": 17.791666666666668,
+   "end": -365.25,
+   "lines": [
+    {
+     "id": "c02_s01_l01",
+     "role": "narrator",
+     "sub": "Ba mươi giây sau khi còi báo động vang lên.",
+     "say": "Ba mươi giây sau khi còi báo động vang lên.",
+     "audio": "assets/audio/vo/c02_s01_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 5.425,
+     "duration": 2.168,
+     "end": 7.593,
+     "rel_start": 0.8
+    },
+    {
+     "id": "c02_s01_l02",
+     "role": "narrator",
+     "sub": "Từ vết nứt tím trên bầu trời, những bóng đen lao xuống như mưa tên. Huyết Dực Thú. Quái vật Hạ Cấp, lai giữa dơi và thằn lằn, sải cánh hai mét, móng vuốt sắc như dao cạo.",
+     "say": "Từ vết nứt tím trên bầu trời, những bóng đen lao xuống như mưa tên. Huyết Dực Thú. Quái vật Hạ Cấp, lai giữa dơi và thằn lằn, sải cánh hai mét, móng vuốt sắc như dao cạo.",
+     "audio": "assets/audio/vo/c02_s01_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 7.913,
+     "duration": 11.337,
+     "end": 19.25,
+     "rel_start": 3.288
+    },
+    {
+     "id": "c02_s01_l03",
+     "role": "narrator",
+     "sub": "Tiếng hét thất thanh đầu tiên vang lên.",
+     "say": "Tiếng hét thất thanh đầu tiên vang lên.",
+     "audio": "assets/audio/vo/c02_s01_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 19.57,
+     "duration": 1.829,
+     "end": 21.399,
+     "rel_start": 14.945
+    }
+   ]
+  },
+  {
+   "id": "c02_s02",
+   "image": "ch02_02_courtyard_attack",
+   "slug": "Một nam sinh bị xé làm đôi. Khu D vỡ trận, giẫm đạp. Cửa Khu An Toàn Trung Tâm đã đóng.",
+   "start": -365.25,
+   "duration": 21.583333333333332,
+   "end": -343.6667,
+   "lines": [
+    {
+     "id": "c02_s02_l01",
+     "role": "narrator",
+     "sub": "Một nam sinh gần mép sân bị quắp lên không trung... rồi xé làm đôi. Máu và nội tạng trút xuống như mưa.",
+     "say": "Một nam sinh gần mép sân bị quắp lên không trung... rồi xé làm đôi. Máu và nội tạng trút xuống như mưa.",
+     "audio": "assets/audio/vo/c02_s02_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 22.9166,
+     "duration": 6.217,
+     "end": 29.1336,
+     "rel_start": 0.5
+    },
+    {
+     "id": "c02_s02_l02",
+     "role": "narrator",
+     "sub": "Đám học viên Khu dê vỡ trận. Chúng giẫm đạp lên nhau, lao về phía tòa nhà chính. Nhưng các cửa lớn dẫn vào Khu An Toàn Trung Tâm... đã đóng lại.",
+     "say": "Đám học viên Khu dê vỡ trận. Chúng giẫm đạp lên nhau, lao về phía tòa nhà chính. Nhưng các cửa lớn dẫn vào Khu An Toàn Trung Tâm... đã đóng lại.",
+     "audio": "assets/audio/vo/c02_s02_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 29.4536,
+     "duration": 9.509,
+     "end": 38.9626,
+     "rel_start": 7.037
+    },
+    {
+     "id": "c02_s02_l03",
+     "role": "laohac",
+     "sub": "Tần Vũ! Chạy! Vào hầm trú ẩn!",
+     "say": "Tần Vũ! Chạy! Vào hầm trú ẩn!",
+     "audio": "assets/audio/vo/c02_s02_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 39.2826,
+     "duration": 3.683,
+     "end": 42.9656,
+     "rel_start": 16.866
+    }
+   ]
+  },
+  {
+   "id": "c02_s03",
+   "image": "ch02_03_elu_khuA_cage",
+   "slug": "Khu A: lồng chắn năng lượng riêng, an toàn, chờ thang máy VIP. 'Thứ tự ưu tiên.'",
+   "start": -343.6667,
+   "duration": 15.416666666666666,
+   "end": -328.25,
+   "lines": [
+    {
+     "id": "c02_s03_l01",
+     "role": "narrator",
+     "sub": "Ở phía Khu A, một lồng chắn năng lượng riêng đã được kích hoạt. Họ đứng bên trong, an toàn, lạnh lùng chờ thang máy chuyên dụng xuống hầm VIP.",
+     "say": "Ở phía Khu A, một lồng chắn năng lượng riêng đã được kích hoạt. Họ đứng bên trong, an toàn, lạnh lùng chờ thang máy chuyên dụng xuống hầm V.I.P.",
+     "audio": "assets/audio/vo/c02_s03_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 44.7,
+     "duration": 8.438,
+     "end": 53.138,
+     "rel_start": 0.7
+    },
+    {
+     "id": "c02_s03_l02",
+     "role": "tanvu",
+     "sub": "Thứ tự ưu tiên.",
+     "say": "Thứ tự ưu tiên.",
+     "audio": "assets/audio/vo/c02_s03_l02.mp3",
+     "caption": false,
+     "hero": "THỨ TỰ ƯU TIÊN",
+     "start": 53.458,
+     "duration": 1.176,
+     "end": 54.634,
+     "rel_start": 9.458
+    },
+    {
+     "id": "c02_s03_l03",
+     "role": "narrator",
+     "sub": "Trong cái thành phố này, mạng sống cũng được phân lô bán nền.",
+     "say": "Trong cái thành phố này, mạng sống cũng được phân lô bán nền.",
+     "audio": "assets/audio/vo/c02_s03_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 55.134,
+     "duration": 3.082,
+     "end": 58.216,
+     "rel_start": 11.134
+    }
+   ]
+  },
+  {
+   "id": "c02_s04",
+   "image": "ch02_04_claw_slam",
+   "slug": "Tiếng rít sau lưng. Phản xạ sinh tồn: CÚI XUỐNG. Móng vuốt cắm phập chỗ đầu Lão Hắc. Nước dãi axit cạnh má.",
+   "start": -328.25,
+   "duration": 27.625,
+   "end": -300.625,
+   "lines": [
+    {
+     "id": "c02_s04_l01",
+     "role": "narrator",
+     "sub": "Kéttt! Một tiếng rít chói tai xé gió ngay sau lưng. Dị năng Phản xạ Sinh tồn gào lên trong não: Cúi xuống!",
+     "say": "Kéttt! Một tiếng rít chói tai xé gió ngay sau lưng. Dị năng Phản xạ Sinh tồn gào lên trong não: Cúi xuống!",
+     "audio": "assets/audio/vo/c02_s04_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 59.9166,
+     "duration": 7.628,
+     "end": 67.5446,
+     "rel_start": 0.5
+    },
+    {
+     "id": "c02_s04_l02",
+     "role": "narrator",
+     "sub": "Tần Vũ túm cổ áo Lão Hắc, giật mạnh xuống đất. Phập! Một cái móng vuốt dài ngoằng cắm phập vào nền bê tông, chỗ đầu Lão Hắc vừa ở.",
+     "say": "Tần Vũ túm cổ áo Lão Hắc, giật mạnh xuống đất. Phập! Một cái móng vuốt dài ngoằng cắm phập vào nền bê tông, chỗ đầu Lão Hắc vừa ở.",
+     "audio": "assets/audio/vo/c02_s04_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 67.8646,
+     "duration": 9.038,
+     "end": 76.9026,
+     "rel_start": 8.448
+    },
+    {
+     "id": "c02_s04_l03",
+     "role": "narrator",
+     "sub": "Nước dãi a-xít của con quái nhỏ tong tỏng xuống ngay cạnh má cậu. Nó to hơn những con khác. Đôi mắt đỏ ngầu khóa chặt vào hai con mồi.",
+     "say": "Nước dãi a-xít của con quái nhỏ tong tỏng xuống ngay cạnh má cậu. Nó to hơn những con khác. Đôi mắt đỏ ngầu khóa chặt vào hai con mồi.",
+     "audio": "assets/audio/vo/c02_s04_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 77.2226,
+     "duration": 8.908,
+     "end": 86.1306,
+     "rel_start": 17.806
+    }
+   ]
+  },
+  {
+   "id": "c02_s05",
+   "image": "ch02_05_alpha_beast",
+   "slug": "Con quái vung cánh tát. Bỏ chạy thì sống. Nhưng Tần Vũ lao tới, húc vào mạn sườn, giơ tay trái đỡ đòn.",
+   "start": -300.625,
+   "duration": 20.666666666666668,
+   "end": -279.9584,
+   "lines": [
+    {
+     "id": "c02_s05_l01",
+     "role": "narrator",
+     "sub": "Con quái vật rít lên, vung cánh tát mạnh. Tần Vũ biết Lão Hắc không tránh kịp. Bỏ chạy lúc này... cậu sẽ sống.",
+     "say": "Con quái vật rít lên, vung cánh tát mạnh. Tần Vũ biết Lão Hắc không tránh kịp. Bỏ chạy lúc này... cậu sẽ sống.",
+     "audio": "assets/audio/vo/c02_s05_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 87.6416,
+     "duration": 7.811,
+     "end": 95.4526,
+     "rel_start": 0.6
+    },
+    {
+     "id": "c02_s05_l02",
+     "role": "narrator",
+     "sub": "Nhưng ký ức về viên kẹo, về cơn đói khát, và chút tình người còn sót lại, khiến cậu làm một việc điên rồ.",
+     "say": "Nhưng ký ức về viên kẹo, về cơn đói khát, và chút tình người còn sót lại, khiến cậu làm một việc điên rồ.",
+     "audio": "assets/audio/vo/c02_s05_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 95.7726,
+     "duration": 5.93,
+     "end": 101.7026,
+     "rel_start": 8.731
+    },
+    {
+     "id": "c02_s05_l03",
+     "role": "narrator",
+     "sub": "Cậu lao tới, húc cả thân người vào mạn sườn con quái, giơ cánh tay trái lên đỡ đòn.",
+     "say": "Cậu lao tới, húc cả thân người vào mạn sườn con quái, giơ cánh tay trái lên đỡ đòn.",
+     "audio": "assets/audio/vo/c02_s05_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 102.0226,
+     "duration": 4.676,
+     "end": 106.6986,
+     "rel_start": 14.981
+    }
+   ]
+  },
+  {
+   "id": "c02_s06",
+   "image": "ch02_06_arm_broken",
+   "slug": "Rắc! Tay trái gãy gập. Văng vào tường, hộc máu. Đau... rồi cơn đói. Dị năng kích hoạt: tối ưu hóa cục bộ.",
+   "start": -279.9584,
+   "duration": 23.125,
+   "end": -256.8334,
+   "lines": [
+    {
+     "id": "c02_s06_l01",
+     "role": "narrator",
+     "sub": "Rắc! Cánh tay gãy gập dưới lực đập ngàn cân. Cả người cậu văng vào tường, hộc ra một ngụm máu.",
+     "say": "Rắc! Cánh tay gãy gập dưới lực đập ngàn cân. Cả người cậu văng vào tường, hộc ra một ngụm máu.",
+     "audio": "assets/audio/vo/c02_s06_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 108.1083,
+     "duration": 6.609,
+     "end": 114.7173,
+     "rel_start": 0.4
+    },
+    {
+     "id": "c02_s06_l02",
+     "role": "narrator",
+     "sub": "Đau. Cơn đau thấu tim phổi. Nhưng ngay sau cơn đau... là cơn đói.",
+     "say": "Đau. Cơn đau thấu tim phổi. Nhưng ngay sau cơn đau... là cơn đói.",
+     "audio": "assets/audio/vo/c02_s06_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 115.0373,
+     "duration": 5.773,
+     "end": 120.8103,
+     "rel_start": 7.329
+    },
+    {
+     "id": "c02_s06_l03",
+     "role": "narrator",
+     "sub": "Dị năng kích hoạt. Tác nhân: chấn thương vật lý nghiêm trọng, cộng đe dọa sinh mạng. Cơ chế phản hồi: tối ưu hóa cục bộ.",
+     "say": "Dị năng kích hoạt. Tác nhân: chấn thương vật lý nghiêm trọng, cộng đe dọa sinh mạng. Cơ chế phản hồi: tối ưu hóa cục bộ.",
+     "audio": "assets/audio/vo/c02_s06_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 121.1303,
+     "duration": 8.699,
+     "end": 129.8293,
+     "rel_start": 13.422
+    }
+   ]
+  },
+  {
+   "id": "c02_s07",
+   "image": "ch02_07_bone_evolve",
+   "slug": "Tủy xương sôi sục. Xương vỡ hòa tan, tái cấu trúc thành xương đặc của thú săn mồi. Đói đến mòn dạ dày.",
+   "start": -256.8334,
+   "duration": 22.333333333333332,
+   "end": -234.5,
+   "lines": [
+    {
+     "id": "c02_s07_l01",
+     "role": "narrator",
+     "sub": "Bên trong cánh tay gãy nát, tủy xương bắt đầu sôi sục. Những mảnh xương vỡ không liền lại theo cách bình thường.",
+     "say": "Bên trong cánh tay gãy nát, tủy xương bắt đầu sôi sục. Những mảnh xương vỡ không liền lại theo cách bình thường.",
+     "audio": "assets/audio/vo/c02_s07_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 131.4333,
+     "duration": 6.165,
+     "end": 137.5983,
+     "rel_start": 0.6
+    },
+    {
+     "id": "c02_s07_l02",
+     "role": "narrator",
+     "sub": "Chúng hòa tan... rồi tái cấu trúc, đặc hơn, cứng hơn. Cấu trúc của một loài thú săn mồi.",
+     "say": "Chúng hòa tan... rồi tái cấu trúc, đặc hơn, cứng hơn. Cấu trúc của một loài thú săn mồi.",
+     "audio": "assets/audio/vo/c02_s07_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 137.9183,
+     "duration": 5.982,
+     "end": 143.9003,
+     "rel_start": 7.085
+    },
+    {
+     "id": "c02_s07_l03",
+     "role": "narrator",
+     "sub": "Quá trình tiến hóa đốt sạch năng lượng dự trữ chỉ trong vài giây. Dạ dày co thắt, tiết a-xít ăn mòn chính niêm mạc của nó vì quá đói.",
+     "say": "Quá trình tiến hóa đốt sạch năng lượng dự trữ chỉ trong vài giây. Dạ dày co thắt, tiết a-xít ăn mòn chính niêm mạc của nó vì quá đói.",
+     "audio": "assets/audio/vo/c02_s07_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 144.2203,
+     "duration": 7.837,
+     "end": 152.0573,
+     "rel_start": 13.387
+    }
+   ]
+  },
+  {
+   "id": "c02_s08",
+   "image": "ch02_08_rebar_kill",
+   "slug": "Quái lao tới. Thanh sắt gỉ. Tay trái ghim cổ họng, tay phải đâm mắt. Máu bắn vào miệng — như nước thánh giữa sa mạc. Dị năng hấp thụ, sửa chữa.",
+   "start": -234.5,
+   "duration": 63.791666666666664,
+   "end": -170.7084,
+   "lines": [
+    {
+     "id": "c02_s08_l01",
+     "role": "narrator",
+     "sub": "Con Huyết Dực Thú lấy lại thăng bằng, lao thẳng tới. Tần Vũ muốn đứng dậy, nhưng chân run rẩy vì kiệt sức. Dị năng mạnh thật. Nhưng nhiên liệu để chạy nó... là chính cơ thể cậu.",
+     "say": "Con Huyết Dực Thú lấy lại thăng bằng, lao thẳng tới. Tần Vũ muốn đứng dậy, nhưng chân run rẩy vì kiệt sức. Dị năng mạnh thật. Nhưng nhiên liệu để chạy nó... là chính cơ thể cậu.",
+     "audio": "assets/audio/vo/c02_s08_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 153.6666,
+     "duration": 11.964,
+     "end": 165.6306,
+     "rel_start": 0.5
+    },
+    {
+     "id": "c02_s08_l02",
+     "role": "narrator",
+     "sub": "Trong khoảnh khắc sinh tử, cậu thấy một thanh sắt gỉ lòi ra từ đống bê tông vỡ.",
+     "say": "Trong khoảnh khắc sinh tử, cậu thấy một thanh sắt gỉ lòi ra từ đống bê tông vỡ.",
+     "audio": "assets/audio/vo/c02_s08_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 165.9506,
+     "duration": 4.18,
+     "end": 170.1306,
+     "rel_start": 12.784
+    },
+    {
+     "id": "c02_s08_l03",
+     "role": "narrator",
+     "sub": "Cánh tay trái đã biến dạng, sưng tấy, nóng rực như than hồng... nhưng cứng như thép nguội. Cậu vung nó lên. Không phải để đỡ. Mà để ghim.",
+     "say": "Cánh tay trái đã biến dạng, sưng tấy, nóng rực như than hồng... nhưng cứng như thép nguội. Cậu vung nó lên. Không phải để đỡ. Mà để ghim.",
+     "audio": "assets/audio/vo/c02_s08_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 170.4506,
+     "duration": 10.371,
+     "end": 180.8216,
+     "rel_start": 17.284
+    },
+    {
+     "id": "c02_s08_l04",
+     "role": "narrator",
+     "sub": "Hàm răng quái vật cắm phập vào vai phải. Cùng lúc, cánh tay trái chọc thẳng vào cổ họng nó. Tay phải cầm thanh sắt, đâm ngập vào mắt trái.",
+     "say": "Hàm răng quái vật cắm phập vào vai phải. Cùng lúc, cánh tay trái chọc thẳng vào cổ họng nó. Tay phải cầm thanh sắt, đâm ngập vào mắt trái.",
+     "audio": "assets/audio/vo/c02_s08_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 181.1416,
+     "duration": 9.038,
+     "end": 190.1796,
+     "rel_start": 27.975
+    },
+    {
+     "id": "c02_s08_l05",
+     "role": "narrator",
+     "sub": "Phụt! Máu nóng hổi, tanh nồng bắn tung tóe lên mặt cậu. Vài giọt trôi vào miệng.",
+     "say": "Phụt! Máu nóng hổi, tanh nồng bắn tung tóe lên mặt cậu. Vài giọt trôi vào miệng.",
+     "audio": "assets/audio/vo/c02_s08_l05.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 190.4996,
+     "duration": 6.322,
+     "end": 196.8216,
+     "rel_start": 37.333
+    },
+    {
+     "id": "c02_s08_l06",
+     "role": "narrator",
+     "sub": "Như uống nước thánh giữa sa mạc. Dị năng reo lên, tách chiết năng lượng từ máu quái vật, bù đắp phần đã mất, bắt đầu sửa chữa những vết cào trên ngực.",
+     "say": "Như uống nước thánh giữa sa mạc. Dị năng reo lên, tách chiết năng lượng từ máu quái vật, bù đắp phần đã mất, bắt đầu sửa chữa những vết cào trên ngực.",
+     "audio": "assets/audio/vo/c02_s08_l06.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 197.1416,
+     "duration": 8.542,
+     "end": 205.6836,
+     "rel_start": 43.975
+    },
+    {
+     "id": "c02_s08_l07",
+     "role": "narrator",
+     "sub": "Con quái vật gục xuống. Tần Vũ ngã ngồi cạnh xác nó, thở như một cái bễ lò rèn hỏng. Cánh tay trái giờ to hơn tay phải, sạm lại, cứng ngắc.",
+     "say": "Con quái vật gục xuống. Tần Vũ ngã ngồi cạnh xác nó, thở như một cái bễ lò rèn hỏng. Cánh tay trái giờ to hơn tay phải, sạm lại, cứng ngắc.",
+     "audio": "assets/audio/vo/c02_s08_l07.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 206.0036,
+     "duration": 9.744,
+     "end": 215.7476,
+     "rel_start": 52.837
+    }
+   ]
+  },
+  {
+   "id": "c02_s09",
+   "image": "ch02_09_after_kill",
+   "slug": "Lão Hắc kinh hãi. Tần Vũ kiềm chế cơn thèm cắn xé. Loa: 'Cổng C-3 đã mở.'",
+   "start": -170.7084,
+   "duration": 23.625,
+   "end": -147.0834,
+   "lines": [
+    {
+     "id": "c02_s09_l01",
+     "role": "laohac",
+     "sub": "Tần... Tần Vũ... Mày... mày giết nó rồi? Với dị năng cấp F?",
+     "say": "Tần... Tần Vũ... Mày... mày giết nó rồi? Với dị năng cấp ép?",
+     "audio": "assets/audio/vo/c02_s09_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 217.6583,
+     "duration": 5.799,
+     "end": 223.4573,
+     "rel_start": 0.7
+    },
+    {
+     "id": "c02_s09_l02",
+     "role": "narrator",
+     "sub": "Tần Vũ không trả lời. Cậu đang bận kiềm chế cơn thèm khát muốn cúi xuống cắn xé cái xác.",
+     "say": "Tần Vũ không trả lời. Cậu đang bận kiềm chế cơn thèm khát muốn cúi xuống cắn xé cái xác.",
+     "audio": "assets/audio/vo/c02_s09_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 223.7773,
+     "duration": 5.512,
+     "end": 229.2893,
+     "rel_start": 6.819
+    },
+    {
+     "id": "c02_s09_l03",
+     "role": "hethong",
+     "sub": "Cổng C-3 đã mở. Học viên di chuyển trật tự.",
+     "say": "Cổng xê ba đã mở. Học viên di chuyển trật tự.",
+     "audio": "assets/audio/vo/c02_s09_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 229.6093,
+     "duration": 4.023,
+     "end": 233.6323,
+     "rel_start": 12.651
+    },
+    {
+     "id": "c02_s09_l04",
+     "role": "narrator",
+     "sub": "Cánh cửa kim loại nặng nề cách đó năm mươi mét từ từ mở ra. Đám đông sống sót ùa vào.",
+     "say": "Cánh cửa kim loại nặng nề cách đó năm mươi mét từ từ mở ra. Đám đông sống sót ùa vào.",
+     "audio": "assets/audio/vo/c02_s09_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 233.9523,
+     "duration": 5.59,
+     "end": 239.5423,
+     "rel_start": 16.994
+    }
+   ]
+  },
+  {
+   "id": "c02_s10",
+   "image": "ch02_10_gate_C3",
+   "slug": "Học viên lớp A, huy hiệu Đội Cờ Đỏ, đẩy Lão Hắc ngã: 'Đủ người rồi... Hệ thống lọc khí chỉ đủ cho 50 người... Cút!'",
+   "start": -147.0834,
+   "duration": 25.416666666666668,
+   "end": -121.6667,
+   "lines": [
+    {
+     "id": "c02_s10_l01",
+     "role": "narrator",
+     "sub": "Nhưng khi họ vừa đến cửa, một bàn tay bọc giáp đẩy mạnh Lão Hắc ngã ngửa.",
+     "say": "Nhưng khi họ vừa đến cửa, một bàn tay bọc giáp đẩy mạnh Lão Hắc ngã ngửa.",
+     "audio": "assets/audio/vo/c02_s10_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 241.1833,
+     "duration": 3.997,
+     "end": 245.1803,
+     "rel_start": 0.6
+    },
+    {
+     "id": "c02_s10_l02",
+     "role": "hocvienA",
+     "sub": "Đủ người rồi. Đợi chuyến sau.",
+     "say": "Đủ người rồi. Đợi chuyến sau.",
+     "audio": "assets/audio/vo/c02_s10_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 245.5003,
+     "duration": 2.586,
+     "end": 248.0863,
+     "rel_start": 4.917
+    },
+    {
+     "id": "c02_s10_l03",
+     "role": "narrator",
+     "sub": "Một học viên lớp A, trên ngực áo có huy hiệu Đội Cờ Đỏ, đứng bên trong cánh cửa an toàn, lạnh lùng bấm nút đóng.",
+     "say": "Một học viên lớp A, trên ngực áo có huy hiệu Đội Cờ Đỏ, đứng bên trong cánh cửa an toàn, lạnh lùng bấm nút đóng.",
+     "audio": "assets/audio/vo/c02_s10_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 248.4063,
+     "duration": 6.348,
+     "end": 254.7543,
+     "rel_start": 7.823
+    },
+    {
+     "id": "c02_s10_l04",
+     "role": "laohac",
+     "sub": "Mày nói gì? Bên trong còn rộng mà!",
+     "say": "Mày nói gì? Bên trong còn rộng mà!",
+     "audio": "assets/audio/vo/c02_s10_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 255.0743,
+     "duration": 2.847,
+     "end": 257.9213,
+     "rel_start": 14.491
+    },
+    {
+     "id": "c02_s10_l05",
+     "role": "hocvienA",
+     "sub": "Hệ thống lọc khí chỉ đủ cho năm mươi người. Bọn mày vào sẽ làm ô nhiễm không khí của bọn tao. Cút!",
+     "say": "Hệ thống lọc khí chỉ đủ cho năm mươi người. Bọn mày vào sẽ làm ô nhiễm không khí của bọn tao. Cút!",
+     "audio": "assets/audio/vo/c02_s10_l05.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 258.2413,
+     "duration": 6.74,
+     "end": 264.9813,
+     "rel_start": 17.658
+    }
+   ]
+  },
+  {
+   "id": "c02_s11",
+   "image": "ch02_11_eyes_gate",
+   "slug": "Cửa khép. Ánh mắt không cảm xúc, đen đặc như vực thẳm. Ghi nhớ khuôn mặt. Rầm! Bầy quái lại gần hơn.",
+   "start": -121.6667,
+   "duration": 22.583333333333332,
+   "end": -99.0834,
+   "lines": [
+    {
+     "id": "c02_s11_l01",
+     "role": "narrator",
+     "sub": "Cánh cửa từ từ khép lại. Tần Vũ không gào thét, không cầu xin. Ánh mắt cậu chạm vào ánh mắt tên kia. Một cái nhìn không cảm xúc, đen đặc như vực thẳm.",
+     "say": "Cánh cửa từ từ khép lại. Tần Vũ không gào thét, không cầu xin. Ánh mắt cậu chạm vào ánh mắt tên kia. Một cái nhìn không cảm xúc, đen đặc như vực thẳm.",
+     "audio": "assets/audio/vo/c02_s11_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 266.6,
+     "duration": 11.05,
+     "end": 277.65,
+     "rel_start": 0.6
+    },
+    {
+     "id": "c02_s11_l02",
+     "role": "narrator",
+     "sub": "Cậu ghi nhớ khuôn mặt đó.",
+     "say": "Cậu ghi nhớ khuôn mặt đó.",
+     "audio": "assets/audio/vo/c02_s11_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 277.97,
+     "duration": 1.515,
+     "end": 279.485,
+     "rel_start": 11.97
+    },
+    {
+     "id": "c02_s11_l03",
+     "role": "narrator",
+     "sub": "Rầm! Khóa từ kích hoạt. Bên ngoài, tiếng cánh vỗ phạch phạch của cả bầy Huyết Dực Thú lại vang lên gần hơn.",
+     "say": "Rầm! Khóa từ kích hoạt. Bên ngoài, tiếng cánh vỗ phạch phạch của cả bầy Huyết Dực Thú lại vang lên gần hơn.",
+     "audio": "assets/audio/vo/c02_s11_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 280.185,
+     "duration": 7.184,
+     "end": 287.369,
+     "rel_start": 14.185
+    }
+   ]
+  },
+  {
+   "id": "c02_s12",
+   "image": "ch02_12_turn_back",
+   "slug": "Quấn vết thương. 'Không chết được. Ít nhất là chưa phải bây giờ.' Tiến hóa cần năng lượng. Thức ăn đang bay tới.",
+   "start": -99.0834,
+   "duration": 18.75,
+   "end": -80.3334,
+   "lines": [
+    {
+     "id": "c02_s12_l01",
+     "role": "laohac",
+     "sub": "Chúng ta... chết chắc rồi...",
+     "say": "Chúng ta... chết chắc rồi...",
+     "audio": "assets/audio/vo/c02_s12_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 289.1833,
+     "duration": 1.254,
+     "end": 290.4373,
+     "rel_start": 0.6
+    },
+    {
+     "id": "c02_s12_l02",
+     "role": "narrator",
+     "sub": "Tần Vũ xé ống tay áo quấn chặt vết thương trên vai, cánh tay trái siết chặt thanh sắt gỉ.",
+     "say": "Tần Vũ xé ống tay áo quấn chặt vết thương trên vai, cánh tay trái siết chặt thanh sắt gỉ.",
+     "audio": "assets/audio/vo/c02_s12_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 290.7573,
+     "duration": 4.676,
+     "end": 295.4333,
+     "rel_start": 2.174
+    },
+    {
+     "id": "c02_s12_l03",
+     "role": "tanvu",
+     "sub": "Không chết được. Ít nhất là chưa phải bây giờ.",
+     "say": "Không chết được. Ít nhất là chưa phải bây giờ.",
+     "audio": "assets/audio/vo/c02_s12_l03.mp3",
+     "caption": false,
+     "hero": "KHÔNG CHẾT ĐƯỢC. ÍT NHẤT LÀ CHƯA PHẢI BÂY GIỜ.",
+     "start": 295.7533,
+     "duration": 3.709,
+     "end": 299.4623,
+     "rel_start": 7.17
+    },
+    {
+     "id": "c02_s12_l04",
+     "role": "narrator",
+     "sub": "Dạ dày cậu réo lên. Tiến hóa cần năng lượng. Và thức ăn đang bay tới rất nhiều.",
+     "say": "Dạ dày cậu réo lên. Tiến hóa cần năng lượng. Và thức ăn đang bay tới rất nhiều.",
+     "audio": "assets/audio/vo/c02_s12_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 300.1623,
+     "duration": 6.139,
+     "end": 306.3013,
+     "rel_start": 11.579
+    }
+   ]
+  },
+  {
+   "id": "c02_s13",
+   "image": "ch02_13_heart",
+   "slug": "Cạy toang lồng ngực xác quái, móc trái tim còn ấm nóng. 'Thế giới bỏ rơi họ. Vậy thì, sống theo cách của loài thú.'",
+   "start": -80.3334,
+   "duration": 13.958333333333334,
+   "end": -66.375,
+   "lines": [
+    {
+     "id": "c02_s13_l01",
+     "role": "narrator",
+     "sub": "Dưới cái nhìn kinh hoàng của Lão Hắc, cậu bước tới xác con quái vật, cạy toang lồng ngực nó, móc lấy trái tim vẫn còn ấm nóng.",
+     "say": "Dưới cái nhìn kinh hoàng của Lão Hắc, cậu bước tới xác con quái vật, cạy toang lồng ngực nó, móc lấy trái tim vẫn còn ấm nóng.",
+     "audio": "assets/audio/vo/c02_s13_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 308.0333,
+     "duration": 6.661,
+     "end": 314.6943,
+     "rel_start": 0.7
+    },
+    {
+     "id": "c02_s13_l02",
+     "role": "narrator",
+     "sub": "Thế giới này đã bỏ rơi họ. Vậy thì... cậu sẽ sống theo cách của loài thú.",
+     "say": "Thế giới này đã bỏ rơi họ. Vậy thì... cậu sẽ sống theo cách của loài thú.",
+     "audio": "assets/audio/vo/c02_s13_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 315.0143,
+     "duration": 4.676,
+     "end": 319.6903,
+     "rel_start": 7.681
+    }
+   ]
+  }
+ ]
+}

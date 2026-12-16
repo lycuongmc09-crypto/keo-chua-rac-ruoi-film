@@ -1,0 +1,425 @@
+{
+  "series_title": "KẸO CHÚA RÁC RƯỞI",
+  "episode_title": "TẬP 1 — VIÊN KẸO CỦA CHÚA",
+  "fps": 24,
+  "voices": {
+    "narrator":   {"voice": "vi-VN-NamMinhNeural", "rate": "+4%",  "pitch": 0.98, "fx": "clean"},
+    "tanvu":      {"voice": "vi-VN-NamMinhNeural", "rate": "-8%",  "pitch": 0.87, "fx": "close"},
+    "laohac":     {"voice": "vi-VN-NamMinhNeural", "rate": "+10%", "pitch": 1.16, "fx": "close"},
+    "kid":        {"voice": "vi-VN-NamMinhNeural", "rate": "+6%",  "pitch": 1.33, "fx": "close"},
+    "giamkhao":   {"voice": "vi-VN-NamMinhNeural", "rate": "-5%",  "pitch": 0.84, "fx": "metal"},
+    "modung":     {"voice": "vi-VN-NamMinhNeural", "rate": "-16%", "pitch": 0.80, "fx": "hall"},
+    "gv_nu":      {"voice": "vi-VN-HoaiMyNeural",  "rate": "-2%",  "pitch": 0.98, "fx": "close"},
+    "gv_lua":     {"voice": "vi-VN-NamMinhNeural", "rate": "+3%",  "pitch": 0.92, "fx": "close"},
+    "hocvienA":   {"voice": "vi-VN-NamMinhNeural", "rate": "+5%",  "pitch": 1.08, "fx": "close"},
+    "hethong":    {"voice": "vi-VN-NamMinhNeural", "rate": "-3%",  "pitch": 0.94, "fx": "pa"},
+    "tbaocell":   {"voice": "vi-VN-NamMinhNeural", "rate": "-30%", "pitch": 0.74, "fx": "whisper"}
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "VIÊN KẸO CỦA CHÚA VÀ CHIẾC LỒNG KÍNH",
+      "shots": [
+        {
+          "id": "c01_s01", "image": "ch01_01_wall_kids", "lead": 1.2, "tail": 1.0,
+          "slug": "Khu Vành Đai — đêm. Bốn đứa trẻ núp dưới tòa nhà hoang, sát Bức Tường Ngăn Cách.",
+          "lines": [
+            {"id": "c01_s01_l01", "role": "narrator", "say": "Mười một năm trước. Khu Vành Đai, Siêu Thành Hoa Hạ số bốn."},
+            {"id": "c01_s01_l02", "role": "narrator", "say": "Gió đêm rít qua những khe nứt của tường bê tông, mang theo mùi rỉ sét, và một thứ mùi tanh tưởi từ bên ngoài Vòm Lá Chắn."},
+            {"id": "c01_s01_l03", "role": "narrator", "say": "Bốn đứa trẻ lấm lem bùn đất co ro dưới bóng một tòa nhà hoang. Ở đây, trò chơi của bọn trẻ con chỉ có một luật: ai dám đến gần bức tường nhất."},
+            {"id": "c01_s01_l04", "role": "kid", "say": "Tần Vũ, mày không dám đâu. Về bú mẹ đi!"},
+            {"id": "c01_s01_l05", "role": "narrator", "say": "Tần Vũ, bảy tuổi, gầy gò, đôi mắt đen sâu thẳm. Nó không đáp. Nó bò qua những thanh sắt gỉ, tiến về phía chân tường."}
+          ]
+        },
+        {
+          "id": "c01_s02", "image": "ch01_02_candy", "lead": 0.9, "tail": 1.2,
+          "slug": "Trong hốc tối ẩm ướt: viên kẹo hổ phách sáng bập bùng như nhịp tim, sạch sẽ đến vô lý.",
+          "lines": [
+            {"id": "c01_s02_l01", "role": "narrator", "say": "Trong hốc tối ẩm ướt giữa những khối bê tông vỡ, có thứ gì đó đang phát sáng."},
+            {"id": "c01_s02_l02", "role": "narrator", "say": "Không phải đèn pin. Không phải đá dạ quang. Là một viên kẹo."},
+            {"id": "c01_s02_l03", "role": "narrator", "say": "Nó tròn, to bằng ngón tay cái, ánh hổ phách ma mị, bập bùng như nhịp tim. Nằm giữa đám rêu mốc, sạch sẽ đến vô lý."},
+            {"id": "c01_s02_l04", "role": "narrator", "say": "Một cơn đói khát nguyên thủy trỗi dậy từ sâu trong dạ dày. Không do dự, nó bỏ tọt viên kẹo vào miệng."}
+          ]
+        },
+        {
+          "id": "c01_s03", "image": "ch01_03_boy_burning", "lead": 0.7, "tail": 1.4,
+          "slug": "Nuốt kẹo: không ngọt, chỉ nóng. Dung nham xé thực quản, ngã vật xuống, xương cốt gãy rồi liền lại.",
+          "lines": [
+            {"id": "c01_s03_l01", "role": "narrator", "say": "Ực.", "gap": 0.7},
+            {"id": "c01_s03_l02", "role": "narrator", "say": "Không ngọt. Cậu thấy nóng. Một luồng nhiệt như dung nham xé toạc thực quản, lan vào từng mao mạch."},
+            {"id": "c01_s03_l03", "role": "narrator", "say": "Cậu ngã vật xuống. Trong cơn mê man, cậu nghe thấy tiếng thì thầm. Không phải tiếng người. Mà là tiếng xương cốt tự bẻ gãy... rồi liền lại.", "gap": 0.9}
+          ]
+        },
+        {
+          "id": "c01_title", "card": "title", "fixed_dur": 7.0, "image": "ch01_07_megacity", "lead": 0.0, "tail": 0.0,
+          "slug": "TITLE CARD: KẸO CHÚA RÁC RƯỞI — TẬP 1: VIÊN KẸO CỦA CHÚA",
+          "lines": []
+        },
+        {
+          "id": "c01_s04", "image": "ch01_04_wakeup", "lead": 0.9, "tail": 1.0,
+          "slug": "Hiện tại 2307. Phòng trọ khu D. Chuông báo thức, tỉnh giấc, mồ hôi ướt đẫm.",
+          "lines": [
+            {"id": "c01_s04_l01", "role": "narrator", "say": "Hiện tại. Năm hai nghìn ba trăm lẻ bảy. Khu dân cư cấp dê, Hạ lưu của Siêu Thành Hoa Hạ số bốn."},
+            {"id": "c01_s04_l02", "role": "narrator", "say": "Chuông báo thức rú lên. Tần Vũ bật dậy, mồ hôi ướt đẫm lưng áo."},
+            {"id": "c01_s04_l03", "role": "narrator", "say": "Lại là giấc mơ đó. Mười một năm trôi qua, vị tanh của viên kẹo... và cái cảm giác nóng ấy, vẫn ám ảnh cậu mỗi đêm."}
+          ]
+        },
+        {
+          "id": "c01_s05", "image": "ch01_05_mirror", "lead": 0.7, "tail": 1.0,
+          "slug": "Gương: chàng trai 18 tuổi góc cạnh, khắc khổ. Hôm nay là ngày Phân Định.",
+          "lines": [
+            {"id": "c01_s05_l01", "role": "narrator", "say": "Trong gương là một chàng trai mười tám tuổi. Gương mặt góc cạnh, khắc khổ hơn lứa tuổi."},
+            {"id": "c01_s05_l02", "role": "tanvu", "say": "Hôm nay là ngày Phân Định.", "gap": 0.5},
+            {"id": "c01_s05_l03", "role": "narrator", "say": "Ngày định đoạt số phận của mọi thanh niên tròn mười tám tuổi: công dân thượng đẳng, binh lính giữ thành... hay rác rưởi lót đường."}
+          ]
+        },
+        {
+          "id": "c01_s06", "image": "ch01_06_tube_calendar", "lead": 0.7, "tail": 1.0,
+          "slug": "Tuýp Dinh Dưỡng Tổng Hợp vị táo nhân tạo. Đồng phục xám tro Bắc Đại. Lịch điện tử 15/9/2307: An toàn.",
+          "lines": [
+            {"id": "c01_s06_l01", "role": "narrator", "say": "Bữa sáng là một tuýp Dinh Dưỡng Tổng Hợp vị táo nhân tạo. Thứ thực phẩm nhạt thếch chính phủ trợ cấp cho cư dân khu dê."},
+            {"id": "c01_s06_l02", "role": "narrator", "say": "Cậu nuốt vội. Rồi khoác lên người bộ đồng phục xám tro của Bắc Đại. Thứ duy nhất trên người cậu trông sạch sẽ."},
+            {"id": "c01_s06_l03", "role": "laohac", "say": "Tần Vũ! Mày đi chưa? Trễ bây giờ!"},
+            {"id": "c01_s06_l04", "role": "narrator", "say": "Tấm lịch điện tử nhấp nháy: mười lăm tháng chín, năm hai nghìn ba trăm lẻ bảy. Vòm Năng Lượng ổn định. An toàn.", "sub": "Tấm lịch điện tử nhấp nháy: 15/9/2307. Vòm Năng Lượng ổn định. An toàn."},
+            {"id": "c01_s06_l05", "role": "narrator", "say": "Chữ An toàn màu xanh lá, nhấp nháy liên tục... như một lời mỉa mai.", "gap": 0.7}
+          ]
+        },
+        {
+          "id": "c01_s07", "image": "ch01_07_megacity", "lead": 0.9, "tail": 1.0,
+          "slug": "Siêu Thành Hoa Hạ số 4 dưới Vòm Lá Chắn. Trường Bắc Đại nằm giữa Khu B và Khu A.",
+          "lines": [
+            {"id": "c01_s07_l01", "role": "narrator", "say": "Siêu Thành Hoa Hạ số bốn. Những tòa tháp bọc kính vươn lên dưới Vòm Lá Chắn, phản chiếu ánh sáng nhân tạo."},
+            {"id": "c01_s07_l02", "role": "narrator", "say": "Trường Dị Năng Bắc Đại nằm ở ranh giới giữa Khu B và Khu A, được xây như một pháo đài thu nhỏ."}
+          ]
+        },
+        {
+          "id": "c01_s08", "image": "ch01_08_school_crowd", "lead": 0.7, "tail": 1.0,
+          "slug": "Sân trường Bắc Đại đông nghẹt, hàng ngàn học viên xếp hàng trước Sảnh Thức Tỉnh.",
+          "lines": [
+            {"id": "c01_s08_l01", "role": "narrator", "say": "Sân trường đông nghẹt. Hàng ngàn học viên xếp hàng trước Sảnh Thức Tỉnh."},
+            {"id": "c01_s08_l02", "role": "narrator", "say": "Học viên Khu A đi xe bay riêng, mặc áo giáp nano, gương mặt ngạo nghễ. Còn lũ Khu dê như Tần Vũ và Lão Hắc: đi bộ, quần áo sờn cũ, co cụm một góc."}
+          ]
+        },
+        {
+          "id": "c01_s09", "image": "ch01_09_class_divide", "lead": 0.6, "tail": 1.0,
+          "slug": "Khoảng cách giàu nghèo. Lão Hắc ước có dị năng hệ Sản Xuất. Thanh Tra Giám Sát mặc quân phục đen trên bục cao.",
+          "lines": [
+            {"id": "c01_s09_l01", "role": "laohac", "say": "Nghe nói năm nay máy kiểm tra thế hệ mới, độ nhạy gấp mười lần. Tao mà thức tỉnh được dị năng hệ Sản Xuất thôi cũng được... ít ra có cái nghề, không bị tống ra biên giới làm bia thịt."},
+            {"id": "c01_s09_l02", "role": "narrator", "say": "Tần Vũ im lặng. Ánh mắt cậu dừng lại ở nhóm người mặc quân phục đen trên bục cao. Thanh Tra Giám Sát. Những kẻ nắm quyền sinh sát thực sự trong thành phố này."},
+            {"id": "c01_s09_l03", "role": "hethong", "say": "Số báo danh bốn nghìn không trăm chín mươi chín. Tần Vũ.", "sub": "SBD 4099 — Tần Vũ.", "gap": 0.5},
+            {"id": "c01_s09_l04", "role": "laohac", "say": "Chúc may mắn, người anh em."}
+          ]
+        },
+        {
+          "id": "c01_s10", "image": "ch01_10_glass_chamber", "lead": 0.8, "tail": 1.1,
+          "slug": "Cỗ máy hình lồng kính. Giám khảo mắt máy: 'Bước vào. Thả lỏng. Không kháng cự.' Khí gas và áp lực từ trường.",
+          "lines": [
+            {"id": "c01_s10_l01", "role": "narrator", "say": "Trước mặt cậu là một cỗ máy khổng lồ hình lồng kính. Bên trong chằng chịt dây dẫn và cảm biến sinh học."},
+            {"id": "c01_s10_l02", "role": "giamkhao", "say": "Bước vào. Thả lỏng. Không kháng cự."},
+            {"id": "c01_s10_l03", "role": "narrator", "say": "Cửa lồng kính đóng lại. Tĩnh lặng tuyệt đối."},
+            {"id": "c01_s10_l04", "role": "narrator", "say": "Rồi một luồng khí gas màu xanh nhạt được bơm vào, kèm áp lực từ trường tăng vọt. Kích Thích Tố. Thứ dùng để ép cơ thể bộc lộ năng lực tiềm ẩn."},
+            {"id": "c01_s10_l05", "role": "narrator", "say": "Đau. Cơn đau quen thuộc ập đến.", "gap": 0.6}
+          ]
+        },
+        {
+          "id": "c01_s11", "image": "ch01_11_inside_chamber", "lead": 0.6, "tail": 1.2,
+          "slug": "Tần Vũ đứng im trong lồng kính. Tế bào ăn lấy áp lực, cơ thể tiến hóa. Nuốt ngược máu.",
+          "lines": [
+            {"id": "c01_s11_l01", "role": "narrator", "say": "Người khác hét lên, gồng mình phóng ra lửa, băng, sấm sét để chống lại áp lực. Tần Vũ đứng im."},
+            {"id": "c01_s11_l02", "role": "narrator", "say": "Các thớ cơ rung lên ở cấp độ vi mô. Tế bào cậu không phóng năng lượng ra ngoài. Chúng ăn lấy áp lực đó."},
+            {"id": "c01_s11_l03", "role": "narrator", "say": "Mạch máu co lại. Xương cốt nén đặc. Phổi tự điều chỉnh để lọc oxy tối đa. Cơ thể cậu đang Tiến hóa."},
+            {"id": "c01_s11_l04", "role": "narrator", "say": "Cậu cắn chặt răng, nuốt ngược ngụm máu đang trào ra. Không thể để bị đánh giá là thể chất yếu kém.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c01_s12", "image": "ch01_12_examiner", "lead": 0.6, "tail": 1.0,
+          "slug": "Bảng chỉ số: 0 / Không / Bình thường. Hồ sơ: Cường hóa cơ bắp sơ cấp (Biến dị ẩn) — Cấp F. 'Kế tiếp!'",
+          "lines": [
+            {"id": "c01_s12_l01", "role": "giamkhao", "say": "Dừng lại."},
+            {"id": "c01_s12_l02", "role": "narrator", "say": "Trên màn hình: Năng lượng giải phóng, không. Nguyên tố tương thích, không. Chỉ số tinh thần, bình thường."},
+            {"id": "c01_s12_l03", "role": "narrator", "say": "Vị giám khảo khinh miệt ghi vào hồ sơ. Dị năng: Cường hóa cơ bắp sơ cấp, biến dị ẩn. Đánh giá: cấp ép. Tiềm năng phát triển: gần như bằng không. Chỉ thích hợp làm bia đỡ đạn... hoặc lao động chân tay.", "sub": "Vị giám khảo khinh miệt ghi vào hồ sơ. Dị năng: Cường hóa cơ bắp sơ cấp (Biến dị ẩn). Đánh giá: Cấp F. Tiềm năng: gần như bằng không. Chỉ thích hợp làm bia đỡ đạn... hoặc lao động chân tay."},
+            {"id": "c01_s12_l04", "role": "giamkhao", "say": "Kế tiếp!", "gap": 0.7}
+          ]
+        },
+        {
+          "id": "c01_s13", "image": "ch01_13_crowd_mock", "lead": 0.7, "tail": 1.2,
+          "slug": "Tiếng cười nhạo. Cậu đói. Xương sườn cứng gấp đôi. Nhìn thế giới khác đi. 'Chúng ta là gia súc.'",
+          "lines": [
+            {"id": "c01_s13_l01", "role": "narrator", "say": "Tần Vũ cúi đầu nhận tờ giấy đánh giá mỏng manh. Tiếng cười nhạo xung quanh vang lên như ong vỡ tổ."},
+            {"id": "c01_s13_l02", "role": "hocvienA", "say": "Cấp ép? Thời này mà còn có dị năng cường hóa cơ bắp đơn thuần sao?", "sub": "Cấp F? Thời này mà còn có dị năng cường hóa cơ bắp đơn thuần sao?"},
+            {"id": "c01_s13_l03", "role": "hocvienA", "say": "Phế vật. Chắc chắn sẽ bị điều ra rìa dọn xác quái vật thôi."},
+            {"id": "c01_s13_l04", "role": "narrator", "say": "Lão Hắc chạy tới, định an ủi. Tần Vũ giơ tay ngăn lại. Cậu không buồn."},
+            {"id": "c01_s13_l05", "role": "narrator", "say": "Một cơn đói khát cuồng loạn đang dâng lên trong dạ dày. Cơ thể cậu không chỉ chịu đựng áp lực. Nó đã ghi nhớ... và chỉnh sửa. Xương sườn cậu giờ cứng hơn gấp đôi."},
+            {"id": "c01_s13_l06", "role": "narrator", "say": "Cậu ngẩng đầu nhìn lên Vòm Lá Chắn. Thế giới trong mắt cậu bỗng chậm lại. Cậu thấy sự mục rỗng của những bức tường. Sự yếu ớt nơi cổ họng của những kẻ đang cười."},
+            {"id": "c01_s13_l07", "role": "tanvu", "say": "Sách giáo khoa nói nhân loại đã an toàn. Không. Thế giới này chưa bao giờ an toàn. Và chúng ta không phải công dân... chúng ta là gia súc.", "gap": 1.0}
+          ]
+        },
+        {
+          "id": "c01_s14", "image": "ch01_14_dome_crack", "lead": 0.9, "tail": 1.6,
+          "slug": "Còi báo động. Vòm Lá Chắn nứt. Vết nứt tím như mắt quỷ. Viên kẹo muốn cậu ăn thịt.",
+          "lines": [
+            {"id": "c01_s14_l01", "role": "hethong", "say": "Cảnh báo! Cảnh báo! Vòm Lá Chắn Khu số bốn có dấu hiệu rạn nứt cục bộ! Phát hiện sự xâm nhập của quái vật dạng bay!"},
+            {"id": "c01_s14_l02", "role": "narrator", "say": "Bầu trời nhân tạo tối sầm. Một vết nứt tím ngắt hiện ra giữa không trung... tựa như một con mắt quỷ vừa mở ra, nhìn xuống đàn kiến bên dưới."},
+            {"id": "c01_s14_l03", "role": "narrator", "say": "Viên kẹo trong ký ức lại nóng lên. Lần này... nó muốn cậu ăn thịt.", "gap": 1.2}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "THỨ TỰ ƯU TIÊN VÀ CÁI GIÁ CỦA SỰ SINH TỒN",
+      "shots": [
+        {
+          "id": "c02_card", "card": "chapter", "fixed_dur": 4.6, "image": "ch02_01_beasts_rain", "lead": 0.0, "tail": 0.0,
+          "slug": "CHAPTER CARD: CHƯƠNG 2 — THỨ TỰ ƯU TIÊN VÀ CÁI GIÁ CỦA SỰ SINH TỒN",
+          "lines": []
+        },
+        {
+          "id": "c02_s01", "image": "ch02_01_beasts_rain", "lead": 0.8, "tail": 1.0,
+          "slug": "30 giây sau. Huyết Dực Thú lao xuống từ vết nứt như mưa tên. Tiếng hét đầu tiên.",
+          "lines": [
+            {"id": "c02_s01_l01", "role": "narrator", "say": "Ba mươi giây sau khi còi báo động vang lên."},
+            {"id": "c02_s01_l02", "role": "narrator", "say": "Từ vết nứt tím trên bầu trời, những bóng đen lao xuống như mưa tên. Huyết Dực Thú. Quái vật Hạ Cấp, lai giữa dơi và thằn lằn, sải cánh hai mét, móng vuốt sắc như dao cạo."},
+            {"id": "c02_s01_l03", "role": "narrator", "say": "Tiếng hét thất thanh đầu tiên vang lên.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c02_s02", "image": "ch02_02_courtyard_attack", "lead": 0.5, "tail": 1.0,
+          "slug": "Một nam sinh bị xé làm đôi. Khu D vỡ trận, giẫm đạp. Cửa Khu An Toàn Trung Tâm đã đóng.",
+          "lines": [
+            {"id": "c02_s02_l01", "role": "narrator", "say": "Một nam sinh gần mép sân bị quắp lên không trung... rồi xé làm đôi. Máu và nội tạng trút xuống như mưa."},
+            {"id": "c02_s02_l02", "role": "narrator", "say": "Đám học viên Khu dê vỡ trận. Chúng giẫm đạp lên nhau, lao về phía tòa nhà chính. Nhưng các cửa lớn dẫn vào Khu An Toàn Trung Tâm... đã đóng lại."},
+            {"id": "c02_s02_l03", "role": "laohac", "say": "Tần Vũ! Chạy! Vào hầm trú ẩn!", "gap": 0.6}
+          ]
+        },
+        {
+          "id": "c02_s03", "image": "ch02_03_elu_khuA_cage", "lead": 0.7, "tail": 1.2,
+          "slug": "Khu A: lồng chắn năng lượng riêng, an toàn, chờ thang máy VIP. 'Thứ tự ưu tiên.'",
+          "lines": [
+            {"id": "c02_s03_l01", "role": "narrator", "say": "Ở phía Khu A, một lồng chắn năng lượng riêng đã được kích hoạt. Họ đứng bên trong, an toàn, lạnh lùng chờ thang máy chuyên dụng xuống hầm V.I.P.", "sub": "Ở phía Khu A, một lồng chắn năng lượng riêng đã được kích hoạt. Họ đứng bên trong, an toàn, lạnh lùng chờ thang máy chuyên dụng xuống hầm VIP."},
+            {"id": "c02_s03_l02", "role": "tanvu", "say": "Thứ tự ưu tiên.", "gap": 0.5},
+            {"id": "c02_s03_l03", "role": "narrator", "say": "Trong cái thành phố này, mạng sống cũng được phân lô bán nền.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c02_s04", "image": "ch02_04_claw_slam", "lead": 0.5, "tail": 0.9,
+          "slug": "Tiếng rít sau lưng. Phản xạ sinh tồn: CÚI XUỐNG. Móng vuốt cắm phập chỗ đầu Lão Hắc. Nước dãi axit cạnh má.",
+          "lines": [
+            {"id": "c02_s04_l01", "role": "narrator", "say": "Kéttt! Một tiếng rít chói tai xé gió ngay sau lưng. Dị năng Phản xạ Sinh tồn gào lên trong não: Cúi xuống!"},
+            {"id": "c02_s04_l02", "role": "narrator", "say": "Tần Vũ túm cổ áo Lão Hắc, giật mạnh xuống đất. Phập! Một cái móng vuốt dài ngoằng cắm phập vào nền bê tông, chỗ đầu Lão Hắc vừa ở."},
+            {"id": "c02_s04_l03", "role": "narrator", "say": "Nước dãi a-xít của con quái nhỏ tong tỏng xuống ngay cạnh má cậu. Nó to hơn những con khác. Đôi mắt đỏ ngầu khóa chặt vào hai con mồi.", "gap": 0.7}
+          ]
+        },
+        {
+          "id": "c02_s05", "image": "ch02_05_alpha_beast", "lead": 0.6, "tail": 1.0,
+          "slug": "Con quái vung cánh tát. Bỏ chạy thì sống. Nhưng Tần Vũ lao tới, húc vào mạn sườn, giơ tay trái đỡ đòn.",
+          "lines": [
+            {"id": "c02_s05_l01", "role": "narrator", "say": "Con quái vật rít lên, vung cánh tát mạnh. Tần Vũ biết Lão Hắc không tránh kịp. Bỏ chạy lúc này... cậu sẽ sống."},
+            {"id": "c02_s05_l02", "role": "narrator", "say": "Nhưng ký ức về viên kẹo, về cơn đói khát, và chút tình người còn sót lại, khiến cậu làm một việc điên rồ."},
+            {"id": "c02_s05_l03", "role": "narrator", "say": "Cậu lao tới, húc cả thân người vào mạn sườn con quái, giơ cánh tay trái lên đỡ đòn.", "gap": 0.5}
+          ]
+        },
+        {
+          "id": "c02_s06", "image": "ch02_06_arm_broken", "lead": 0.4, "tail": 1.0,
+          "slug": "Rắc! Tay trái gãy gập. Văng vào tường, hộc máu. Đau... rồi cơn đói. Dị năng kích hoạt: tối ưu hóa cục bộ.",
+          "lines": [
+            {"id": "c02_s06_l01", "role": "narrator", "say": "Rắc! Cánh tay gãy gập dưới lực đập ngàn cân. Cả người cậu văng vào tường, hộc ra một ngụm máu."},
+            {"id": "c02_s06_l02", "role": "narrator", "say": "Đau. Cơn đau thấu tim phổi. Nhưng ngay sau cơn đau... là cơn đói."},
+            {"id": "c02_s06_l03", "role": "narrator", "say": "Dị năng kích hoạt. Tác nhân: chấn thương vật lý nghiêm trọng, cộng đe dọa sinh mạng. Cơ chế phản hồi: tối ưu hóa cục bộ.", "gap": 0.6}
+          ]
+        },
+        {
+          "id": "c02_s07", "image": "ch02_07_bone_evolve", "lead": 0.6, "tail": 1.1,
+          "slug": "Tủy xương sôi sục. Xương vỡ hòa tan, tái cấu trúc thành xương đặc của thú săn mồi. Đói đến mòn dạ dày.",
+          "lines": [
+            {"id": "c02_s07_l01", "role": "narrator", "say": "Bên trong cánh tay gãy nát, tủy xương bắt đầu sôi sục. Những mảnh xương vỡ không liền lại theo cách bình thường."},
+            {"id": "c02_s07_l02", "role": "narrator", "say": "Chúng hòa tan... rồi tái cấu trúc, đặc hơn, cứng hơn. Cấu trúc của một loài thú săn mồi."},
+            {"id": "c02_s07_l03", "role": "narrator", "say": "Quá trình tiến hóa đốt sạch năng lượng dự trữ chỉ trong vài giây. Dạ dày co thắt, tiết a-xít ăn mòn chính niêm mạc của nó vì quá đói.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c02_s08", "image": "ch02_08_rebar_kill", "lead": 0.5, "tail": 1.2,
+          "slug": "Quái lao tới. Thanh sắt gỉ. Tay trái ghim cổ họng, tay phải đâm mắt. Máu bắn vào miệng — như nước thánh giữa sa mạc. Dị năng hấp thụ, sửa chữa.",
+          "lines": [
+            {"id": "c02_s08_l01", "role": "narrator", "say": "Con Huyết Dực Thú lấy lại thăng bằng, lao thẳng tới. Tần Vũ muốn đứng dậy, nhưng chân run rẩy vì kiệt sức. Dị năng mạnh thật. Nhưng nhiên liệu để chạy nó... là chính cơ thể cậu."},
+            {"id": "c02_s08_l02", "role": "narrator", "say": "Trong khoảnh khắc sinh tử, cậu thấy một thanh sắt gỉ lòi ra từ đống bê tông vỡ."},
+            {"id": "c02_s08_l03", "role": "narrator", "say": "Cánh tay trái đã biến dạng, sưng tấy, nóng rực như than hồng... nhưng cứng như thép nguội. Cậu vung nó lên. Không phải để đỡ. Mà để ghim."},
+            {"id": "c02_s08_l04", "role": "narrator", "say": "Hàm răng quái vật cắm phập vào vai phải. Cùng lúc, cánh tay trái chọc thẳng vào cổ họng nó. Tay phải cầm thanh sắt, đâm ngập vào mắt trái."},
+            {"id": "c02_s08_l05", "role": "narrator", "say": "Phụt! Máu nóng hổi, tanh nồng bắn tung tóe lên mặt cậu. Vài giọt trôi vào miệng."},
+            {"id": "c02_s08_l06", "role": "narrator", "say": "Như uống nước thánh giữa sa mạc. Dị năng reo lên, tách chiết năng lượng từ máu quái vật, bù đắp phần đã mất, bắt đầu sửa chữa những vết cào trên ngực."},
+            {"id": "c02_s08_l07", "role": "narrator", "say": "Con quái vật gục xuống. Tần Vũ ngã ngồi cạnh xác nó, thở như một cái bễ lò rèn hỏng. Cánh tay trái giờ to hơn tay phải, sạm lại, cứng ngắc.", "gap": 0.9}
+          ]
+        },
+        {
+          "id": "c02_s09", "image": "ch02_09_after_kill", "lead": 0.7, "tail": 1.0,
+          "slug": "Lão Hắc kinh hãi. Tần Vũ kiềm chế cơn thèm cắn xé. Loa: 'Cổng C-3 đã mở.'",
+          "lines": [
+            {"id": "c02_s09_l01", "role": "laohac", "say": "Tần... Tần Vũ... Mày... mày giết nó rồi? Với dị năng cấp ép?", "sub": "Tần... Tần Vũ... Mày... mày giết nó rồi? Với dị năng cấp F?"},
+            {"id": "c02_s09_l02", "role": "narrator", "say": "Tần Vũ không trả lời. Cậu đang bận kiềm chế cơn thèm khát muốn cúi xuống cắn xé cái xác."},
+            {"id": "c02_s09_l03", "role": "hethong", "say": "Cổng xê ba đã mở. Học viên di chuyển trật tự.", "sub": "Cổng C-3 đã mở. Học viên di chuyển trật tự."},
+            {"id": "c02_s09_l04", "role": "narrator", "say": "Cánh cửa kim loại nặng nề cách đó năm mươi mét từ từ mở ra. Đám đông sống sót ùa vào.", "gap": 0.7}
+          ]
+        },
+        {
+          "id": "c02_s10", "image": "ch02_10_gate_C3", "lead": 0.6, "tail": 1.0,
+          "slug": "Học viên lớp A, huy hiệu Đội Cờ Đỏ, đẩy Lão Hắc ngã: 'Đủ người rồi... Hệ thống lọc khí chỉ đủ cho 50 người... Cút!'",
+          "lines": [
+            {"id": "c02_s10_l01", "role": "narrator", "say": "Nhưng khi họ vừa đến cửa, một bàn tay bọc giáp đẩy mạnh Lão Hắc ngã ngửa."},
+            {"id": "c02_s10_l02", "role": "hocvienA", "say": "Đủ người rồi. Đợi chuyến sau."},
+            {"id": "c02_s10_l03", "role": "narrator", "say": "Một học viên lớp A, trên ngực áo có huy hiệu Đội Cờ Đỏ, đứng bên trong cánh cửa an toàn, lạnh lùng bấm nút đóng."},
+            {"id": "c02_s10_l04", "role": "laohac", "say": "Mày nói gì? Bên trong còn rộng mà!"},
+            {"id": "c02_s10_l05", "role": "hocvienA", "say": "Hệ thống lọc khí chỉ đủ cho năm mươi người. Bọn mày vào sẽ làm ô nhiễm không khí của bọn tao. Cút!", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c02_s11", "image": "ch02_11_eyes_gate", "lead": 0.6, "tail": 1.2,
+          "slug": "Cửa khép. Ánh mắt không cảm xúc, đen đặc như vực thẳm. Ghi nhớ khuôn mặt. Rầm! Bầy quái lại gần hơn.",
+          "lines": [
+            {"id": "c02_s11_l01", "role": "narrator", "say": "Cánh cửa từ từ khép lại. Tần Vũ không gào thét, không cầu xin. Ánh mắt cậu chạm vào ánh mắt tên kia. Một cái nhìn không cảm xúc, đen đặc như vực thẳm."},
+            {"id": "c02_s11_l02", "role": "narrator", "say": "Cậu ghi nhớ khuôn mặt đó.", "gap": 0.7},
+            {"id": "c02_s11_l03", "role": "narrator", "say": "Rầm! Khóa từ kích hoạt. Bên ngoài, tiếng cánh vỗ phạch phạch của cả bầy Huyết Dực Thú lại vang lên gần hơn.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c02_s12", "image": "ch02_12_turn_back", "lead": 0.6, "tail": 1.0,
+          "slug": "Quấn vết thương. 'Không chết được. Ít nhất là chưa phải bây giờ.' Tiến hóa cần năng lượng. Thức ăn đang bay tới.",
+          "lines": [
+            {"id": "c02_s12_l01", "role": "laohac", "say": "Chúng ta... chết chắc rồi..."},
+            {"id": "c02_s12_l02", "role": "narrator", "say": "Tần Vũ xé ống tay áo quấn chặt vết thương trên vai, cánh tay trái siết chặt thanh sắt gỉ."},
+            {"id": "c02_s12_l03", "role": "tanvu", "say": "Không chết được. Ít nhất là chưa phải bây giờ.", "gap": 0.7},
+            {"id": "c02_s12_l04", "role": "narrator", "say": "Dạ dày cậu réo lên. Tiến hóa cần năng lượng. Và thức ăn đang bay tới rất nhiều.", "gap": 0.7}
+          ]
+        },
+        {
+          "id": "c02_s13", "image": "ch02_13_heart", "lead": 0.7, "tail": 1.6,
+          "slug": "Cạy toang lồng ngực xác quái, móc trái tim còn ấm nóng. 'Thế giới bỏ rơi họ. Vậy thì, sống theo cách của loài thú.'",
+          "lines": [
+            {"id": "c02_s13_l01", "role": "narrator", "say": "Dưới cái nhìn kinh hoàng của Lão Hắc, cậu bước tới xác con quái vật, cạy toang lồng ngực nó, móc lấy trái tim vẫn còn ấm nóng."},
+            {"id": "c02_s13_l02", "role": "narrator", "say": "Thế giới này đã bỏ rơi họ. Vậy thì... cậu sẽ sống theo cách của loài thú.", "gap": 1.4}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "SỰ KHÁC BIỆT GIỮA CON NGƯỜI VÀ QUÁI VẬT",
+      "shots": [
+        {
+          "id": "c03_card", "card": "chapter", "fixed_dur": 4.6, "image": "ch03_01_face_down", "lead": 0.0, "tail": 0.0,
+          "slug": "CHAPTER CARD: CHƯƠNG 3 — SỰ KHÁC BIỆT GIỮA CON NGƯỜI VÀ QUÁI VẬT",
+          "lines": []
+        },
+        {
+          "id": "c03_s01", "image": "ch03_01_face_down", "lead": 0.7, "tail": 1.0,
+          "slug": "5 phút sau. Móng vuốt con thứ ba xé lưng. Ăn tim con đầu giúp đập nát sọ thêm hai con. Hàng chục bóng đen bao vây. Lão Hắc ngất.",
+          "lines": [
+            {"id": "c03_s01_l01", "role": "narrator", "say": "Năm phút sau khi cuộc tấn công bắt đầu."},
+            {"id": "c03_s01_l02", "role": "narrator", "say": "Xoẹt! Móng vuốt con Huyết Dực Thú thứ ba xé toạc lưng áo Tần Vũ, để lại ba vệt máu sâu hoắm. Cậu ngã sấp xuống vũng máu."},
+            {"id": "c03_s01_l03", "role": "narrator", "say": "Trái tim con quái vật đầu tiên đã cho cậu một đợt năng lượng bùng nổ. Đủ để đập nát sọ thêm hai con nữa. Ba con. Nhưng lũ quái vật không tấn công từng con một. Chúng là bầy đàn."},
+            {"id": "c03_s01_l04", "role": "narrator", "say": "Hàng chục bóng đen bao vây hai kẻ sống sót cuối cùng. Lão Hắc đã ngất đi từ lúc nào, nằm co quắp ở góc tường.", "gap": 0.7}
+          ]
+        },
+        {
+          "id": "c03_s02", "image": "ch03_02_five_beasts", "lead": 0.6, "tail": 1.2,
+          "slug": "Xương tay trái nứt. Cơn đói tự tiêu hóa nội tạng. Năm con tiến lại. 'Đến đây...' Cậu chỉ tiếc — chưa kịp đập nát thế giới này.",
+          "lines": [
+            {"id": "c03_s02_l01", "role": "narrator", "say": "Xương tay trái nứt dần vì quá tải. Cơ bắp toàn thân co rút. Cơn đói cồn cào biến thành cơn đau dạ dày dữ dội, như thể a-xít đang tự tiêu hóa chính nội tạng cậu."},
+            {"id": "c03_s02_l02", "role": "narrator", "say": "Trước mặt cậu, năm con Huyết Dực Thú chậm rãi tiến lại. Chúng không vội. Chúng biết con mồi đã hết đường chạy."},
+            {"id": "c03_s02_l03", "role": "tanvu", "say": "Đến đây...", "gap": 0.6},
+            {"id": "c03_s02_l04", "role": "narrator", "say": "Cậu không sợ chết. Cậu chỉ tiếc. Tiếc vì vừa mới nhìn thấy bộ mặt thật của thế giới này... mà chưa kịp làm gì để đập nát nó."},
+            {"id": "c03_s02_l05", "role": "narrator", "say": "Tiếc vì chưa kịp trả lại cái nhìn khinh bỉ cho tên học viên lớp A sau cánh cửa kia.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c03_s03", "image": "ch03_03_final_jaws", "lead": 0.6, "tail": 1.0,
+          "slug": "Con quái lớn nhất lao tới. Hàm răng dừng sát cổ. Không gian nặng gấp trăm lần.",
+          "lines": [
+            {"id": "c03_s03_l01", "role": "narrator", "say": "Con quái lớn nhất há miệng, lao tới định cắn đứt cổ cậu. Tần Vũ nhắm mắt, dồn chút sức tàn cuối cùng vào cánh tay trái. Một cú đấm đổi mạng."},
+            {"id": "c03_s03_l02", "role": "narrator", "say": "Nhưng hàm răng sắc nhọn dừng lại ngay sát cổ họng."},
+            {"id": "c03_s03_l03", "role": "narrator", "say": "Không phải dừng lại. Mà là nó không thể cử động. Không gian xung quanh bỗng nặng như thể trọng lực tăng gấp trăm lần.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c03_s04", "image": "ch03_04_swarm_crush", "lead": 0.5, "tail": 1.2,
+          "slug": "Đầu quái méo mó rồi nổ tung. Cả bầy bị bàn tay vô hình bóp nát. Mưa máu. Nhóm người bước ra từ Cổng Dịch Chuyển: lão già áo trắng.",
+          "lines": [
+            {"id": "c03_s04_l01", "role": "narrator", "say": "Rắc... rắc... bụp!"},
+            {"id": "c03_s04_l02", "role": "narrator", "say": "Đầu con quái trước mặt bỗng méo mó... rồi nổ tung như quả dưa hấu bị búa tạ đập nát. Không ai chạm vào nó cả."},
+            {"id": "c03_s04_l03", "role": "narrator", "say": "Rồi con thứ hai, thứ ba, thứ tư. Cả bầy Huyết Dực Thú rú lên thảm thiết, bị một bàn tay vô hình bóp nát, vặn xoắn, biến thành những đống thịt vụn. Máu trút xuống như mưa."},
+            {"id": "c03_s04_l04", "role": "narrator", "say": "Trong màn mưa máu ấy, một nhóm người bước ra từ hư không. Đi đầu là một lão giả mặc trường bào trắng tinh khôi, không dính một hạt bụi. Mái tóc bạc buộc gọn sau gáy, đôi mắt nhắm hờ, hai tay chắp sau lưng.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c03_s05", "image": "ch03_05_modung", "lead": 0.7, "tail": 1.0,
+          "slug": "Mộ Dung Thiên — Hiệu trưởng Bắc Đại, Dị Năng Sư cấp Đại Tướng. 'Quét dọn sạch sẽ. Kiểm tra khe nứt trên vòm.' Chỉ cần hiện diện, quái vật bị nghiền nát.",
+          "lines": [
+            {"id": "c03_s05_l01", "role": "narrator", "say": "Mộ Dung Thiên. Hiệu trưởng Bắc Đại. Một trong những Dị Năng Sư cấp Đại Tướng trấn thủ thành phố Hoa Hạ số bốn."},
+            {"id": "c03_s05_l02", "role": "modung", "say": "Quét dọn sạch sẽ. Kiểm tra khe nứt trên vòm."},
+            {"id": "c03_s05_l03", "role": "narrator", "say": "Ông không hề ra tay. Chỉ cần ông hiện diện, lũ quái vật cấp thấp đã tự động bị áp lực tinh thần của ông nghiền nát. Năm sáu giáo viên và giám khảo phía sau mới hoàn hồn, tản ra tiêu diệt vài con cá lọt lưới.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c03_s06", "image": "ch03_08_teachers", "lead": 0.6, "tail": 1.0,
+          "slug": "Giáo viên thấy Tần Vũ tắm máu, tay trái biến dạng, xác quái mất tim. 'Trời ạ...' Lão Lý: 'SBD 4099, Tần Vũ, cấp F.' Giáo viên găng lửa: 'Ba con bị giết bằng tác động vật lý thuần túy?'",
+          "lines": [
+            {"id": "c03_s06_l01", "role": "narrator", "say": "Rồi ánh mắt tất cả đổ dồn về một điểm. Giữa núi xác quái vật, một thằng nhóc gầy gò, toàn thân tắm trong máu đen, đang đứng đó. Tay trái biến dạng, sưng bè. Tay phải cầm thanh sắt gỉ. Khóe miệng dính máu tươi. Dưới chân nó, một con quái vật bị phanh ngực, mất tim."},
+            {"id": "c03_s06_l02", "role": "gv_nu", "say": "Trời ạ... Học viên này... đã làm gì vậy?"},
+            {"id": "c03_s06_l03", "role": "narrator", "say": "Vị giám khảo mắt máy bước lên, quét qua người cậu, rồi giật mình."},
+            {"id": "c03_s06_l04", "role": "giamkhao", "say": "Là nó. Số báo danh bốn nghìn không trăm chín mươi chín. Tần Vũ. Dị năng Cường hóa cơ bắp... cấp ép.", "sub": "Là nó. SBD 4099. Tần Vũ. Dị năng Cường hóa cơ bắp... cấp F."},
+            {"id": "c03_s06_l05", "role": "gv_lua", "say": "Cấp ép? Lão Lý, ông nhìn kỹ xem. Ba con quái vật này bị giết bằng tác động vật lý thuần túy. Cổ họng bị đấm nát, mắt bị đâm thủng. Một đứa cấp ép làm được thế này sao?", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c03_s07", "image": "ch03_07_kneel", "lead": 0.7, "tail": 1.2,
+          "slug": "Bản năng thú: tuyệt đối không khiêu khích. Mộ Dung Thiên bước qua vũng máu, giày trắng vẫn sạch. Uy áp ập xuống: Tần Vũ quỳ một gối. 'Ngươi đã ăn nó?'",
+          "lines": [
+            {"id": "c03_s07_l01", "role": "narrator", "say": "Bản năng thú trong người Tần Vũ run rẩy. Dị năng cảnh báo: tuyệt đối không được khiêu khích. Người đàn ông áo trắng kia là một con quái vật ở đẳng cấp hoàn toàn khác."},
+            {"id": "c03_s07_l02", "role": "narrator", "say": "Mộ Dung Thiên chậm rãi bước lại gần. Giày vải trắng dẫm lên vũng máu... mà vẫn sạch bong. Ông dừng cách cậu ba bước, đôi mắt hẹp dài từ từ mở ra."},
+            {"id": "c03_s07_l03", "role": "narrator", "say": "Một luồng uy áp vô hình ập xuống. Tần Vũ khuỵu chân, buộc phải quỳ một gối để không bị đè bẹp."},
+            {"id": "c03_s07_l04", "role": "modung", "say": "Nhóc con. Ngươi đã ăn nó?"},
+            {"id": "c03_s07_l05", "role": "narrator", "say": "Ông chỉ vào cái xác mất tim dưới chân cậu.", "gap": 0.8}
+          ]
+        },
+        {
+          "id": "c03_s08", "image": "ch03_06_modung_face", "lead": 0.6, "tail": 1.3,
+          "slug": "'Để sống.' Cấm kỵ ăn thịt quái vật. Mộ Dung Thiên nhìn xuyên tủy xương. 'Hừm. Thú vị.'",
+          "lines": [
+            {"id": "c03_s08_l01", "role": "narrator", "say": "Tần Vũ ngẩng đầu, mồ hôi trộn máu chảy ròng ròng. Cậu không chối."},
+            {"id": "c03_s08_l02", "role": "tanvu", "say": "Để sống.", "gap": 0.8},
+            {"id": "c03_s08_l03", "role": "narrator", "say": "Đám giáo viên xì xào. Ăn thịt quái vật là điều cấm kỵ. Máu quái vật đầy tạp chất và năng lượng hỗn loạn. Người thường ăn vào sẽ phát điên... hoặc đột tử."},
+            {"id": "c03_s08_l04", "role": "narrator", "say": "Mộ Dung Thiên nhìn cậu rất lâu. Ánh mắt ông như xuyên qua da thịt, nhìn thẳng vào xương tủy đang biến đổi bên trong cánh tay trái."},
+            {"id": "c03_s08_l05", "role": "modung", "say": "Hừm. Thú vị.", "gap": 1.0}
+          ]
+        },
+        {
+          "id": "c03_s09", "image": "ch03_09_back_walk", "lead": 0.6, "tail": 1.2,
+          "slug": "Áp lực biến mất. 'Đưa nó và bạn nó vào trạm y tế đặc biệt. Đừng để chết.' Câu nói của Hiệu trưởng: 'Cái máy của ông nên vứt đi được rồi...'",
+          "lines": [
+            {"id": "c03_s09_l01", "role": "narrator", "say": "Ông phất tay. Áp lực biến mất."},
+            {"id": "c03_s09_l02", "role": "modung", "say": "Thu dọn đi. Đưa thằng nhóc này và bạn nó vào trạm y tế đặc biệt. Đừng để chết."},
+            {"id": "c03_s09_l03", "role": "narrator", "say": "Mộ Dung Thiên quay lưng bước đi, bỏ lại một câu khiến cả đám giáo viên sững sờ."},
+            {"id": "c03_s09_l04", "role": "modung", "say": "Cấp ép sao? Lão Lý, cái máy của ông nên vứt đi được rồi. Hoặc là... thằng nhóc này không còn là người, theo định nghĩa của cái máy đó nữa.", "sub": "Cấp F sao? Lão Lý, cái máy của ông nên vứt đi được rồi. Hoặc là... thằng nhóc này không còn là 'người' theo định nghĩa của cái máy đó nữa.", "gap": 1.0}
+          ]
+        },
+        {
+          "id": "c03_s10", "image": "ch03_10_stretcher", "lead": 0.6, "tail": 1.2,
+          "slug": "Ngất đi. Nhân viên y tế áo trắng lao tới. Tiếng tế bào thì thầm: 'Nguy hiểm... Cần mạnh hơn... Cần ăn nhiều hơn...' Cái giá của Tiến hóa: nhân tính.",
+          "lines": [
+            {"id": "c03_s10_l01", "role": "narrator", "say": "Tần Vũ nhìn theo bóng lưng ông già. Tầm nhìn tối sầm. Cơ thể cậu đã chạm giới hạn. Nhân viên y tế mặc đồ bảo hộ trắng lao tới, khiêng cậu lên cáng."},
+            {"id": "c03_s10_l02", "role": "narrator", "say": "Trong cơn mê man, cậu nghe thấy tiếng thì thầm từ chính tế bào của mình."},
+            {"id": "c03_s10_l03", "role": "tbaocell", "say": "Nguy hiểm... Cần mạnh hơn... Cần ăn nhiều hơn...", "gap": 1.0},
+            {"id": "c03_s10_l04", "role": "narrator", "say": "Lần đầu tiên, Tần Vũ nhận ra: cái giá của Tiến Hóa không chỉ là đau đớn. Nó đang dần cướp đi nhân tính của cậu... để thay bằng bản năng của kẻ đứng đầu chuỗi thức ăn.", "gap": 1.2}
+          ]
+        },
+        {
+          "id": "c03_end", "card": "end", "fixed_dur": 10.0, "image": "ch03_11_amber_eyes", "lead": 0.0, "tail": 0.0,
+          "slug": "END CARD: HẾT TẬP 1 — KẸO CHÚA RÁC RƯỞI — Tập 2: Quy luật của con đồi và kẻ gửi",
+          "lines": []
+        }
+      ]
+    }
+  ]
+}

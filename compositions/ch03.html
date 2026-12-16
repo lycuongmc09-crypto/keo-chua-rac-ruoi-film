@@ -1,0 +1,82 @@
+<template>
+  <style>
+    #root {
+      position: absolute; inset: 0; overflow: hidden;
+      background: #05080A; color: #EDE6D6;
+      font-family: "Be Vietnam Pro", sans-serif;
+    }
+    .ch03-shot { position: absolute; inset: 0; overflow: hidden; z-index: 1; background: #05080A; }
+    .ch03-cam { position: absolute; left: -3%; top: -3%; width: 106%; height: 106%; }
+    .ch03-bg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ch03-fx { position: absolute; inset: 0; pointer-events: none; }
+    .ch03-grain {
+      z-index: 7; opacity: 0.07; mix-blend-mode: overlay; background-size: 360px 360px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    .ch03-dip { z-index: 8; background: #05080A; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="ch03" data-width="1920" data-height="1080">
+    <section class="clip ch03-shot" id="ch03-c03_card" data-start="-708.9583" data-duration="4.625" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_card-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_01_face_down.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s01" data-start="-704.3333" data-duration="32.791666666666664" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s01-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_01_face_down.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s02" data-start="-671.5416" data-duration="33.791666666666664" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s02-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_02_five_beasts.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s03" data-start="-637.75" data-duration="22.041666666666668" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s03-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_03_final_jaws.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s04" data-start="-615.7083" data-duration="34.833333333333336" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s04-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_04_swarm_crush.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s05" data-start="-580.875" data-duration="26.5" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s05-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_05_modung.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s06" data-start="-554.375" data-duration="51.833333333333336" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s06-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_08_teachers.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s07" data-start="-502.5416" data-duration="33.833333333333336" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s07-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_07_kneel.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s08" data-start="-468.7083" data-duration="29.541666666666668" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s08-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_06_modung_face.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s09" data-start="-439.1666" data-duration="27.875" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s09-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_09_back_walk.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_s10" data-start="-411.2916" data-duration="33.958333333333336" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_s10-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_10_stretcher.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch03-shot" id="ch03-c03_end" data-start="-377.3333" data-duration="10.0" data-track-index="1">
+      <div class="ch03-cam" id="ch03-c03_end-cam" data-layout-allow-overflow><img class="ch03-bg" src="assets/img/ch03_11_amber_eyes.jpg" alt="" /></div>
+    </section>
+    <div class="ch03-fx ch03-grain" id="ch03-grain"></div>
+    <div class="ch03-fx ch03-dip" id="ch03-dip"></div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 341.625;
+      const reps = Math.max(1, Math.ceil(DUR / 4));
+      tl.fromTo("#ch03-c03_card-cam", { scale: 1.06 }, { scale: 1.14, duration: 4.625, ease: "none" }, -708.9583);
+      tl.fromTo("#ch03-c03_s01-cam", { scale: 1.06 }, { scale: 1.14, duration: 32.791666666666664, ease: "none" }, -704.3333);
+      tl.fromTo("#ch03-c03_s02-cam", { scale: 1.06 }, { scale: 1.14, duration: 33.791666666666664, ease: "none" }, -671.5416);
+      tl.fromTo("#ch03-c03_s03-cam", { scale: 1.06 }, { scale: 1.14, duration: 22.041666666666668, ease: "none" }, -637.75);
+      tl.fromTo("#ch03-c03_s04-cam", { scale: 1.06 }, { scale: 1.14, duration: 34.833333333333336, ease: "none" }, -615.7083);
+      tl.fromTo("#ch03-c03_s05-cam", { scale: 1.06 }, { scale: 1.14, duration: 26.5, ease: "none" }, -580.875);
+      tl.fromTo("#ch03-c03_s06-cam", { scale: 1.06 }, { scale: 1.14, duration: 51.833333333333336, ease: "none" }, -554.375);
+      tl.fromTo("#ch03-c03_s07-cam", { scale: 1.06 }, { scale: 1.14, duration: 33.833333333333336, ease: "none" }, -502.5416);
+      tl.fromTo("#ch03-c03_s08-cam", { scale: 1.06 }, { scale: 1.14, duration: 29.541666666666668, ease: "none" }, -468.7083);
+      tl.fromTo("#ch03-c03_s09-cam", { scale: 1.06 }, { scale: 1.14, duration: 27.875, ease: "none" }, -439.1666);
+      tl.fromTo("#ch03-c03_s10-cam", { scale: 1.06 }, { scale: 1.14, duration: 33.958333333333336, ease: "none" }, -411.2916);
+      tl.fromTo("#ch03-c03_end-cam", { scale: 1.06 }, { scale: 1.14, duration: 10.0, ease: "none" }, -377.3333);
+      tl.fromTo("#ch03-dip", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0);
+      tl.fromTo("#ch03-grain", { backgroundPosition: "0px 0px" }, { backgroundPosition: "180px 120px", duration: 4, ease: "steps(23)", repeat: reps - 1 }, 0);
+      tl.to("#ch03-dip", { opacity: 1, duration: 0.6, ease: "power2.in" }, Math.max(0, DUR - 0.6));
+      window.__timelines["ch03"] = tl;
+    })();
+  </script>
+</template>

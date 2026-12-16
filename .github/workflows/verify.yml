@@ -1,0 +1,54 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "source/**"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Cache npx + headless Chrome
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ~/.cache/hyperframes
+          key: hf-0.10.46-${{ runner.os }}
+      - name: Toolchain
+        run: |
+          ffmpeg -version | head -1
+          node --version
+          npx -y hyperframes@0.10.46 doctor --json
+      - name: Check composition
+        run: npx -y hyperframes@0.10.46 check --json | tee check.json
+      - name: Snapshot review frames
+        run: npx -y hyperframes@0.10.46 snapshot --at 12,150,360,520,760,980 --json
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: check-and-snapshots
+          path: |
+            check.json
+            .hyperframes/artifacts/**
+          if-no-files-found: warn
+          retention-days: 14

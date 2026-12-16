@@ -1,0 +1,94 @@
+<template>
+  <style>
+    #root {
+      position: absolute; inset: 0; overflow: hidden;
+      background: #05080A; color: #EDE6D6;
+      font-family: "Be Vietnam Pro", sans-serif;
+    }
+    .ch01-shot { position: absolute; inset: 0; overflow: hidden; z-index: 1; background: #05080A; }
+    .ch01-cam { position: absolute; left: -3%; top: -3%; width: 106%; height: 106%; }
+    .ch01-bg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ch01-fx { position: absolute; inset: 0; pointer-events: none; }
+    .ch01-grain {
+      z-index: 7; opacity: 0.07; mix-blend-mode: overlay; background-size: 360px 360px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    .ch01-dip { z-index: 8; background: #05080A; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="ch01" data-width="1920" data-height="1080">
+    <section class="clip ch01-shot" id="ch01-c01_s01" data-start="0.0" data-duration="35.708333333333336" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s01-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_01_wall_kids.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s02" data-start="35.7083" data-duration="26.833333333333332" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s02-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_02_candy.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s03" data-start="62.5417" data-duration="20.208333333333332" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s03-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_03_boy_burning.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_title" data-start="82.75" data-duration="7.0" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_title-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_07_megacity.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s04" data-start="89.75" data-duration="22.583333333333332" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s04-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_04_wakeup.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s05" data-start="112.3333" data-duration="15.708333333333334" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s05-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_05_mirror.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s06" data-start="128.0417" data-duration="32.666666666666664" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s06-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_06_tube_calendar.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s07" data-start="160.7083" data-duration="13.75" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s07-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_07_megacity.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s08" data-start="174.4583" data-duration="16.583333333333332" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s08-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_08_school_crowd.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s09" data-start="191.0417" data-duration="28.375" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s09-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_09_class_divide.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s10" data-start="219.4167" data-duration="28.625" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s10-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_10_glass_chamber.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s11" data-start="248.0417" data-duration="31.416666666666668" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s11-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_11_inside_chamber.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s12" data-start="279.4583" data-duration="26.291666666666668" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s12-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_12_examiner.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s13" data-start="305.75" data-duration="56.458333333333336" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s13-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_13_crowd_mock.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch01-shot" id="ch01-c01_s14" data-start="362.2083" data-duration="25.458333333333332" data-track-index="1">
+      <div class="ch01-cam" id="ch01-c01_s14-cam" data-layout-allow-overflow><img class="ch01-bg" src="assets/img/ch01_14_dome_crack.jpg" alt="" /></div>
+    </section>
+    <div class="ch01-fx ch01-grain" id="ch01-grain"></div>
+    <div class="ch01-fx ch01-dip" id="ch01-dip"></div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 387.6666666666667;
+      const reps = Math.max(1, Math.ceil(DUR / 4));
+      tl.fromTo("#ch01-c01_s01-cam", { scale: 1.06 }, { scale: 1.14, duration: 35.708333333333336, ease: "none" }, 0.0);
+      tl.fromTo("#ch01-c01_s02-cam", { scale: 1.06 }, { scale: 1.14, duration: 26.833333333333332, ease: "none" }, 35.7083);
+      tl.fromTo("#ch01-c01_s03-cam", { scale: 1.06 }, { scale: 1.14, duration: 20.208333333333332, ease: "none" }, 62.5417);
+      tl.fromTo("#ch01-c01_title-cam", { scale: 1.06 }, { scale: 1.14, duration: 7.0, ease: "none" }, 82.75);
+      tl.fromTo("#ch01-c01_s04-cam", { scale: 1.06 }, { scale: 1.14, duration: 22.583333333333332, ease: "none" }, 89.75);
+      tl.fromTo("#ch01-c01_s05-cam", { scale: 1.06 }, { scale: 1.14, duration: 15.708333333333334, ease: "none" }, 112.3333);
+      tl.fromTo("#ch01-c01_s06-cam", { scale: 1.06 }, { scale: 1.14, duration: 32.666666666666664, ease: "none" }, 128.0417);
+      tl.fromTo("#ch01-c01_s07-cam", { scale: 1.06 }, { scale: 1.14, duration: 13.75, ease: "none" }, 160.7083);
+      tl.fromTo("#ch01-c01_s08-cam", { scale: 1.06 }, { scale: 1.14, duration: 16.583333333333332, ease: "none" }, 174.4583);
+      tl.fromTo("#ch01-c01_s09-cam", { scale: 1.06 }, { scale: 1.14, duration: 28.375, ease: "none" }, 191.0417);
+      tl.fromTo("#ch01-c01_s10-cam", { scale: 1.06 }, { scale: 1.14, duration: 28.625, ease: "none" }, 219.4167);
+      tl.fromTo("#ch01-c01_s11-cam", { scale: 1.06 }, { scale: 1.14, duration: 31.416666666666668, ease: "none" }, 248.0417);
+      tl.fromTo("#ch01-c01_s12-cam", { scale: 1.06 }, { scale: 1.14, duration: 26.291666666666668, ease: "none" }, 279.4583);
+      tl.fromTo("#ch01-c01_s13-cam", { scale: 1.06 }, { scale: 1.14, duration: 56.458333333333336, ease: "none" }, 305.75);
+      tl.fromTo("#ch01-c01_s14-cam", { scale: 1.06 }, { scale: 1.14, duration: 25.458333333333332, ease: "none" }, 362.2083);
+      tl.fromTo("#ch01-dip", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0);
+      tl.fromTo("#ch01-grain", { backgroundPosition: "0px 0px" }, { backgroundPosition: "180px 120px", duration: 4, ease: "steps(23)", repeat: reps - 1 }, 0);
+      tl.to("#ch01-dip", { opacity: 1, duration: 0.6, ease: "power2.in" }, Math.max(0, DUR - 0.6));
+      window.__timelines["ch01"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,862 @@
+{
+ "id": "ch01",
+ "number": 1,
+ "title": "VIÊN KẸO CỦA CHÚA VÀ CHIẾC LỒNG KÍNH",
+ "duration": 387.6666666666667,
+ "series_title": "KẸO CHÚA RÁC RƯỞI",
+ "episode_title": "TẬP 1 — VIÊN KẸO CỦA CHÚA",
+ "shots": [
+  {
+   "id": "c01_s01",
+   "image": "ch01_01_wall_kids",
+   "slug": "Khu Vành Đai — đêm. Bốn đứa trẻ núp dưới tòa nhà hoang, sát Bức Tường Ngăn Cách.",
+   "start": 0.0,
+   "duration": 35.708333333333336,
+   "end": 35.7083,
+   "lines": [
+    {
+     "id": "c01_s01_l01",
+     "role": "narrator",
+     "sub": "Mười một năm trước. Khu Vành Đai, Siêu Thành Hoa Hạ số bốn.",
+     "say": "Mười một năm trước. Khu Vành Đai, Siêu Thành Hoa Hạ số bốn.",
+     "audio": "assets/audio/vo/c01_s01_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 1.2,
+     "duration": 4.389,
+     "end": 5.589,
+     "rel_start": 1.2
+    },
+    {
+     "id": "c01_s01_l02",
+     "role": "narrator",
+     "sub": "Gió đêm rít qua những khe nứt của tường bê tông, mang theo mùi rỉ sét, và một thứ mùi tanh tưởi từ bên ngoài Vòm Lá Chắn.",
+     "say": "Gió đêm rít qua những khe nứt của tường bê tông, mang theo mùi rỉ sét, và một thứ mùi tanh tưởi từ bên ngoài Vòm Lá Chắn.",
+     "audio": "assets/audio/vo/c01_s01_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 5.909,
+     "duration": 6.4,
+     "end": 12.309,
+     "rel_start": 5.909
+    },
+    {
+     "id": "c01_s01_l03",
+     "role": "narrator",
+     "sub": "Bốn đứa trẻ lấm lem bùn đất co ro dưới bóng một tòa nhà hoang. Ở đây, trò chơi của bọn trẻ con chỉ có một luật: ai dám đến gần bức tường nhất.",
+     "say": "Bốn đứa trẻ lấm lem bùn đất co ro dưới bóng một tòa nhà hoang. Ở đây, trò chơi của bọn trẻ con chỉ có một luật: ai dám đến gần bức tường nhất.",
+     "audio": "assets/audio/vo/c01_s01_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 12.629,
+     "duration": 8.333,
+     "end": 20.962,
+     "rel_start": 12.629
+    },
+    {
+     "id": "c01_s01_l04",
+     "role": "kid",
+     "sub": "Tần Vũ, mày không dám đâu. Về bú mẹ đi!",
+     "say": "Tần Vũ, mày không dám đâu. Về bú mẹ đi!",
+     "audio": "assets/audio/vo/c01_s01_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 21.282,
+     "duration": 3.709,
+     "end": 24.991,
+     "rel_start": 21.282
+    },
+    {
+     "id": "c01_s01_l05",
+     "role": "narrator",
+     "sub": "Tần Vũ, bảy tuổi, gầy gò, đôi mắt đen sâu thẳm. Nó không đáp. Nó bò qua những thanh sắt gỉ, tiến về phía chân tường.",
+     "say": "Tần Vũ, bảy tuổi, gầy gò, đôi mắt đen sâu thẳm. Nó không đáp. Nó bò qua những thanh sắt gỉ, tiến về phía chân tường.",
+     "audio": "assets/audio/vo/c01_s01_l05.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 25.311,
+     "duration": 9.378,
+     "end": 34.689,
+     "rel_start": 25.311
+    }
+   ]
+  },
+  {
+   "id": "c01_s02",
+   "image": "ch01_02_candy",
+   "slug": "Trong hốc tối ẩm ướt: viên kẹo hổ phách sáng bập bùng như nhịp tim, sạch sẽ đến vô lý.",
+   "start": 35.7083,
+   "duration": 26.833333333333332,
+   "end": 62.5417,
+   "lines": [
+    {
+     "id": "c01_s02_l01",
+     "role": "narrator",
+     "sub": "Trong hốc tối ẩm ướt giữa những khối bê tông vỡ, có thứ gì đó đang phát sáng.",
+     "say": "Trong hốc tối ẩm ướt giữa những khối bê tông vỡ, có thứ gì đó đang phát sáng.",
+     "audio": "assets/audio/vo/c01_s02_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 36.6083,
+     "duration": 4.127,
+     "end": 40.7353,
+     "rel_start": 0.9
+    },
+    {
+     "id": "c01_s02_l02",
+     "role": "narrator",
+     "sub": "Không phải đèn pin. Không phải đá dạ quang. Là một viên kẹo.",
+     "say": "Không phải đèn pin. Không phải đá dạ quang. Là một viên kẹo.",
+     "audio": "assets/audio/vo/c01_s02_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 41.0553,
+     "duration": 5.146,
+     "end": 46.2013,
+     "rel_start": 5.347
+    },
+    {
+     "id": "c01_s02_l03",
+     "role": "narrator",
+     "sub": "Nó tròn, to bằng ngón tay cái, ánh hổ phách ma mị, bập bùng như nhịp tim. Nằm giữa đám rêu mốc, sạch sẽ đến vô lý.",
+     "say": "Nó tròn, to bằng ngón tay cái, ánh hổ phách ma mị, bập bùng như nhịp tim. Nằm giữa đám rêu mốc, sạch sẽ đến vô lý.",
+     "audio": "assets/audio/vo/c01_s02_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 46.5213,
+     "duration": 8.176,
+     "end": 54.6973,
+     "rel_start": 10.813
+    },
+    {
+     "id": "c01_s02_l04",
+     "role": "narrator",
+     "sub": "Một cơn đói khát nguyên thủy trỗi dậy từ sâu trong dạ dày. Không do dự, nó bỏ tọt viên kẹo vào miệng.",
+     "say": "Một cơn đói khát nguyên thủy trỗi dậy từ sâu trong dạ dày. Không do dự, nó bỏ tọt viên kẹo vào miệng.",
+     "audio": "assets/audio/vo/c01_s02_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 55.0173,
+     "duration": 6.322,
+     "end": 61.3393,
+     "rel_start": 19.309
+    }
+   ]
+  },
+  {
+   "id": "c01_s03",
+   "image": "ch01_03_boy_burning",
+   "slug": "Nuốt kẹo: không ngọt, chỉ nóng. Dung nham xé thực quản, ngã vật xuống, xương cốt gãy rồi liền lại.",
+   "start": 62.5417,
+   "duration": 20.208333333333332,
+   "end": 82.75,
+   "lines": [
+    {
+     "id": "c01_s03_l01",
+     "role": "narrator",
+     "sub": "Ực.",
+     "say": "Ực.",
+     "audio": "assets/audio/vo/c01_s03_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 63.2417,
+     "duration": 0.287,
+     "end": 63.5287,
+     "rel_start": 0.7
+    },
+    {
+     "id": "c01_s03_l02",
+     "role": "narrator",
+     "sub": "Không ngọt. Cậu thấy nóng. Một luồng nhiệt như dung nham xé toạc thực quản, lan vào từng mao mạch.",
+     "say": "Không ngọt. Cậu thấy nóng. Một luồng nhiệt như dung nham xé toạc thực quản, lan vào từng mao mạch.",
+     "audio": "assets/audio/vo/c01_s03_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 64.2287,
+     "duration": 6.818,
+     "end": 71.0467,
+     "rel_start": 1.687
+    },
+    {
+     "id": "c01_s03_l03",
+     "role": "narrator",
+     "sub": "Cậu ngã vật xuống. Trong cơn mê man, cậu nghe thấy tiếng thì thầm. Không phải tiếng người. Mà là tiếng xương cốt tự bẻ gãy... rồi liền lại.",
+     "say": "Cậu ngã vật xuống. Trong cơn mê man, cậu nghe thấy tiếng thì thầm. Không phải tiếng người. Mà là tiếng xương cốt tự bẻ gãy... rồi liền lại.",
+     "audio": "assets/audio/vo/c01_s03_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 71.3667,
+     "duration": 9.979,
+     "end": 81.3457,
+     "rel_start": 8.825
+    }
+   ]
+  },
+  {
+   "id": "c01_title",
+   "image": "ch01_07_megacity",
+   "slug": "TITLE CARD: KẸO CHÚA RÁC RƯỞI — TẬP 1: VIÊN KẸO CỦA CHÚA",
+   "start": 82.75,
+   "duration": 7.0,
+   "end": 89.75,
+   "lines": [],
+   "card": "title"
+  },
+  {
+   "id": "c01_s04",
+   "image": "ch01_04_wakeup",
+   "slug": "Hiện tại 2307. Phòng trọ khu D. Chuông báo thức, tỉnh giấc, mồ hôi ướt đẫm.",
+   "start": 89.75,
+   "duration": 22.583333333333332,
+   "end": 112.3333,
+   "lines": [
+    {
+     "id": "c01_s04_l01",
+     "role": "narrator",
+     "sub": "Hiện tại. Năm hai nghìn ba trăm lẻ bảy. Khu dân cư cấp dê, Hạ lưu của Siêu Thành Hoa Hạ số bốn.",
+     "say": "Hiện tại. Năm hai nghìn ba trăm lẻ bảy. Khu dân cư cấp dê, Hạ lưu của Siêu Thành Hoa Hạ số bốn.",
+     "audio": "assets/audio/vo/c01_s04_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 90.65,
+     "duration": 7.576,
+     "end": 98.226,
+     "rel_start": 0.9
+    },
+    {
+     "id": "c01_s04_l02",
+     "role": "narrator",
+     "sub": "Chuông báo thức rú lên. Tần Vũ bật dậy, mồ hôi ướt đẫm lưng áo.",
+     "say": "Chuông báo thức rú lên. Tần Vũ bật dậy, mồ hôi ướt đẫm lưng áo.",
+     "audio": "assets/audio/vo/c01_s04_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 98.546,
+     "duration": 4.78,
+     "end": 103.326,
+     "rel_start": 8.796
+    },
+    {
+     "id": "c01_s04_l03",
+     "role": "narrator",
+     "sub": "Lại là giấc mơ đó. Mười một năm trôi qua, vị tanh của viên kẹo... và cái cảm giác nóng ấy, vẫn ám ảnh cậu mỗi đêm.",
+     "say": "Lại là giấc mơ đó. Mười một năm trôi qua, vị tanh của viên kẹo... và cái cảm giác nóng ấy, vẫn ám ảnh cậu mỗi đêm.",
+     "audio": "assets/audio/vo/c01_s04_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 103.646,
+     "duration": 7.654,
+     "end": 111.3,
+     "rel_start": 13.896
+    }
+   ]
+  },
+  {
+   "id": "c01_s05",
+   "image": "ch01_05_mirror",
+   "slug": "Gương: chàng trai 18 tuổi góc cạnh, khắc khổ. Hôm nay là ngày Phân Định.",
+   "start": 112.3333,
+   "duration": 15.708333333333334,
+   "end": 128.0417,
+   "lines": [
+    {
+     "id": "c01_s05_l01",
+     "role": "narrator",
+     "sub": "Trong gương là một chàng trai mười tám tuổi. Gương mặt góc cạnh, khắc khổ hơn lứa tuổi.",
+     "say": "Trong gương là một chàng trai mười tám tuổi. Gương mặt góc cạnh, khắc khổ hơn lứa tuổi.",
+     "audio": "assets/audio/vo/c01_s05_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 113.0333,
+     "duration": 5.433,
+     "end": 118.4663,
+     "rel_start": 0.7
+    },
+    {
+     "id": "c01_s05_l02",
+     "role": "tanvu",
+     "sub": "Hôm nay là ngày Phân Định.",
+     "say": "Hôm nay là ngày Phân Định.",
+     "audio": "assets/audio/vo/c01_s05_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 118.7863,
+     "duration": 1.541,
+     "end": 120.3273,
+     "rel_start": 6.453
+    },
+    {
+     "id": "c01_s05_l03",
+     "role": "narrator",
+     "sub": "Ngày định đoạt số phận của mọi thanh niên tròn mười tám tuổi: công dân thượng đẳng, binh lính giữ thành... hay rác rưởi lót đường.",
+     "say": "Ngày định đoạt số phận của mọi thanh niên tròn mười tám tuổi: công dân thượng đẳng, binh lính giữ thành... hay rác rưởi lót đường.",
+     "audio": "assets/audio/vo/c01_s05_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 120.8273,
+     "duration": 6.191,
+     "end": 127.0183,
+     "rel_start": 8.494
+    }
+   ]
+  },
+  {
+   "id": "c01_s06",
+   "image": "ch01_06_tube_calendar",
+   "slug": "Tuýp Dinh Dưỡng Tổng Hợp vị táo nhân tạo. Đồng phục xám tro Bắc Đại. Lịch điện tử 15/9/2307: An toàn.",
+   "start": 128.0417,
+   "duration": 32.666666666666664,
+   "end": 160.7083,
+   "lines": [
+    {
+     "id": "c01_s06_l01",
+     "role": "narrator",
+     "sub": "Bữa sáng là một tuýp Dinh Dưỡng Tổng Hợp vị táo nhân tạo. Thứ thực phẩm nhạt thếch chính phủ trợ cấp cho cư dân khu dê.",
+     "say": "Bữa sáng là một tuýp Dinh Dưỡng Tổng Hợp vị táo nhân tạo. Thứ thực phẩm nhạt thếch chính phủ trợ cấp cho cư dân khu dê.",
+     "audio": "assets/audio/vo/c01_s06_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 128.7417,
+     "duration": 6.818,
+     "end": 135.5597,
+     "rel_start": 0.7
+    },
+    {
+     "id": "c01_s06_l02",
+     "role": "narrator",
+     "sub": "Cậu nuốt vội. Rồi khoác lên người bộ đồng phục xám tro của Bắc Đại. Thứ duy nhất trên người cậu trông sạch sẽ.",
+     "say": "Cậu nuốt vội. Rồi khoác lên người bộ đồng phục xám tro của Bắc Đại. Thứ duy nhất trên người cậu trông sạch sẽ.",
+     "audio": "assets/audio/vo/c01_s06_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 135.8797,
+     "duration": 7.314,
+     "end": 143.1937,
+     "rel_start": 7.838
+    },
+    {
+     "id": "c01_s06_l03",
+     "role": "laohac",
+     "sub": "Tần Vũ! Mày đi chưa? Trễ bây giờ!",
+     "say": "Tần Vũ! Mày đi chưa? Trễ bây giờ!",
+     "audio": "assets/audio/vo/c01_s06_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 143.5137,
+     "duration": 3.709,
+     "end": 147.2227,
+     "rel_start": 15.472
+    },
+    {
+     "id": "c01_s06_l04",
+     "role": "narrator",
+     "sub": "Tấm lịch điện tử nhấp nháy: 15/9/2307. Vòm Năng Lượng ổn định. An toàn.",
+     "say": "Tấm lịch điện tử nhấp nháy: mười lăm tháng chín, năm hai nghìn ba trăm lẻ bảy. Vòm Năng Lượng ổn định. An toàn.",
+     "audio": "assets/audio/vo/c01_s06_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 147.5427,
+     "duration": 7.967,
+     "end": 155.5097,
+     "rel_start": 19.501
+    },
+    {
+     "id": "c01_s06_l05",
+     "role": "narrator",
+     "sub": "Chữ An toàn màu xanh lá, nhấp nháy liên tục... như một lời mỉa mai.",
+     "say": "Chữ An toàn màu xanh lá, nhấp nháy liên tục... như một lời mỉa mai.",
+     "audio": "assets/audio/vo/c01_s06_l05.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 155.8297,
+     "duration": 3.866,
+     "end": 159.6957,
+     "rel_start": 27.788
+    }
+   ]
+  },
+  {
+   "id": "c01_s07",
+   "image": "ch01_07_megacity",
+   "slug": "Siêu Thành Hoa Hạ số 4 dưới Vòm Lá Chắn. Trường Bắc Đại nằm giữa Khu B và Khu A.",
+   "start": 160.7083,
+   "duration": 13.75,
+   "end": 174.4583,
+   "lines": [
+    {
+     "id": "c01_s07_l01",
+     "role": "narrator",
+     "sub": "Siêu Thành Hoa Hạ số bốn. Những tòa tháp bọc kính vươn lên dưới Vòm Lá Chắn, phản chiếu ánh sáng nhân tạo.",
+     "say": "Siêu Thành Hoa Hạ số bốn. Những tòa tháp bọc kính vươn lên dưới Vòm Lá Chắn, phản chiếu ánh sáng nhân tạo.",
+     "audio": "assets/audio/vo/c01_s07_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 161.6083,
+     "duration": 6.635,
+     "end": 168.2433,
+     "rel_start": 0.9
+    },
+    {
+     "id": "c01_s07_l02",
+     "role": "narrator",
+     "sub": "Trường Dị Năng Bắc Đại nằm ở ranh giới giữa Khu B và Khu A, được xây như một pháo đài thu nhỏ.",
+     "say": "Trường Dị Năng Bắc Đại nằm ở ranh giới giữa Khu B và Khu A, được xây như một pháo đài thu nhỏ.",
+     "audio": "assets/audio/vo/c01_s07_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 168.5633,
+     "duration": 4.885,
+     "end": 173.4483,
+     "rel_start": 7.855
+    }
+   ]
+  },
+  {
+   "id": "c01_s08",
+   "image": "ch01_08_school_crowd",
+   "slug": "Sân trường Bắc Đại đông nghẹt, hàng ngàn học viên xếp hàng trước Sảnh Thức Tỉnh.",
+   "start": 174.4583,
+   "duration": 16.583333333333332,
+   "end": 191.0417,
+   "lines": [
+    {
+     "id": "c01_s08_l01",
+     "role": "narrator",
+     "sub": "Sân trường đông nghẹt. Hàng ngàn học viên xếp hàng trước Sảnh Thức Tỉnh.",
+     "say": "Sân trường đông nghẹt. Hàng ngàn học viên xếp hàng trước Sảnh Thức Tỉnh.",
+     "audio": "assets/audio/vo/c01_s08_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 175.1583,
+     "duration": 4.18,
+     "end": 179.3383,
+     "rel_start": 0.7
+    },
+    {
+     "id": "c01_s08_l02",
+     "role": "narrator",
+     "sub": "Học viên Khu A đi xe bay riêng, mặc áo giáp nano, gương mặt ngạo nghễ. Còn lũ Khu dê như Tần Vũ và Lão Hắc: đi bộ, quần áo sờn cũ, co cụm một góc.",
+     "say": "Học viên Khu A đi xe bay riêng, mặc áo giáp nano, gương mặt ngạo nghễ. Còn lũ Khu dê như Tần Vũ và Lão Hắc: đi bộ, quần áo sờn cũ, co cụm một góc.",
+     "audio": "assets/audio/vo/c01_s08_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 179.6583,
+     "duration": 10.371,
+     "end": 190.0293,
+     "rel_start": 5.2
+    }
+   ]
+  },
+  {
+   "id": "c01_s09",
+   "image": "ch01_09_class_divide",
+   "slug": "Khoảng cách giàu nghèo. Lão Hắc ước có dị năng hệ Sản Xuất. Thanh Tra Giám Sát mặc quân phục đen trên bục cao.",
+   "start": 191.0417,
+   "duration": 28.375,
+   "end": 219.4167,
+   "lines": [
+    {
+     "id": "c01_s09_l01",
+     "role": "laohac",
+     "sub": "Nghe nói năm nay máy kiểm tra thế hệ mới, độ nhạy gấp mười lần. Tao mà thức tỉnh được dị năng hệ Sản Xuất thôi cũng được... ít ra có cái nghề, không bị tống ra biên giới làm bia thịt.",
+     "say": "Nghe nói năm nay máy kiểm tra thế hệ mới, độ nhạy gấp mười lần. Tao mà thức tỉnh được dị năng hệ Sản Xuất thôi cũng được... ít ra có cái nghề, không bị tống ra biên giới làm bia thịt.",
+     "audio": "assets/audio/vo/c01_s09_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 191.6417,
+     "duration": 9.326,
+     "end": 200.9677,
+     "rel_start": 0.6
+    },
+    {
+     "id": "c01_s09_l02",
+     "role": "narrator",
+     "sub": "Tần Vũ im lặng. Ánh mắt cậu dừng lại ở nhóm người mặc quân phục đen trên bục cao. Thanh Tra Giám Sát. Những kẻ nắm quyền sinh sát thực sự trong thành phố này.",
+     "say": "Tần Vũ im lặng. Ánh mắt cậu dừng lại ở nhóm người mặc quân phục đen trên bục cao. Thanh Tra Giám Sát. Những kẻ nắm quyền sinh sát thực sự trong thành phố này.",
+     "audio": "assets/audio/vo/c01_s09_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 201.2877,
+     "duration": 10.266,
+     "end": 211.5537,
+     "rel_start": 10.246
+    },
+    {
+     "id": "c01_s09_l03",
+     "role": "hethong",
+     "sub": "SBD 4099 — Tần Vũ.",
+     "say": "Số báo danh bốn nghìn không trăm chín mươi chín. Tần Vũ.",
+     "audio": "assets/audio/vo/c01_s09_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 211.8737,
+     "duration": 4.284,
+     "end": 216.1577,
+     "rel_start": 20.832
+    },
+    {
+     "id": "c01_s09_l04",
+     "role": "laohac",
+     "sub": "Chúc may mắn, người anh em.",
+     "say": "Chúc may mắn, người anh em.",
+     "audio": "assets/audio/vo/c01_s09_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 216.6577,
+     "duration": 1.724,
+     "end": 218.3817,
+     "rel_start": 25.616
+    }
+   ]
+  },
+  {
+   "id": "c01_s10",
+   "image": "ch01_10_glass_chamber",
+   "slug": "Cỗ máy hình lồng kính. Giám khảo mắt máy: 'Bước vào. Thả lỏng. Không kháng cự.' Khí gas và áp lực từ trường.",
+   "start": 219.4167,
+   "duration": 28.625,
+   "end": 248.0417,
+   "lines": [
+    {
+     "id": "c01_s10_l01",
+     "role": "narrator",
+     "sub": "Trước mặt cậu là một cỗ máy khổng lồ hình lồng kính. Bên trong chằng chịt dây dẫn và cảm biến sinh học.",
+     "say": "Trước mặt cậu là một cỗ máy khổng lồ hình lồng kính. Bên trong chằng chịt dây dẫn và cảm biến sinh học.",
+     "audio": "assets/audio/vo/c01_s10_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 220.2167,
+     "duration": 5.93,
+     "end": 226.1467,
+     "rel_start": 0.8
+    },
+    {
+     "id": "c01_s10_l02",
+     "role": "giamkhao",
+     "sub": "Bước vào. Thả lỏng. Không kháng cự.",
+     "say": "Bước vào. Thả lỏng. Không kháng cự.",
+     "audio": "assets/audio/vo/c01_s10_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 226.4667,
+     "duration": 4.258,
+     "end": 230.7247,
+     "rel_start": 7.05
+    },
+    {
+     "id": "c01_s10_l03",
+     "role": "narrator",
+     "sub": "Cửa lồng kính đóng lại. Tĩnh lặng tuyệt đối.",
+     "say": "Cửa lồng kính đóng lại. Tĩnh lặng tuyệt đối.",
+     "audio": "assets/audio/vo/c01_s10_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 231.0447,
+     "duration": 3.291,
+     "end": 234.3357,
+     "rel_start": 11.628
+    },
+    {
+     "id": "c01_s10_l04",
+     "role": "narrator",
+     "sub": "Rồi một luồng khí gas màu xanh nhạt được bơm vào, kèm áp lực từ trường tăng vọt. Kích Thích Tố. Thứ dùng để ép cơ thể bộc lộ năng lực tiềm ẩn.",
+     "say": "Rồi một luồng khí gas màu xanh nhạt được bơm vào, kèm áp lực từ trường tăng vọt. Kích Thích Tố. Thứ dùng để ép cơ thể bộc lộ năng lực tiềm ẩn.",
+     "audio": "assets/audio/vo/c01_s10_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 234.6557,
+     "duration": 9.169,
+     "end": 243.8247,
+     "rel_start": 15.239
+    },
+    {
+     "id": "c01_s10_l05",
+     "role": "narrator",
+     "sub": "Đau. Cơn đau quen thuộc ập đến.",
+     "say": "Đau. Cơn đau quen thuộc ập đến.",
+     "audio": "assets/audio/vo/c01_s10_l05.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 244.1447,
+     "duration": 2.795,
+     "end": 246.9397,
+     "rel_start": 24.728
+    }
+   ]
+  },
+  {
+   "id": "c01_s11",
+   "image": "ch01_11_inside_chamber",
+   "slug": "Tần Vũ đứng im trong lồng kính. Tế bào ăn lấy áp lực, cơ thể tiến hóa. Nuốt ngược máu.",
+   "start": 248.0417,
+   "duration": 31.416666666666668,
+   "end": 279.4583,
+   "lines": [
+    {
+     "id": "c01_s11_l01",
+     "role": "narrator",
+     "sub": "Người khác hét lên, gồng mình phóng ra lửa, băng, sấm sét để chống lại áp lực. Tần Vũ đứng im.",
+     "say": "Người khác hét lên, gồng mình phóng ra lửa, băng, sấm sét để chống lại áp lực. Tần Vũ đứng im.",
+     "audio": "assets/audio/vo/c01_s11_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 248.6417,
+     "duration": 6.583,
+     "end": 255.2247,
+     "rel_start": 0.6
+    },
+    {
+     "id": "c01_s11_l02",
+     "role": "narrator",
+     "sub": "Các thớ cơ rung lên ở cấp độ vi mô. Tế bào cậu không phóng năng lượng ra ngoài. Chúng ăn lấy áp lực đó.",
+     "say": "Các thớ cơ rung lên ở cấp độ vi mô. Tế bào cậu không phóng năng lượng ra ngoài. Chúng ăn lấy áp lực đó.",
+     "audio": "assets/audio/vo/c01_s11_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 255.5447,
+     "duration": 7.445,
+     "end": 262.9897,
+     "rel_start": 7.503
+    },
+    {
+     "id": "c01_s11_l03",
+     "role": "narrator",
+     "sub": "Mạch máu co lại. Xương cốt nén đặc. Phổi tự điều chỉnh để lọc oxy tối đa. Cơ thể cậu đang Tiến hóa.",
+     "say": "Mạch máu co lại. Xương cốt nén đặc. Phổi tự điều chỉnh để lọc oxy tối đa. Cơ thể cậu đang Tiến hóa.",
+     "audio": "assets/audio/vo/c01_s11_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 263.3097,
+     "duration": 8.516,
+     "end": 271.8257,
+     "rel_start": 15.268
+    },
+    {
+     "id": "c01_s11_l04",
+     "role": "narrator",
+     "sub": "Cậu cắn chặt răng, nuốt ngược ngụm máu đang trào ra. Không thể để bị đánh giá là thể chất yếu kém.",
+     "say": "Cậu cắn chặt răng, nuốt ngược ngụm máu đang trào ra. Không thể để bị đánh giá là thể chất yếu kém.",
+     "audio": "assets/audio/vo/c01_s11_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 272.1457,
+     "duration": 6.087,
+     "end": 278.2327,
+     "rel_start": 24.104
+    }
+   ]
+  },
+  {
+   "id": "c01_s12",
+   "image": "ch01_12_examiner",
+   "slug": "Bảng chỉ số: 0 / Không / Bình thường. Hồ sơ: Cường hóa cơ bắp sơ cấp (Biến dị ẩn) — Cấp F. 'Kế tiếp!'",
+   "start": 279.4583,
+   "duration": 26.291666666666668,
+   "end": 305.75,
+   "lines": [
+    {
+     "id": "c01_s12_l01",
+     "role": "giamkhao",
+     "sub": "Dừng lại.",
+     "say": "Dừng lại.",
+     "audio": "assets/audio/vo/c01_s12_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 280.0583,
+     "duration": 0.81,
+     "end": 280.8683,
+     "rel_start": 0.6
+    },
+    {
+     "id": "c01_s12_l02",
+     "role": "narrator",
+     "sub": "Trên màn hình: Năng lượng giải phóng, không. Nguyên tố tương thích, không. Chỉ số tinh thần, bình thường.",
+     "say": "Trên màn hình: Năng lượng giải phóng, không. Nguyên tố tương thích, không. Chỉ số tinh thần, bình thường.",
+     "audio": "assets/audio/vo/c01_s12_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 281.1883,
+     "duration": 7.419,
+     "end": 288.6073,
+     "rel_start": 1.73
+    },
+    {
+     "id": "c01_s12_l03",
+     "role": "narrator",
+     "sub": "Vị giám khảo khinh miệt ghi vào hồ sơ. Dị năng: Cường hóa cơ bắp sơ cấp (Biến dị ẩn). Đánh giá: Cấp F. Tiềm năng: gần như bằng không. Chỉ thích hợp làm bia đỡ đạn... hoặc lao động chân tay.",
+     "say": "Vị giám khảo khinh miệt ghi vào hồ sơ. Dị năng: Cường hóa cơ bắp sơ cấp, biến dị ẩn. Đánh giá: cấp ép. Tiềm năng phát triển: gần như bằng không. Chỉ thích hợp làm bia đỡ đạn... hoặc lao động chân tay.",
+     "audio": "assets/audio/vo/c01_s12_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 288.9273,
+     "duration": 14.89,
+     "end": 303.8173,
+     "rel_start": 9.469
+    },
+    {
+     "id": "c01_s12_l04",
+     "role": "giamkhao",
+     "sub": "Kế tiếp!",
+     "say": "Kế tiếp!",
+     "audio": "assets/audio/vo/c01_s12_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 304.1373,
+     "duration": 0.575,
+     "end": 304.7123,
+     "rel_start": 24.679
+    }
+   ]
+  },
+  {
+   "id": "c01_s13",
+   "image": "ch01_13_crowd_mock",
+   "slug": "Tiếng cười nhạo. Cậu đói. Xương sườn cứng gấp đôi. Nhìn thế giới khác đi. 'Chúng ta là gia súc.'",
+   "start": 305.75,
+   "duration": 56.458333333333336,
+   "end": 362.2083,
+   "lines": [
+    {
+     "id": "c01_s13_l01",
+     "role": "narrator",
+     "sub": "Tần Vũ cúi đầu nhận tờ giấy đánh giá mỏng manh. Tiếng cười nhạo xung quanh vang lên như ong vỡ tổ.",
+     "say": "Tần Vũ cúi đầu nhận tờ giấy đánh giá mỏng manh. Tiếng cười nhạo xung quanh vang lên như ong vỡ tổ.",
+     "audio": "assets/audio/vo/c01_s13_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 306.45,
+     "duration": 5.878,
+     "end": 312.328,
+     "rel_start": 0.7
+    },
+    {
+     "id": "c01_s13_l02",
+     "role": "hocvienA",
+     "sub": "Cấp F? Thời này mà còn có dị năng cường hóa cơ bắp đơn thuần sao?",
+     "say": "Cấp ép? Thời này mà còn có dị năng cường hóa cơ bắp đơn thuần sao?",
+     "audio": "assets/audio/vo/c01_s13_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 312.648,
+     "duration": 4.18,
+     "end": 316.828,
+     "rel_start": 6.898
+    },
+    {
+     "id": "c01_s13_l03",
+     "role": "hocvienA",
+     "sub": "Phế vật. Chắc chắn sẽ bị điều ra rìa dọn xác quái vật thôi.",
+     "say": "Phế vật. Chắc chắn sẽ bị điều ra rìa dọn xác quái vật thôi.",
+     "audio": "assets/audio/vo/c01_s13_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 317.148,
+     "duration": 4.023,
+     "end": 321.171,
+     "rel_start": 11.398
+    },
+    {
+     "id": "c01_s13_l04",
+     "role": "narrator",
+     "sub": "Lão Hắc chạy tới, định an ủi. Tần Vũ giơ tay ngăn lại. Cậu không buồn.",
+     "say": "Lão Hắc chạy tới, định an ủi. Tần Vũ giơ tay ngăn lại. Cậu không buồn.",
+     "audio": "assets/audio/vo/c01_s13_l04.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 321.491,
+     "duration": 6.113,
+     "end": 327.604,
+     "rel_start": 15.741
+    },
+    {
+     "id": "c01_s13_l05",
+     "role": "narrator",
+     "sub": "Một cơn đói khát cuồng loạn đang dâng lên trong dạ dày. Cơ thể cậu không chỉ chịu đựng áp lực. Nó đã ghi nhớ... và chỉnh sửa. Xương sườn cậu giờ cứng hơn gấp đôi.",
+     "say": "Một cơn đói khát cuồng loạn đang dâng lên trong dạ dày. Cơ thể cậu không chỉ chịu đựng áp lực. Nó đã ghi nhớ... và chỉnh sửa. Xương sườn cậu giờ cứng hơn gấp đôi.",
+     "audio": "assets/audio/vo/c01_s13_l05.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 327.924,
+     "duration": 11.102,
+     "end": 339.026,
+     "rel_start": 22.174
+    },
+    {
+     "id": "c01_s13_l06",
+     "role": "narrator",
+     "sub": "Cậu ngẩng đầu nhìn lên Vòm Lá Chắn. Thế giới trong mắt cậu bỗng chậm lại. Cậu thấy sự mục rỗng của những bức tường. Sự yếu ớt nơi cổ họng của những kẻ đang cười.",
+     "say": "Cậu ngẩng đầu nhìn lên Vòm Lá Chắn. Thế giới trong mắt cậu bỗng chậm lại. Cậu thấy sự mục rỗng của những bức tường. Sự yếu ớt nơi cổ họng của những kẻ đang cười.",
+     "audio": "assets/audio/vo/c01_s13_l06.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 339.346,
+     "duration": 10.867,
+     "end": 350.213,
+     "rel_start": 33.596
+    },
+    {
+     "id": "c01_s13_l07",
+     "role": "tanvu",
+     "sub": "Sách giáo khoa nói nhân loại đã an toàn. Không. Thế giới này chưa bao giờ an toàn. Và chúng ta không phải công dân... chúng ta là gia súc.",
+     "say": "Sách giáo khoa nói nhân loại đã an toàn. Không. Thế giới này chưa bao giờ an toàn. Và chúng ta không phải công dân... chúng ta là gia súc.",
+     "audio": "assets/audio/vo/c01_s13_l07.mp3",
+     "caption": false,
+     "hero": "CHÚNG TA LÀ GIA SÚC (kinetic type sequence)",
+     "start": 350.533,
+     "duration": 10.475,
+     "end": 361.008,
+     "rel_start": 44.783
+    }
+   ]
+  },
+  {
+   "id": "c01_s14",
+   "image": "ch01_14_dome_crack",
+   "slug": "Còi báo động. Vòm Lá Chắn nứt. Vết nứt tím như mắt quỷ. Viên kẹo muốn cậu ăn thịt.",
+   "start": 362.2083,
+   "duration": 25.458333333333332,
+   "end": 387.6667,
+   "lines": [
+    {
+     "id": "c01_s14_l01",
+     "role": "hethong",
+     "sub": "Cảnh báo! Cảnh báo! Vòm Lá Chắn Khu số bốn có dấu hiệu rạn nứt cục bộ! Phát hiện sự xâm nhập của quái vật dạng bay!",
+     "say": "Cảnh báo! Cảnh báo! Vòm Lá Chắn Khu số bốn có dấu hiệu rạn nứt cục bộ! Phát hiện sự xâm nhập của quái vật dạng bay!",
+     "audio": "assets/audio/vo/c01_s14_l01.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 363.1083,
+     "duration": 9.665,
+     "end": 372.7733,
+     "rel_start": 0.9
+    },
+    {
+     "id": "c01_s14_l02",
+     "role": "narrator",
+     "sub": "Bầu trời nhân tạo tối sầm. Một vết nứt tím ngắt hiện ra giữa không trung... tựa như một con mắt quỷ vừa mở ra, nhìn xuống đàn kiến bên dưới.",
+     "say": "Bầu trời nhân tạo tối sầm. Một vết nứt tím ngắt hiện ra giữa không trung... tựa như một con mắt quỷ vừa mở ra, nhìn xuống đàn kiến bên dưới.",
+     "audio": "assets/audio/vo/c01_s14_l02.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 373.0933,
+     "duration": 8.229,
+     "end": 381.3223,
+     "rel_start": 10.885
+    },
+    {
+     "id": "c01_s14_l03",
+     "role": "narrator",
+     "sub": "Viên kẹo trong ký ức lại nóng lên. Lần này... nó muốn cậu ăn thịt.",
+     "say": "Viên kẹo trong ký ức lại nóng lên. Lần này... nó muốn cậu ăn thịt.",
+     "audio": "assets/audio/vo/c01_s14_l03.mp3",
+     "caption": true,
+     "hero": "",
+     "start": 381.6423,
+     "duration": 4.415,
+     "end": 386.0573,
+     "rel_start": 19.434
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+<template>
+  <style>
+    #root {
+      position: absolute; inset: 0; overflow: hidden;
+      background: #05080A; color: #EDE6D6;
+      font-family: "Be Vietnam Pro", sans-serif;
+    }
+    .ch02-shot { position: absolute; inset: 0; overflow: hidden; z-index: 1; background: #05080A; }
+    .ch02-cam { position: absolute; left: -3%; top: -3%; width: 106%; height: 106%; }
+    .ch02-bg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ch02-fx { position: absolute; inset: 0; pointer-events: none; }
+    .ch02-grain {
+      z-index: 7; opacity: 0.07; mix-blend-mode: overlay; background-size: 360px 360px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    .ch02-dip { z-index: 8; background: #05080A; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="ch02" data-width="1920" data-height="1080">
+    <section class="clip ch02-shot" id="ch02-c02_card" data-start="-387.6667" data-duration="4.625" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_card-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_01_beasts_rain.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s01" data-start="-383.0417" data-duration="17.791666666666668" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s01-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_01_beasts_rain.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s02" data-start="-365.25" data-duration="21.583333333333332" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s02-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_02_courtyard_attack.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s03" data-start="-343.6667" data-duration="15.416666666666666" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s03-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_03_elu_khuA_cage.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s04" data-start="-328.25" data-duration="27.625" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s04-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_04_claw_slam.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s05" data-start="-300.625" data-duration="20.666666666666668" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s05-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_05_alpha_beast.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s06" data-start="-279.9584" data-duration="23.125" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s06-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_06_arm_broken.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s07" data-start="-256.8334" data-duration="22.333333333333332" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s07-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_07_bone_evolve.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s08" data-start="-234.5" data-duration="63.791666666666664" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s08-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_08_rebar_kill.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s09" data-start="-170.7084" data-duration="23.625" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s09-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_09_after_kill.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s10" data-start="-147.0834" data-duration="25.416666666666668" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s10-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_10_gate_C3.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s11" data-start="-121.6667" data-duration="22.583333333333332" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s11-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_11_eyes_gate.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s12" data-start="-99.0834" data-duration="18.75" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s12-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_12_turn_back.jpg" alt="" /></div>
+    </section>
+    <section class="clip ch02-shot" id="ch02-c02_s13" data-start="-80.3334" data-duration="13.958333333333334" data-track-index="1">
+      <div class="ch02-cam" id="ch02-c02_s13-cam" data-layout-allow-overflow><img class="ch02-bg" src="assets/img/ch02_13_heart.jpg" alt="" /></div>
+    </section>
+    <div class="ch02-fx ch02-grain" id="ch02-grain"></div>
+    <div class="ch02-fx ch02-dip" id="ch02-dip"></div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const DUR = 321.2916666666667;
+      const reps = Math.max(1, Math.ceil(DUR / 4));
+      tl.fromTo("#ch02-c02_card-cam", { scale: 1.06 }, { scale: 1.14, duration: 4.625, ease: "none" }, -387.6667);
+      tl.fromTo("#ch02-c02_s01-cam", { scale: 1.06 }, { scale: 1.14, duration: 17.791666666666668, ease: "none" }, -383.0417);
+      tl.fromTo("#ch02-c02_s02-cam", { scale: 1.06 }, { scale: 1.14, duration: 21.583333333333332, ease: "none" }, -365.25);
+      tl.fromTo("#ch02-c02_s03-cam", { scale: 1.06 }, { scale: 1.14, duration: 15.416666666666666, ease: "none" }, -343.6667);
+      tl.fromTo("#ch02-c02_s04-cam", { scale: 1.06 }, { scale: 1.14, duration: 27.625, ease: "none" }, -328.25);
+      tl.fromTo("#ch02-c02_s05-cam", { scale: 1.06 }, { scale: 1.14, duration: 20.666666666666668, ease: "none" }, -300.625);
+      tl.fromTo("#ch02-c02_s06-cam", { scale: 1.06 }, { scale: 1.14, duration: 23.125, ease: "none" }, -279.9584);
+      tl.fromTo("#ch02-c02_s07-cam", { scale: 1.06 }, { scale: 1.14, duration: 22.333333333333332, ease: "none" }, -256.8334);
+      tl.fromTo("#ch02-c02_s08-cam", { scale: 1.06 }, { scale: 1.14, duration: 63.791666666666664, ease: "none" }, -234.5);
+      tl.fromTo("#ch02-c02_s09-cam", { scale: 1.06 }, { scale: 1.14, duration: 23.625, ease: "none" }, -170.7084);
+      tl.fromTo("#ch02-c02_s10-cam", { scale: 1.06 }, { scale: 1.14, duration: 25.416666666666668, ease: "none" }, -147.0834);
+      tl.fromTo("#ch02-c02_s11-cam", { scale: 1.06 }, { scale: 1.14, duration: 22.583333333333332, ease: "none" }, -121.6667);
+      tl.fromTo("#ch02-c02_s12-cam", { scale: 1.06 }, { scale: 1.14, duration: 18.75, ease: "none" }, -99.0834);
+      tl.fromTo("#ch02-c02_s13-cam", { scale: 1.06 }, { scale: 1.14, duration: 13.958333333333334, ease: "none" }, -80.3334);
+      tl.fromTo("#ch02-dip", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0);
+      tl.fromTo("#ch02-grain", { backgroundPosition: "0px 0px" }, { backgroundPosition: "180px 120px", duration: 4, ease: "steps(23)", repeat: reps - 1 }, 0);
+      tl.to("#ch02-dip", { opacity: 1, duration: 0.6, ease: "power2.in" }, Math.max(0, DUR - 0.6));
+      window.__timelines["ch02"] = tl;
+    })();
+  </script>
+</template>

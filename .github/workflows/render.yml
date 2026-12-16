@@ -1,0 +1,67 @@
+name: render
+
+on:
+  workflow_dispatch:
+    inputs:
+      quality:
+        description: "Encode quality"
+        type: choice
+        options: [delivery, looks, draft]
+        default: delivery
+      crf:
+        description: "CRF (lower = bigger, cleaner)"
+        default: "20"
+      workers:
+        description: "Parallel Chrome workers"
+        default: "4"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Cache npx + headless Chrome
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ~/.cache/hyperframes
+          key: hf-0.10.46-${{ runner.os }}
+      - name: Toolchain
+        run: |
+          ffmpeg -version | head -1
+          npx -y hyperframes@0.10.46 doctor --json
+      - name: Lint gate
+        run: npx -y hyperframes@0.10.46 check
+      - name: Render episode
+        run: |
+          mkdir -p out
+          npx -y hyperframes@0.10.46 render \
+            --output out/keo-chua-tap1.mp4 \
+            --quality "${{ inputs.quality }}" \
+            --crf "${{ inputs.crf }}" \
+            --max-bitrate 10M \
+            --keyframe-interval 2 \
+            --workers "${{ inputs.workers }}"
+      - name: Probe output
+        run: |
+          ffprobe -v error -show_entries format=duration,size,bit_rate \
+            -show_entries stream=codec_name,width,height,r_frame_rate,channels \
+            -of json out/keo-chua-tap1.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keo-chua-tap1-mp4
+          path: out/keo-chua-tap1.mp4
+          if-no-files-found: error
+          retention-days: 14

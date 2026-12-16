@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>KẸO CHÚA RÁC RƯỞI — Tập 1: Viên kẹo của Chúa và chiếc lồng kính</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/anton-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/anton-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/anton-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-style:italic;font-weight:600;font-display:swap;src:url('assets/fonts/be-vietnam-pro-600-italic-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-style:italic;font-weight:600;font-display:swap;src:url('assets/fonts/be-vietnam-pro-600-italic-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Be Vietnam Pro';font-style:italic;font-weight:600;font-display:swap;src:url('assets/fonts/be-vietnam-pro-600-italic-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/be-vietnam-pro-400-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/be-vietnam-pro-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/be-vietnam-pro-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/be-vietnam-pro-600-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/be-vietnam-pro-600-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/be-vietnam-pro-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:800;font-display:swap;src:url('assets/fonts/be-vietnam-pro-800-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:800;font-display:swap;src:url('assets/fonts/be-vietnam-pro-800-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:800;font-display:swap;src:url('assets/fonts/be-vietnam-pro-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/oswald-500-cyrillic-ext.woff2') format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/oswald-500-cyrillic.woff2') format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/oswald-500-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/oswald-500-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/oswald-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/oswald-700-cyrillic-ext.woff2') format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/oswald-700-cyrillic.woff2') format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/oswald-700-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/oswald-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/oswald-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #05080a;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #05080a;
+      }
+      .hf-host {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1920px;
+        height: 1080px;
+      }
+      audio {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-width="1920" data-height="1080" data-fps="24" data-duration="1050.583">
+    <div id="ch01" class="hf-host" data-composition-id="ch01" data-composition-src="compositions/ch01.html" data-start="0" data-duration="387.667" data-track-index="1" data-track-kind="graphics" style="z-index:2"></div>
+    <div id="ch02" class="hf-host" data-composition-id="ch02" data-composition-src="compositions/ch02.html" data-start="387.667" data-duration="321.292" data-track-index="2" data-track-kind="graphics" style="z-index:3"></div>
+    <div id="ch03" class="hf-host" data-composition-id="ch03" data-composition-src="compositions/ch03.html" data-start="708.958" data-duration="341.625" data-track-index="3" data-track-kind="graphics" style="z-index:4"></div>
+    <div id="captions" class="hf-host" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="1050.583" data-track-index="20" data-track-kind="captions" style="z-index:9"></div>
+      <!-- audio: 142 VO lines, 89 SFX cues, 3 score beds -->
+    <audio id="music-ch01" class="clip" src="assets/audio/music/bed_ch01.mp3" data-start="0" data-duration="387.667" data-volume="0.42" data-fade-in="1.5" data-fade-out="2.5" data-track-index="230"></audio>
+    <audio id="music-ch02" class="clip" src="assets/audio/music/bed_ch02.mp3" data-start="387.667" data-duration="321.292" data-volume="0.38" data-fade-in="1.5" data-fade-out="2.5" data-track-index="231"></audio>
+    <audio id="music-ch03" class="clip" src="assets/audio/music/bed_ch03.mp3" data-start="708.958" data-duration="341.625" data-volume="0.4" data-fade-in="1.5" data-fade-out="2.5" data-track-index="232"></audio>
+    <audio id="vo-c01_s01_l01" class="clip" src="assets/audio/vo/c01_s01_l01.mp3" data-start="1.2" data-duration="4.389" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s01_l02" class="clip" src="assets/audio/vo/c01_s01_l02.mp3" data-start="5.909" data-duration="6.4" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s01_l03" class="clip" src="assets/audio/vo/c01_s01_l03.mp3" data-start="12.629" data-duration="8.333" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s01_l04" class="clip" src="assets/audio/vo/c01_s01_l04.mp3" data-start="21.282" data-duration="3.709" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s01_l05" class="clip" src="assets/audio/vo/c01_s01_l05.mp3" data-start="25.311" data-duration="9.378" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s02_l01" class="clip" src="assets/audio/vo/c01_s02_l01.mp3" data-start="36.608" data-duration="4.127" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s02_l02" class="clip" src="assets/audio/vo/c01_s02_l02.mp3" data-start="41.055" data-duration="5.146" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s02_l03" class="clip" src="assets/audio/vo/c01_s02_l03.mp3" data-start="46.521" data-duration="8.176" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s02_l04" class="clip" src="assets/audio/vo/c01_s02_l04.mp3" data-start="55.017" data-duration="6.322" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s03_l01" class="clip" src="assets/audio/vo/c01_s03_l01.mp3" data-start="63.242" data-duration="0.287" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s03_l02" class="clip" src="assets/audio/vo/c01_s03_l02.mp3" data-start="64.229" data-duration="6.818" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s03_l03" class="clip" src="assets/audio/vo/c01_s03_l03.mp3" data-start="71.367" data-duration="9.979" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s04_l01" class="clip" src="assets/audio/vo/c01_s04_l01.mp3" data-start="90.65" data-duration="7.576" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s04_l02" class="clip" src="assets/audio/vo/c01_s04_l02.mp3" data-start="98.546" data-duration="4.78" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s04_l03" class="clip" src="assets/audio/vo/c01_s04_l03.mp3" data-start="103.646" data-duration="7.654" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s05_l01" class="clip" src="assets/audio/vo/c01_s05_l01.mp3" data-start="113.033" data-duration="5.433" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s05_l02" class="clip" src="assets/audio/vo/c01_s05_l02.mp3" data-start="118.786" data-duration="1.541" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s05_l03" class="clip" src="assets/audio/vo/c01_s05_l03.mp3" data-start="120.827" data-duration="6.191" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s06_l01" class="clip" src="assets/audio/vo/c01_s06_l01.mp3" data-start="128.742" data-duration="6.818" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s06_l02" class="clip" src="assets/audio/vo/c01_s06_l02.mp3" data-start="135.88" data-duration="7.314" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s06_l03" class="clip" src="assets/audio/vo/c01_s06_l03.mp3" data-start="143.514" data-duration="3.709" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s06_l04" class="clip" src="assets/audio/vo/c01_s06_l04.mp3" data-start="147.543" data-duration="7.967" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s06_l05" class="clip" src="assets/audio/vo/c01_s06_l05.mp3" data-start="155.83" data-duration="3.866" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s07_l01" class="clip" src="assets/audio/vo/c01_s07_l01.mp3" data-start="161.608" data-duration="6.635" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s07_l02" class="clip" src="assets/audio/vo/c01_s07_l02.mp3" data-start="168.563" data-duration="4.885" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s08_l01" class="clip" src="assets/audio/vo/c01_s08_l01.mp3" data-start="175.158" data-duration="4.18" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s08_l02" class="clip" src="assets/audio/vo/c01_s08_l02.mp3" data-start="179.658" data-duration="10.371" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s09_l01" class="clip" src="assets/audio/vo/c01_s09_l01.mp3" data-start="191.642" data-duration="9.326" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s09_l02" class="clip" src="assets/audio/vo/c01_s09_l02.mp3" data-start="201.288" data-duration="10.266" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s09_l03" class="clip" src="assets/audio/vo/c01_s09_l03.mp3" data-start="211.874" data-duration="4.284" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s09_l04" class="clip" src="assets/audio/vo/c01_s09_l04.mp3" data-start="216.658" data-duration="1.724" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s10_l01" class="clip" src="assets/audio/vo/c01_s10_l01.mp3" data-start="220.217" data-duration="5.93" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s10_l02" class="clip" src="assets/audio/vo/c01_s10_l02.mp3" data-start="226.467" data-duration="4.258" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s10_l03" class="clip" src="assets/audio/vo/c01_s10_l03.mp3" data-start="231.045" data-duration="3.291" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s10_l04" class="clip" src="assets/audio/vo/c01_s10_l04.mp3" data-start="234.656" data-duration="9.169" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s10_l05" class="clip" src="assets/audio/vo/c01_s10_l05.mp3" data-start="244.145" data-duration="2.795" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s11_l01" class="clip" src="assets/audio/vo/c01_s11_l01.mp3" data-start="248.642" data-duration="6.583" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s11_l02" class="clip" src="assets/audio/vo/c01_s11_l02.mp3" data-start="255.545" data-duration="7.445" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s11_l03" class="clip" src="assets/audio/vo/c01_s11_l03.mp3" data-start="263.31" data-duration="8.516" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s11_l04" class="clip" src="assets/audio/vo/c01_s11_l04.mp3" data-start="272.146" data-duration="6.087" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s12_l01" class="clip" src="assets/audio/vo/c01_s12_l01.mp3" data-start="280.058" data-duration="0.81" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s12_l02" class="clip" src="assets/audio/vo/c01_s12_l02.mp3" data-start="281.188" data-duration="7.419" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s12_l03" class="clip" src="assets/audio/vo/c01_s12_l03.mp3" data-start="288.927" data-duration="14.89" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s12_l04" class="clip" src="assets/audio/vo/c01_s12_l04.mp3" data-start="304.137" data-duration="0.575" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s13_l01" class="clip" src="assets/audio/vo/c01_s13_l01.mp3" data-start="306.45" data-duration="5.878" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s13_l02" class="clip" src="assets/audio/vo/c01_s13_l02.mp3" data-start="312.648" data-duration="4.18" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s13_l03" class="clip" src="assets/audio/vo/c01_s13_l03.mp3" data-start="317.148" data-duration="4.023" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s13_l04" class="clip" src="assets/audio/vo/c01_s13_l04.mp3" data-start="321.491" data-duration="6.113" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s13_l05" class="clip" src="assets/audio/vo/c01_s13_l05.mp3" data-start="327.924" data-duration="11.102" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s13_l06" class="clip" src="assets/audio/vo/c01_s13_l06.mp3" data-start="339.346" data-duration="10.867" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s13_l07" class="clip" src="assets/audio/vo/c01_s13_l07.mp3" data-start="350.533" data-duration="10.475" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s14_l01" class="clip" src="assets/audio/vo/c01_s14_l01.mp3" data-start="363.108" data-duration="9.665" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s14_l02" class="clip" src="assets/audio/vo/c01_s14_l02.mp3" data-start="373.093" data-duration="8.229" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c01_s14_l03" class="clip" src="assets/audio/vo/c01_s14_l03.mp3" data-start="381.642" data-duration="4.415" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s01_l01" class="clip" src="assets/audio/vo/c02_s01_l01.mp3" data-start="393.092" data-duration="2.168" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s01_l02" class="clip" src="assets/audio/vo/c02_s01_l02.mp3" data-start="395.58" data-duration="11.337" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s01_l03" class="clip" src="assets/audio/vo/c02_s01_l03.mp3" data-start="407.237" data-duration="1.829" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s02_l01" class="clip" src="assets/audio/vo/c02_s02_l01.mp3" data-start="410.583" data-duration="6.217" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s02_l02" class="clip" src="assets/audio/vo/c02_s02_l02.mp3" data-start="417.12" data-duration="9.509" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s02_l03" class="clip" src="assets/audio/vo/c02_s02_l03.mp3" data-start="426.949" data-duration="3.683" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s03_l01" class="clip" src="assets/audio/vo/c02_s03_l01.mp3" data-start="432.367" data-duration="8.438" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s03_l02" class="clip" src="assets/audio/vo/c02_s03_l02.mp3" data-start="441.125" data-duration="1.176" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s03_l03" class="clip" src="assets/audio/vo/c02_s03_l03.mp3" data-start="442.801" data-duration="3.082" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s04_l01" class="clip" src="assets/audio/vo/c02_s04_l01.mp3" data-start="447.583" data-duration="7.628" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s04_l02" class="clip" src="assets/audio/vo/c02_s04_l02.mp3" data-start="455.531" data-duration="9.038" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s04_l03" class="clip" src="assets/audio/vo/c02_s04_l03.mp3" data-start="464.889" data-duration="8.908" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s05_l01" class="clip" src="assets/audio/vo/c02_s05_l01.mp3" data-start="475.308" data-duration="7.811" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s05_l02" class="clip" src="assets/audio/vo/c02_s05_l02.mp3" data-start="483.439" data-duration="5.93" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s05_l03" class="clip" src="assets/audio/vo/c02_s05_l03.mp3" data-start="489.689" data-duration="4.676" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s06_l01" class="clip" src="assets/audio/vo/c02_s06_l01.mp3" data-start="495.775" data-duration="6.609" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s06_l02" class="clip" src="assets/audio/vo/c02_s06_l02.mp3" data-start="502.704" data-duration="5.773" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s06_l03" class="clip" src="assets/audio/vo/c02_s06_l03.mp3" data-start="508.797" data-duration="8.699" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s07_l01" class="clip" src="assets/audio/vo/c02_s07_l01.mp3" data-start="519.1" data-duration="6.165" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s07_l02" class="clip" src="assets/audio/vo/c02_s07_l02.mp3" data-start="525.585" data-duration="5.982" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s07_l03" class="clip" src="assets/audio/vo/c02_s07_l03.mp3" data-start="531.887" data-duration="7.837" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s08_l01" class="clip" src="assets/audio/vo/c02_s08_l01.mp3" data-start="541.333" data-duration="11.964" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s08_l02" class="clip" src="assets/audio/vo/c02_s08_l02.mp3" data-start="553.617" data-duration="4.18" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s08_l03" class="clip" src="assets/audio/vo/c02_s08_l03.mp3" data-start="558.117" data-duration="10.371" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s08_l04" class="clip" src="assets/audio/vo/c02_s08_l04.mp3" data-start="568.808" data-duration="9.038" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s08_l05" class="clip" src="assets/audio/vo/c02_s08_l05.mp3" data-start="578.166" data-duration="6.322" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s08_l06" class="clip" src="assets/audio/vo/c02_s08_l06.mp3" data-start="584.808" data-duration="8.542" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s08_l07" class="clip" src="assets/audio/vo/c02_s08_l07.mp3" data-start="593.67" data-duration="9.744" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s09_l01" class="clip" src="assets/audio/vo/c02_s09_l01.mp3" data-start="605.325" data-duration="5.799" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s09_l02" class="clip" src="assets/audio/vo/c02_s09_l02.mp3" data-start="611.444" data-duration="5.512" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s09_l03" class="clip" src="assets/audio/vo/c02_s09_l03.mp3" data-start="617.276" data-duration="4.023" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s09_l04" class="clip" src="assets/audio/vo/c02_s09_l04.mp3" data-start="621.619" data-duration="5.59" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s10_l01" class="clip" src="assets/audio/vo/c02_s10_l01.mp3" data-start="628.85" data-duration="3.997" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s10_l02" class="clip" src="assets/audio/vo/c02_s10_l02.mp3" data-start="633.167" data-duration="2.586" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s10_l03" class="clip" src="assets/audio/vo/c02_s10_l03.mp3" data-start="636.073" data-duration="6.348" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s10_l04" class="clip" src="assets/audio/vo/c02_s10_l04.mp3" data-start="642.741" data-duration="2.847" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s10_l05" class="clip" src="assets/audio/vo/c02_s10_l05.mp3" data-start="645.908" data-duration="6.74" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s11_l01" class="clip" src="assets/audio/vo/c02_s11_l01.mp3" data-start="654.267" data-duration="11.05" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s11_l02" class="clip" src="assets/audio/vo/c02_s11_l02.mp3" data-start="665.637" data-duration="1.515" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s11_l03" class="clip" src="assets/audio/vo/c02_s11_l03.mp3" data-start="667.852" data-duration="7.184" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s12_l01" class="clip" src="assets/audio/vo/c02_s12_l01.mp3" data-start="676.85" data-duration="1.254" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s12_l02" class="clip" src="assets/audio/vo/c02_s12_l02.mp3" data-start="678.424" data-duration="4.676" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s12_l03" class="clip" src="assets/audio/vo/c02_s12_l03.mp3" data-start="683.42" data-duration="3.709" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s12_l04" class="clip" src="assets/audio/vo/c02_s12_l04.mp3" data-start="687.829" data-duration="6.139" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s13_l01" class="clip" src="assets/audio/vo/c02_s13_l01.mp3" data-start="695.7" data-duration="6.661" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c02_s13_l02" class="clip" src="assets/audio/vo/c02_s13_l02.mp3" data-start="702.681" data-duration="4.676" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s01_l01" class="clip" src="assets/audio/vo/c03_s01_l01.mp3" data-start="714.283" data-duration="1.959" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s01_l02" class="clip" src="assets/audio/vo/c03_s01_l02.mp3" data-start="716.562" data-duration="8.542" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s01_l03" class="clip" src="assets/audio/vo/c03_s01_l03.mp3" data-start="725.424" data-duration="12.826" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s01_l04" class="clip" src="assets/audio/vo/c03_s01_l04.mp3" data-start="738.57" data-duration="6.792" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s02_l01" class="clip" src="assets/audio/vo/c03_s02_l01.mp3" data-start="746.975" data-duration="10.475" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s02_l02" class="clip" src="assets/audio/vo/c03_s02_l02.mp3" data-start="757.77" data-duration="7.288" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s02_l03" class="clip" src="assets/audio/vo/c03_s02_l03.mp3" data-start="765.378" data-duration="0.679" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s02_l04" class="clip" src="assets/audio/vo/c03_s02_l04.mp3" data-start="766.657" data-duration="7.811" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s02_l05" class="clip" src="assets/audio/vo/c03_s02_l05.mp3" data-start="774.788" data-duration="4.153" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s03_l01" class="clip" src="assets/audio/vo/c03_s03_l01.mp3" data-start="780.767" data-duration="9.587" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s03_l02" class="clip" src="assets/audio/vo/c03_s03_l02.mp3" data-start="790.674" data-duration="2.612" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s03_l03" class="clip" src="assets/audio/vo/c03_s03_l03.mp3" data-start="793.606" data-duration="7.602" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s04_l01" class="clip" src="assets/audio/vo/c03_s04_l01.mp3" data-start="802.708" data-duration="0.993" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s04_l02" class="clip" src="assets/audio/vo/c03_s04_l02.mp3" data-start="804.021" data-duration="6.661" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s04_l03" class="clip" src="assets/audio/vo/c03_s04_l03.mp3" data-start="811.002" data-duration="11.494" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s04_l04" class="clip" src="assets/audio/vo/c03_s04_l04.mp3" data-start="822.816" data-duration="13.009" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s05_l01" class="clip" src="assets/audio/vo/c03_s05_l01.mp3" data-start="837.742" data-duration="7.471" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s05_l02" class="clip" src="assets/audio/vo/c03_s05_l02.mp3" data-start="845.533" data-duration="4.441" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s05_l03" class="clip" src="assets/audio/vo/c03_s05_l03.mp3" data-start="850.294" data-duration="12.225" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s06_l01" class="clip" src="assets/audio/vo/c03_s06_l01.mp3" data-start="864.142" data-duration="19.592" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s06_l02" class="clip" src="assets/audio/vo/c03_s06_l02.mp3" data-start="884.054" data-duration="3.265" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s06_l03" class="clip" src="assets/audio/vo/c03_s06_l03.mp3" data-start="887.639" data-duration="3.814" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s06_l04" class="clip" src="assets/audio/vo/c03_s06_l04.mp3" data-start="891.773" data-duration="8.96" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s06_l05" class="clip" src="assets/audio/vo/c03_s06_l05.mp3" data-start="901.053" data-duration="13.322" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s07_l01" class="clip" src="assets/audio/vo/c03_s07_l01.mp3" data-start="916.075" data-duration="9.561" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s07_l02" class="clip" src="assets/audio/vo/c03_s07_l02.mp3" data-start="925.956" data-duration="9.613" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s07_l03" class="clip" src="assets/audio/vo/c03_s07_l03.mp3" data-start="935.889" data-duration="5.904" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s07_l04" class="clip" src="assets/audio/vo/c03_s07_l04.mp3" data-start="942.113" data-duration="3.239" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s07_l05" class="clip" src="assets/audio/vo/c03_s07_l05.mp3" data-start="945.672" data-duration="2.299" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s08_l01" class="clip" src="assets/audio/vo/c03_s08_l01.mp3" data-start="949.808" data-duration="4.571" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s08_l02" class="clip" src="assets/audio/vo/c03_s08_l02.mp3" data-start="954.699" data-duration="0.81" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s08_l03" class="clip" src="assets/audio/vo/c03_s08_l03.mp3" data-start="956.309" data-duration="10.815" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s08_l04" class="clip" src="assets/audio/vo/c03_s08_l04.mp3" data-start="967.444" data-duration="7.262" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s08_l05" class="clip" src="assets/audio/vo/c03_s08_l05.mp3" data-start="975.026" data-duration="2.403" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s09_l01" class="clip" src="assets/audio/vo/c03_s09_l01.mp3" data-start="979.35" data-duration="2.56" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s09_l02" class="clip" src="assets/audio/vo/c03_s09_l02.mp3" data-start="982.23" data-duration="7.445" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s09_l03" class="clip" src="assets/audio/vo/c03_s09_l03.mp3" data-start="989.995" data-duration="3.944" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s09_l04" class="clip" src="assets/audio/vo/c03_s09_l04.mp3" data-start="994.259" data-duration="11.128" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s10_l01" class="clip" src="assets/audio/vo/c03_s10_l01.mp3" data-start="1007.225" data-duration="10.893" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s10_l02" class="clip" src="assets/audio/vo/c03_s10_l02.mp3" data-start="1018.438" data-duration="3.553" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s10_l03" class="clip" src="assets/audio/vo/c03_s10_l03.mp3" data-start="1022.311" data-duration="6.687" data-volume="1" data-track-index="200"></audio>
+    <audio id="vo-c03_s10_l04" class="clip" src="assets/audio/vo/c03_s10_l04.mp3" data-start="1029.998" data-duration="9.378" data-volume="1" data-track-index="200"></audio>
+    <audio id="sfx-000-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="36.758" data-duration="1.202" data-volume="0.5" data-track-index="210"></audio>
+    <audio id="sfx-001-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="38.108" data-duration="1.202" data-volume="0.5" data-track-index="211"></audio>
+    <audio id="sfx-002-riser" class="clip" src="assets/audio/sfx/riser.mp3" data-start="64.829" data-duration="2.847" data-volume="0.4" data-track-index="212"></audio>
+    <audio id="sfx-003-bone_crack" class="clip" src="assets/audio/sfx/bone_crack.mp3" data-start="74.859" data-duration="1.202" data-volume="0.5" data-track-index="213"></audio>
+    <audio id="sfx-004-whisper_air" class="clip" src="assets/audio/sfx/whisper_air.mp3" data-start="72.267" data-duration="4.049" data-volume="0.35" data-track-index="214" data-fade-out="1.2"></audio>
+    <audio id="sfx-005-stinger_title" class="clip" src="assets/audio/sfx/stinger_title.mp3" data-start="83" data-duration="5.251" data-volume="0.55" data-track-index="215"></audio>
+    <audio id="sfx-006-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="83.25" data-duration="2.638" data-volume="0.55" data-track-index="216"></audio>
+    <audio id="sfx-007-glass_pressure" class="clip" src="assets/audio/sfx/glass_pressure.mp3" data-start="234.856" data-duration="6.034" data-volume="0.42" data-track-index="217" data-fade-in="0.5"></audio>
+    <audio id="sfx-008-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="244.145" data-duration="2.638" data-volume="0.5" data-track-index="218"></audio>
+    <audio id="sfx-009-glass_pressure" class="clip" src="assets/audio/sfx/glass_pressure.mp3" data-start="248.342" data-duration="6.034" data-volume="0.34" data-track-index="219" data-fade-in="0.4"></audio>
+    <audio id="sfx-010-stamp" class="clip" src="assets/audio/sfx/stamp.mp3" data-start="296.67" data-duration="0.679" data-volume="0.62" data-track-index="220"></audio>
+    <audio id="sfx-011-whoosh" class="clip" src="assets/audio/sfx/whoosh.mp3" data-start="350.533" data-duration="1.384" data-volume="0.4" data-track-index="221"></audio>
+    <audio id="sfx-012-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="354.723" data-duration="2.638" data-volume="0.62" data-track-index="222"></audio>
+    <audio id="sfx-013-alarm_klaxon" class="clip" src="assets/audio/sfx/alarm_klaxon.mp3" data-start="362.508" data-duration="3.448" data-volume="0.5" data-track-index="223" data-fade-out="0.6"></audio>
+    <audio id="sfx-014-rumble_crack" class="clip" src="assets/audio/sfx/rumble_crack.mp3" data-start="362.908" data-duration="5.851" data-volume="0.55" data-track-index="224"></audio>
+    <audio id="sfx-015-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="382.967" data-duration="2.638" data-volume="0.55" data-track-index="225"></audio>
+    <audio id="sfx-016-alarm_klaxon" class="clip" src="assets/audio/sfx/alarm_klaxon.mp3" data-start="363.408" data-duration="3.448" data-volume="0.42" data-track-index="226" data-fade-out="0.6"></audio>
+    <audio id="sfx-017-beast_screech" class="clip" src="assets/audio/sfx/beast_screech.mp3" data-start="387.867" data-duration="1.75" data-volume="0.32" data-track-index="227"></audio>
+    <audio id="sfx-018-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="388.017" data-duration="2.638" data-volume="0.45" data-track-index="228"></audio>
+    <audio id="sfx-019-riser" class="clip" src="assets/audio/sfx/riser.mp3" data-start="392.292" data-duration="2.847" data-volume="0.4" data-track-index="229"></audio>
+    <audio id="sfx-020-beast_screech" class="clip" src="assets/audio/sfx/beast_screech.mp3" data-start="395.88" data-duration="1.75" data-volume="0.3" data-track-index="210"></audio>
+    <audio id="sfx-021-claw_slash" class="clip" src="assets/audio/sfx/claw_slash.mp3" data-start="410.233" data-duration="0.627" data-volume="0.7" data-track-index="211"></audio>
+    <audio id="sfx-022-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="411.383" data-duration="2.638" data-volume="0.45" data-track-index="212"></audio>
+    <audio id="sfx-023-glass_pressure" class="clip" src="assets/audio/sfx/glass_pressure.mp3" data-start="431.967" data-duration="6.034" data-volume="0.28" data-track-index="213" data-fade-in="0.5"></audio>
+    <audio id="sfx-024-claw_slash" class="clip" src="assets/audio/sfx/claw_slash.mp3" data-start="447.633" data-duration="0.627" data-volume="0.75" data-track-index="214"></audio>
+    <audio id="sfx-025-body_thud" class="clip" src="assets/audio/sfx/body_thud.mp3" data-start="460.05" data-duration="0.627" data-volume="0.7" data-track-index="215"></audio>
+    <audio id="sfx-026-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="460.05" data-duration="2.638" data-volume="0.5" data-track-index="216"></audio>
+    <audio id="sfx-027-beast_screech" class="clip" src="assets/audio/sfx/beast_screech.mp3" data-start="474.908" data-duration="1.75" data-volume="0.4" data-track-index="217"></audio>
+    <audio id="sfx-028-riser" class="clip" src="assets/audio/sfx/riser.mp3" data-start="489.689" data-duration="2.847" data-volume="0.38" data-track-index="218"></audio>
+    <audio id="sfx-029-bone_crack" class="clip" src="assets/audio/sfx/bone_crack.mp3" data-start="495.825" data-duration="1.202" data-volume="0.8" data-track-index="219"></audio>
+    <audio id="sfx-030-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="495.825" data-duration="2.638" data-volume="0.55" data-track-index="220"></audio>
+    <audio id="sfx-031-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="519.3" data-duration="1.202" data-volume="0.55" data-track-index="221"></audio>
+    <audio id="sfx-032-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="520.6" data-duration="1.202" data-volume="0.55" data-track-index="222"></audio>
+    <audio id="sfx-033-bone_crack" class="clip" src="assets/audio/sfx/bone_crack.mp3" data-start="525.785" data-duration="1.202" data-volume="0.4" data-track-index="223"></audio>
+    <audio id="sfx-034-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="538.548" data-duration="2.638" data-volume="0.5" data-track-index="224"></audio>
+    <audio id="sfx-035-whoosh" class="clip" src="assets/audio/sfx/whoosh.mp3" data-start="558.217" data-duration="1.384" data-volume="0.45" data-track-index="225"></audio>
+    <audio id="sfx-036-claw_slash" class="clip" src="assets/audio/sfx/claw_slash.mp3" data-start="569.531" data-duration="0.627" data-volume="0.65" data-track-index="226"></audio>
+    <audio id="sfx-037-body_thud" class="clip" src="assets/audio/sfx/body_thud.mp3" data-start="575.858" data-duration="0.627" data-volume="0.55" data-track-index="227"></audio>
+    <audio id="sfx-038-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="578.166" data-duration="2.638" data-volume="0.62" data-track-index="228"></audio>
+    <audio id="sfx-039-body_thud" class="clip" src="assets/audio/sfx/body_thud.mp3" data-start="593.87" data-duration="0.627" data-volume="0.45" data-track-index="229"></audio>
+    <audio id="sfx-040-ui_beep" class="clip" src="assets/audio/sfx/ui_beep.mp3" data-start="617.376" data-duration="0.653" data-volume="0.35" data-track-index="210"></audio>
+    <audio id="sfx-041-body_thud" class="clip" src="assets/audio/sfx/body_thud.mp3" data-start="632.247" data-duration="0.627" data-volume="0.5" data-track-index="211"></audio>
+    <audio id="sfx-042-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="645.908" data-duration="2.638" data-volume="0.62" data-track-index="212"></audio>
+    <audio id="sfx-043-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="654.167" data-duration="1.202" data-volume="0.5" data-track-index="213"></audio>
+    <audio id="sfx-044-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="667.902" data-duration="2.638" data-volume="0.65" data-track-index="214"></audio>
+    <audio id="sfx-045-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="676.45" data-duration="1.202" data-volume="0.45" data-track-index="215"></audio>
+    <audio id="sfx-046-riser" class="clip" src="assets/audio/sfx/riser.mp3" data-start="683.42" data-duration="2.847" data-volume="0.42" data-track-index="216"></audio>
+    <audio id="sfx-047-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="690.285" data-duration="2.638" data-volume="0.5" data-track-index="217"></audio>
+    <audio id="sfx-048-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="695.3" data-duration="1.202" data-volume="0.42" data-track-index="218"></audio>
+    <audio id="sfx-049-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="704.551" data-duration="2.638" data-volume="0.5" data-track-index="219"></audio>
+    <audio id="sfx-050-gong" class="clip" src="assets/audio/sfx/gong.mp3" data-start="709.108" data-duration="7.549" data-volume="0.45" data-track-index="220"></audio>
+    <audio id="sfx-051-wind_loop" class="clip" src="assets/audio/sfx/wind_loop.mp3" data-start="709.158" data-duration="12.042" data-volume="0.28" data-track-index="221" data-fade-in="0.6" data-fade-out="0.8"></audio>
+    <audio id="sfx-052-claw_slash" class="clip" src="assets/audio/sfx/claw_slash.mp3" data-start="716.562" data-duration="0.627" data-volume="0.75" data-track-index="222"></audio>
+    <audio id="sfx-053-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="716.612" data-duration="2.638" data-volume="0.55" data-track-index="223"></audio>
+    <audio id="sfx-054-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="738.87" data-duration="1.202" data-volume="0.45" data-track-index="224"></audio>
+    <audio id="sfx-055-wind_loop" class="clip" src="assets/audio/sfx/wind_loop.mp3" data-start="746.475" data-duration="12.042" data-volume="0.3" data-track-index="225" data-fade-in="0.5" data-fade-out="1.0"></audio>
+    <audio id="sfx-056-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="747.375" data-duration="1.202" data-volume="0.45" data-track-index="226"></audio>
+    <audio id="sfx-057-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="757.97" data-duration="1.202" data-volume="0.5" data-track-index="227"></audio>
+    <audio id="sfx-058-beast_screech" class="clip" src="assets/audio/sfx/beast_screech.mp3" data-start="767.057" data-duration="1.75" data-volume="0.22" data-track-index="228"></audio>
+    <audio id="sfx-059-glass_hit" class="clip" src="assets/audio/sfx/glass_hit.mp3" data-start="790.674" data-duration="0.94" data-volume="0.4" data-track-index="229"></audio>
+    <audio id="sfx-060-glass_hit" class="clip" src="assets/audio/sfx/glass_hit.mp3" data-start="793.756" data-duration="0.94" data-volume="0.5" data-track-index="210"></audio>
+    <audio id="sfx-061-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="797.787" data-duration="2.638" data-volume="0.55" data-track-index="211"></audio>
+    <audio id="sfx-062-bone_crack" class="clip" src="assets/audio/sfx/bone_crack.mp3" data-start="807.685" data-duration="1.202" data-volume="0.6" data-track-index="212"></audio>
+    <audio id="sfx-063-bone_crack" class="clip" src="assets/audio/sfx/bone_crack.mp3" data-start="812.382" data-duration="1.202" data-volume="0.5" data-track-index="213"></audio>
+    <audio id="sfx-064-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="812.382" data-duration="2.638" data-volume="0.5" data-track-index="214"></audio>
+    <audio id="sfx-065-whoosh" class="clip" src="assets/audio/sfx/whoosh.mp3" data-start="823.166" data-duration="1.384" data-volume="0.4" data-track-index="215"></audio>
+    <audio id="sfx-066-gong" class="clip" src="assets/audio/sfx/gong.mp3" data-start="823.316" data-duration="7.549" data-volume="0.42" data-track-index="216"></audio>
+    <audio id="sfx-067-gong" class="clip" src="assets/audio/sfx/gong.mp3" data-start="837.242" data-duration="7.549" data-volume="0.38" data-track-index="217"></audio>
+    <audio id="sfx-068-wind_loop" class="clip" src="assets/audio/sfx/wind_loop.mp3" data-start="837.342" data-duration="12.042" data-volume="0.22" data-track-index="218" data-fade-in="0.8" data-fade-out="1.2"></audio>
+    <audio id="sfx-069-ui_beep" class="clip" src="assets/audio/sfx/ui_beep.mp3" data-start="887.739" data-duration="0.653" data-volume="0.3" data-track-index="219"></audio>
+    <audio id="sfx-070-stamp" class="clip" src="assets/audio/sfx/stamp.mp3" data-start="899.478" data-duration="0.679" data-volume="0.45" data-track-index="220"></audio>
+    <audio id="sfx-071-whisper_air" class="clip" src="assets/audio/sfx/whisper_air.mp3" data-start="916.275" data-duration="4.049" data-volume="0.3" data-track-index="221" data-fade-out="1.0"></audio>
+    <audio id="sfx-072-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="938.546" data-duration="2.638" data-volume="0.58" data-track-index="222"></audio>
+    <audio id="sfx-073-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="954.749" data-duration="2.638" data-volume="0.55" data-track-index="223"></audio>
+    <audio id="sfx-074-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="956.709" data-duration="1.202" data-volume="0.42" data-track-index="224"></audio>
+    <audio id="sfx-075-stamp" class="clip" src="assets/audio/sfx/stamp.mp3" data-start="975.126" data-duration="0.679" data-volume="0.5" data-track-index="225"></audio>
+    <audio id="sfx-076-glass_hit" class="clip" src="assets/audio/sfx/glass_hit.mp3" data-start="979.45" data-duration="0.94" data-volume="0.32" data-track-index="226"></audio>
+    <audio id="sfx-077-wind_loop" class="clip" src="assets/audio/sfx/wind_loop.mp3" data-start="990.195" data-duration="12.042" data-volume="0.26" data-track-index="227" data-fade-in="0.5" data-fade-out="1.0"></audio>
+    <audio id="sfx-078-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="1000.713" data-duration="2.638" data-volume="0.5" data-track-index="228"></audio>
+    <audio id="sfx-079-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="1007.625" data-duration="1.202" data-volume="0.38" data-track-index="229"></audio>
+    <audio id="sfx-080-whisper_air" class="clip" src="assets/audio/sfx/whisper_air.mp3" data-start="1022.411" data-duration="4.049" data-volume="0.5" data-track-index="210" data-fade-out="0.8"></audio>
+    <audio id="sfx-081-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="1026.724" data-duration="2.638" data-volume="0.42" data-track-index="211"></audio>
+    <audio id="sfx-082-riser" class="clip" src="assets/audio/sfx/riser.mp3" data-start="1029.998" data-duration="2.847" data-volume="0.36" data-track-index="212"></audio>
+    <audio id="sfx-083-sub_boom" class="clip" src="assets/audio/sfx/sub_boom.mp3" data-start="1037.969" data-duration="2.638" data-volume="0.5" data-track-index="213"></audio>
+    <audio id="sfx-084-wind_loop" class="clip" src="assets/audio/sfx/wind_loop.mp3" data-start="1040.783" data-duration="9.4" data-volume="0.26" data-track-index="214" data-fade-in="0.8" data-fade-out="1.5"></audio>
+    <audio id="sfx-085-gong" class="clip" src="assets/audio/sfx/gong.mp3" data-start="1040.933" data-duration="7.549" data-volume="0.35" data-track-index="215"></audio>
+    <audio id="sfx-086-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="1043.183" data-duration="1.202" data-volume="0.4" data-track-index="216"></audio>
+    <audio id="sfx-087-stinger_title" class="clip" src="assets/audio/sfx/stinger_title.mp3" data-start="1044.783" data-duration="5.251" data-volume="0.45" data-track-index="217"></audio>
+    <audio id="sfx-088-heartbeat" class="clip" src="assets/audio/sfx/heartbeat.mp3" data-start="1045.583" data-duration="1.202" data-volume="0.42" data-track-index="218"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
